@@ -40,7 +40,25 @@ var config = {
            // popup: ["NAME", "LANDUSE", "OTHER"],
             // A black outline around the area under the mouse
            // outline: true
-        }
+        },
+        { id: "vancouver_bars",
+            type: "circle",
+            data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/vancouver_bars_pubs.geojson",
+            paint: { 'circle-color':'#301934','circle-opacity': 0.8},
+            // The fields to show in a popup when the mouse is over an area
+           // popup: ["NAME", "LANDUSE", "OTHER"],
+            // A black outline around the area under the mouse
+           // outline: true
+        },
+        { id: "vancouver_cafes",
+            type: "circle",
+            data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/vancouver_cafes.geojson",
+            paint: { 'circle-color':'#FFFFFF','circle-opacity': 0.8},
+            // The fields to show in a popup when the mouse is over an area
+           // popup: ["NAME", "LANDUSE", "OTHER"],
+            // A black outline around the area under the mouse
+           // outline: true
+        },
     ],
 
     // The chapters, in the order a reader scrolls through them
@@ -53,19 +71,19 @@ var config = {
     show: ["cities"]
 },
         {
-            alignment: "right",
-            title: "Land use areas on the campus",
-            description: "Chapter two. UBC land use areas fade in. Each colour shows UBC's planning status for the area. The legend uses the words in UBC's data. Move the mouse over an area to see its name. In this chapter, you can also drag the map and zoom with the + and − buttons.",
-            location: { center: [-123.245, 49.26], zoom: 13, pitch: 0, bearing: 0 },
+            alignment: "left",
+            title: "Vancouver: Bars and Cafes",
+            description: "write something here",
+            location: { center: [-123.133008,49.250170], zoom: 9, pitch: 0, bearing: 0 },
             // The legend: the colours of the landuse layer's paint, with their meaning
-            legend: [
-                { color: "#1b9e77", label: "Existing" },
-                { color: "#d95f02", label: "Expansion" },
-                { color: "#7570b3", label: "2050" },
-                { color: "#e7298a", label: "Future 2050+" }
-            ],
+           // legend: [
+          //      { color: "#1b9e77", label: "Existing" },
+          //      { color: "#d95f02", label: "Expansion" },
+         //       { color: "#7570b3", label: "2050" },
+         //       { color: "#e7298a", label: "Future 2050+" }
+     //       ],
             // The layer landuse, at opacity 0.6. (show: ["landuse"] would show it fully.)
-            show: { landuse: 0.6 },
+            show: [ "vancouver_bars", "vancouver_cafes"]
             // The reader can move and zoom the map in this chapter
             exploreAllowed: true
         },
