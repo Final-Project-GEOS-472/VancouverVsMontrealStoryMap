@@ -32,25 +32,14 @@ var config = {
     // The layers your story can show. Each layer starts invisible.
     // A chapter shows a layer when the layer's id is in the chapter's show list.
     layers: [
-        {
-            id: "landuse",
-            type: "fill",
-            data: "https://raw.githubusercontent.com/UBCGeodata/ubc-geospatial-opendata/master/ubcv/planning/geojson/ubcv_landuse.geojson",
-            paint: {  "fill-color": ["match", ["get", "OTHER"],
-                    "Existing", "#1b9e77",
-                    "Expansion", "#d95f02",
-                    "2050", "#7570b3",
-                    "Future 2050+", "#e7298a",
-                    "#999999"]},},
-
             { id: "cities",
             type: "circle",
             data: "https://github.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/blob/353748ca1ddd224b6c63d51b0b46939aed6946d5/van_montreal.geojson",
             paint: { 'circle-color':'#F28C28','circle-opacity': 0.8},
             // The fields to show in a popup when the mouse is over an area
-            popup: ["NAME", "LANDUSE", "OTHER"],
+           // popup: ["NAME", "LANDUSE", "OTHER"],
             // A black outline around the area under the mouse
-            outline: true
+           // outline: true
         }
     ],
 
@@ -62,7 +51,7 @@ var config = {
             description: "Chapter one. The marker shows the Geography Building. The UBC Vancouver campus is on the traditional, ancestral and unceded territory of the <a href='https://www.musqueam.bc.ca/' target='_blank'>xʷməθkʷəy̓əm (Musqueam)</a> people.",
             location: { center:[ -102.212103, 56.092745,], zoom: 3, pitch: 0, bearing: 0 },
             // No show line: this chapter shows no layers
-             show: { cities: 0.6 },
+            show: { cities: 0.6 },
             exploreAllowed: true}
         },
         {
