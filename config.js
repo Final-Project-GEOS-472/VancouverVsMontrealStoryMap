@@ -43,8 +43,7 @@ var config = {
                     "Expansion", "#d95f02",
                     "2050", "#7570b3",
                     "Future 2050+", "#e7298a",
-                    "#999999"]
-            },
+                    "#999999"]},},
 
             { id: "cities",
             type: "circle",
