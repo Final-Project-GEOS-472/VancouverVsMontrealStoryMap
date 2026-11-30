@@ -92,7 +92,7 @@ var config = {
          //       { color: "#e7298a", label: "Future 2050+" }
       ],
             // The layer landuse, at opacity 0.6. (show: ["landuse"] would show it fully.)
-            show: [ "vancouver_bars", "vancouver_cafes"]
+            show: [ "vancouver_bars", "vancouver_cafes", "Vancouver_libraries"]
             // The reader can move and zoom the map in this chapter
         },
         {
