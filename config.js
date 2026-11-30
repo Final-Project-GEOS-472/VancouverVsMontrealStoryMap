@@ -52,7 +52,7 @@ var config = {
             location: { center:[ -102.212103, 56.092745,], zoom: 3, pitch: 0, bearing: 0 },
             // No show line: this chapter shows no layers
             show: { cities: 0.6 },
-            exploreAllowed: true}
+            exploreAllowed: true
         },
         {
             alignment: "right",
