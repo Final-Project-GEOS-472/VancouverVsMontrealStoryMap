@@ -74,7 +74,7 @@ var config = {
             alignment: "left",
             title: "Vancouver: Bars and Cafes",
             description: "write something here",
-            location: { center: [-123.133008,49.250170], zoom: 9, pitch: 0, bearing: 0 },
+            location: { center: [-123.133008,49.250170], zoom: 12, pitch: 0, bearing: 0 },
             // The legend: the colours of the landuse layer's paint, with their meaning
            // legend: [
           //      { color: "#1b9e77", label: "Existing" },
