@@ -36,9 +36,7 @@ var config = {
             id: "landuse",
             type: "fill",
             data: "https://raw.githubusercontent.com/UBCGeodata/ubc-geospatial-opendata/master/ubcv/planning/geojson/ubcv_landuse.geojson",
-            paint: {
-                // A colour for each planning status in the data's OTHER field
-                "fill-color": ["match", ["get", "OTHER"],
+            paint: {  "fill-color": ["match", ["get", "OTHER"],
                     "Existing", "#1b9e77",
                     "Expansion", "#d95f02",
                     "2050", "#7570b3",
@@ -47,8 +45,8 @@ var config = {
 
             { id: "cities",
             type: "circle",
-            data" "https://github.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/blob/353748ca1ddd224b6c63d51b0b46939aed6946d5/van_montreal.geojson",
-            paint: { 'circle-color':'#F28C28	','circle-opacity': 0.8},
+            data: "https://github.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/blob/353748ca1ddd224b6c63d51b0b46939aed6946d5/van_montreal.geojson",
+            paint: { 'circle-color':'#F28C28','circle-opacity': 0.8},
             // The fields to show in a popup when the mouse is over an area
             popup: ["NAME", "LANDUSE", "OTHER"],
             // A black outline around the area under the mouse
