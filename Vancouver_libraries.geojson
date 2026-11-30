@@ -1,0 +1,1474 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-11-30T22:57:02Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "way/37111640",
+      "properties": {
+        "@id": "way/37111640",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "350",
+        "addr:postcode": "V6B 6B1",
+        "addr:province": "BC",
+        "addr:street": "West Georgia Street",
+        "alt_name": "Central Library",
+        "amenity": "library",
+        "building": "yes",
+        "building:facade:colour": "#927d68",
+        "check_date:opening_hours": "2025-06-10",
+        "email": "info@vpl.ca",
+        "internet_access": "wlan",
+        "name": "VPL: Central Library",
+        "name:en": "Vancouver Public Library",
+        "name:ko": "밴쿠버 공립 도서관",
+        "opening_hours": "Mo-Th 09:30-20:30; Fr 09:30-18:00; Sa 10:00-18:00; Su 11:00-18:00",
+        "operator": "Vancouver Public Library",
+        "operator:short": "VPL",
+        "operator:type": "public",
+        "operator:wikidata": "Q1376408",
+        "operator:wikipedia": "en:Vancouver Public Library",
+        "phone": "+1-604-331-3603",
+        "roof:colour": "#b5a79c",
+        "tourism": "attraction",
+        "website": "https://www.vpl.ca/location/central-library",
+        "wheelchair": "yes",
+        "wikidata": "Q85704639"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -123.1158544,
+              49.2800226
+            ],
+            [
+              -123.1159219,
+              49.2799909
+            ],
+            [
+              -123.1159761,
+              49.2799606
+            ],
+            [
+              -123.1160358,
+              49.2799238
+            ],
+            [
+              -123.1160823,
+              49.2798877
+            ],
+            [
+              -123.1161265,
+              49.2798444
+            ],
+            [
+              -123.1161652,
+              49.2798004
+            ],
+            [
+              -123.1161984,
+              49.2797535
+            ],
+            [
+              -123.1162272,
+              49.2797044
+            ],
+            [
+              -123.116171,
+              49.2796914
+            ],
+            [
+              -123.1161802,
+              49.2796746
+            ],
+            [
+              -123.1161913,
+              49.2796542
+            ],
+            [
+              -123.1162475,
+              49.2796637
+            ],
+            [
+              -123.1162511,
+              49.2796074
+            ],
+            [
+              -123.1162434,
+              49.2795807
+            ],
+            [
+              -123.1162344,
+              49.279548
+            ],
+            [
+              -123.116208,
+              49.2794965
+            ],
+            [
+              -123.1161626,
+              49.2794496
+            ],
+            [
+              -123.1161051,
+              49.2794122
+            ],
+            [
+              -123.1160333,
+              49.2793809
+            ],
+            [
+              -123.1159567,
+              49.2793622
+            ],
+            [
+              -123.1158705,
+              49.2793544
+            ],
+            [
+              -123.1157915,
+              49.2793528
+            ],
+            [
+              -123.1157819,
+              49.2793278
+            ],
+            [
+              -123.1157723,
+              49.2793028
+            ],
+            [
+              -123.1158537,
+              49.2792888
+            ],
+            [
+              -123.1159447,
+              49.2792841
+            ],
+            [
+              -123.1160452,
+              49.2792825
+            ],
+            [
+              -123.1161458,
+              49.2792903
+            ],
+            [
+              -123.1162392,
+              49.2793013
+            ],
+            [
+              -123.1163206,
+              49.2793169
+            ],
+            [
+              -123.1163349,
+              49.2792841
+            ],
+            [
+              -123.1162607,
+              49.2792685
+            ],
+            [
+              -123.1162679,
+              49.2792341
+            ],
+            [
+              -123.1161889,
+              49.2792263
+            ],
+            [
+              -123.1161961,
+              49.2792044
+            ],
+            [
+              -123.1161219,
+              49.2791982
+            ],
+            [
+              -123.1161242,
+              49.2791529
+            ],
+            [
+              -123.1160476,
+              49.2791498
+            ],
+            [
+              -123.1160452,
+              49.2790982
+            ],
+            [
+              -123.1159495,
+              49.2791029
+            ],
+            [
+              -123.1158681,
+              49.2791061
+            ],
+            [
+              -123.1157747,
+              49.2791092
+            ],
+            [
+              -123.1157747,
+              49.2791357
+            ],
+            [
+              -123.1157053,
+              49.2791404
+            ],
+            [
+              -123.1157149,
+              49.2791763
+            ],
+            [
+              -123.115631,
+              49.2791904
+            ],
+            [
+              -123.1156383,
+              49.2792169
+            ],
+            [
+              -123.1155641,
+              49.2792372
+            ],
+            [
+              -123.1155832,
+              49.2792716
+            ],
+            [
+              -123.1155114,
+              49.2792903
+            ],
+            [
+              -123.1154396,
+              49.2793169
+            ],
+            [
+              -123.1154683,
+              49.2793481
+            ],
+            [
+              -123.1153701,
+              49.2793934
+            ],
+            [
+              -123.1152576,
+              49.2794528
+            ],
+            [
+              -123.1151547,
+              49.2795293
+            ],
+            [
+              -123.1150685,
+              49.2796168
+            ],
+            [
+              -123.115023,
+              49.2796824
+            ],
+            [
+              -123.1150001,
+              49.2797275
+            ],
+            [
+              -123.1149919,
+              49.2797417
+            ],
+            [
+              -123.114979,
+              49.2797329
+            ],
+            [
+              -123.1148937,
+              49.2796745
+            ],
+            [
+              -123.1148379,
+              49.2797107
+            ],
+            [
+              -123.1147701,
+              49.2797552
+            ],
+            [
+              -123.1147515,
+              49.2797673
+            ],
+            [
+              -123.1147153,
+              49.2797909
+            ],
+            [
+              -123.1146217,
+              49.279852
+            ],
+            [
+              -123.1145923,
+              49.2798711
+            ],
+            [
+              -123.1144746,
+              49.2799479
+            ],
+            [
+              -123.1145884,
+              49.2800208
+            ],
+            [
+              -123.1146213,
+              49.2800418
+            ],
+            [
+              -123.1147452,
+              49.2801215
+            ],
+            [
+              -123.1147709,
+              49.2801377
+            ],
+            [
+              -123.1148937,
+              49.2802165
+            ],
+            [
+              -123.1149861,
+              49.2801604
+            ],
+            [
+              -123.1150493,
+              49.2801462
+            ],
+            [
+              -123.1150182,
+              49.2800541
+            ],
+            [
+              -123.1150122,
+              49.2800156
+            ],
+            [
+              -123.1150015,
+              49.2799463
+            ],
+            [
+              -123.115011,
+              49.2798573
+            ],
+            [
+              -123.1150278,
+              49.2797901
+            ],
+            [
+              -123.1150673,
+              49.2797995
+            ],
+            [
+              -123.1151068,
+              49.2798089
+            ],
+            [
+              -123.1151112,
+              49.2798567
+            ],
+            [
+              -123.1151244,
+              49.2799101
+            ],
+            [
+              -123.1151543,
+              49.2799599
+            ],
+            [
+              -123.1152019,
+              49.2800053
+            ],
+            [
+              -123.1152616,
+              49.280045
+            ],
+            [
+              -123.1153335,
+              49.2800746
+            ],
+            [
+              -123.1154098,
+              49.2800919
+            ],
+            [
+              -123.1154928,
+              49.2800984
+            ],
+            [
+              -123.1155799,
+              49.2800961
+            ],
+            [
+              -123.1155718,
+              49.280061
+            ],
+            [
+              -123.1155928,
+              49.2800577
+            ],
+            [
+              -123.115632,
+              49.2800515
+            ],
+            [
+              -123.1156532,
+              49.2800844
+            ],
+            [
+              -123.1157239,
+              49.2800666
+            ],
+            [
+              -123.1157925,
+              49.2800457
+            ],
+            [
+              -123.1158544,
+              49.2800226
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/92406904",
+      "properties": {
+        "@id": "way/92406904",
+        "access": "yes",
+        "addr:housenumber": "2969",
+        "addr:postcode": "V5M 2Y3",
+        "addr:street": "East 22nd Avenue",
+        "amenity": "library",
+        "building": "civic",
+        "building:levels": "2",
+        "building:min_level": "1",
+        "email": "info@vpl.ca",
+        "internet_access": "wlan",
+        "name": "VPL: Renfrew Branch",
+        "opening_hours": "Mo-Th 09:30-20:00; Fr 09:30-18:00; Sa-Su 09:30-17:00",
+        "operator": "Vancouver Public Library",
+        "operator:short": "VPL",
+        "operator:type": "public",
+        "operator:wikidata": "Q1376408",
+        "phone": "+1-604-257-8705",
+        "website": "https://www.vpl.ca/location/renfrew-branch",
+        "wheelchair": "yes",
+        "wikidata": "Q85704636"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -123.0422354,
+              49.2513132
+            ],
+            [
+              -123.0425355,
+              49.2510848
+            ],
+            [
+              -123.042524,
+              49.2510784
+            ],
+            [
+              -123.0425918,
+              49.2510268
+            ],
+            [
+              -123.0425422,
+              49.250999
+            ],
+            [
+              -123.0425891,
+              49.2509858
+            ],
+            [
+              -123.042287,
+              49.2508214
+            ],
+            [
+              -123.0422743,
+              49.2508528
+            ],
+            [
+              -123.0422279,
+              49.2508406
+            ],
+            [
+              -123.0421921,
+              49.2508312
+            ],
+            [
+              -123.0421913,
+              49.2508181
+            ],
+            [
+              -123.0421817,
+              49.2508171
+            ],
+            [
+              -123.0421702,
+              49.2507791
+            ],
+            [
+              -123.0421591,
+              49.2507814
+            ],
+            [
+              -123.0421639,
+              49.2508177
+            ],
+            [
+              -123.0421635,
+              49.2508424
+            ],
+            [
+              -123.0421636,
+              49.2508578
+            ],
+            [
+              -123.0420104,
+              49.2508579
+            ],
+            [
+              -123.0420044,
+              49.2513119
+            ],
+            [
+              -123.0421282,
+              49.2513126
+            ],
+            [
+              -123.0422354,
+              49.2513132
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/129603143",
+      "properties": {
+        "@id": "way/129603143",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "2674",
+        "addr:postcode": "V5K 1Z6",
+        "addr:street": "East Hastings Street",
+        "amenity": "library",
+        "building": "retail",
+        "email": "info@vpl.ca",
+        "internet_access": "wlan",
+        "name": "VPL: Hastings Branch",
+        "opening_hours": "Tu-We 09:30-19:00; Th-Fr 09:30-18:00; Sa-Su 09:30-17:00",
+        "operator": "Vancouver Public Library",
+        "operator:short": "VPL",
+        "operator:type": "public",
+        "operator:wikidata": "Q1376408",
+        "operator:wikipedia": "en:Vancouver Public Library",
+        "phone": "+1-604-665-3959",
+        "toilets:wheelchair": "yes",
+        "website": "https://www.vpl.ca/location/hastings-branch",
+        "wheelchair": "yes",
+        "wikidata": "Q85704582"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -123.0503451,
+              49.2810146
+            ],
+            [
+              -123.0503452,
+              49.2809362
+            ],
+            [
+              -123.0503455,
+              49.2807966
+            ],
+            [
+              -123.0503456,
+              49.280744
+            ],
+            [
+              -123.0501234,
+              49.2807438
+            ],
+            [
+              -123.0500521,
+              49.2807438
+            ],
+            [
+              -123.0499989,
+              49.2807438
+            ],
+            [
+              -123.0499424,
+              49.2807437
+            ],
+            [
+              -123.049942,
+              49.2810226
+            ],
+            [
+              -123.0501089,
+              49.2810227
+            ],
+            [
+              -123.050124,
+              49.2810144
+            ],
+            [
+              -123.0503143,
+              49.2810146
+            ],
+            [
+              -123.0503451,
+              49.2810146
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/166090082",
+      "properties": {
+        "@id": "way/166090082",
+        "addr:housenumber": "2985",
+        "addr:postcode": "V5R 5J4",
+        "addr:street": "Kingsway",
+        "amenity": "library",
+        "building": "retail",
+        "building:levels": "2",
+        "email": "info@vpl.ca",
+        "internet_access": "wlan",
+        "name": "VPL: Collingwood Branch",
+        "opening_hours": "Tu-We 09:30-19:00; Th-Fr 09:30-18:00; Sa-Su 13:00-17:00",
+        "operator": "Vancouver Public Library",
+        "operator:short": "VPL",
+        "operator:type": "public",
+        "operator:wikidata": "Q1376408",
+        "operator:wikipedia": "en:Vancouver Public Library",
+        "phone": "+1-604-665-3953",
+        "roof:levels": "0",
+        "roof:shape": "flat",
+        "website": "https://www.vpl.ca/location/collingwood-branch"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -123.0427395,
+              49.2363277
+            ],
+            [
+              -123.0427695,
+              49.2362493
+            ],
+            [
+              -123.0428355,
+              49.2362599
+            ],
+            [
+              -123.0428665,
+              49.2361781
+            ],
+            [
+              -123.0428405,
+              49.2361649
+            ],
+            [
+              -123.0428465,
+              49.2361493
+            ],
+            [
+              -123.0426195,
+              49.236113
+            ],
+            [
+              -123.0426095,
+              49.2361394
+            ],
+            [
+              -123.0425315,
+              49.236127
+            ],
+            [
+              -123.0424975,
+              49.2362185
+            ],
+            [
+              -123.0426015,
+              49.2362351
+            ],
+            [
+              -123.0425765,
+              49.2363017
+            ],
+            [
+              -123.0427395,
+              49.2363277
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/358006821",
+      "properties": {
+        "@id": "way/358006821",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "4515",
+        "addr:postcode": "V6M 2B6",
+        "addr:street": "Dunbar Street",
+        "amenity": "library",
+        "building": "yes",
+        "email": "info@vpl.ca",
+        "internet_access": "wlan",
+        "name": "VPL: Dunbar Branch",
+        "opening_hours": "Tu-We 09:30-19:00; Th-Fr 09:30-18:00; Sa-Su 09:30-17:00",
+        "operator": "Vancouver Public Library",
+        "operator:short": "VPL",
+        "operator:type": "public",
+        "operator:wikidata": "Q1376408",
+        "operator:wikipedia": "en:Vancouver Public Library",
+        "phone": "+1-604-665-3974",
+        "website": "https://www.vlp.ca/location/dunbar-branch",
+        "wikidata": "Q85704577"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -123.185754,
+              49.2460867
+            ],
+            [
+              -123.1857638,
+              49.2459093
+            ],
+            [
+              -123.1857342,
+              49.2459064
+            ],
+            [
+              -123.1854432,
+              49.2458994
+            ],
+            [
+              -123.1854332,
+              49.2460791
+            ],
+            [
+              -123.185754,
+              49.2460867
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1225130024",
+      "properties": {
+        "@id": "way/1225130024",
+        "addr:housenumber": "6184",
+        "addr:postcode": "V5Z 3G9",
+        "addr:street": "Ash Street",
+        "amenity": "library",
+        "building": "yes",
+        "building:levels": "2",
+        "email": "info@vpl.ca",
+        "internet_access": "wlan",
+        "name": "VPL: Oakridge Branch",
+        "opening_hours": "Mo, We-Th 09:30-20:00; Tu, Fr 09:30-18:00; Sa-Su 09:30-17:00",
+        "operator": "Vancouver Public Library",
+        "operator:short": "VPL",
+        "operator:type": "public",
+        "operator:wikidata": "Q1376408",
+        "phone": "+1-604-665-3980",
+        "website": "https://www.vpl.ca/location/oakridge-branch"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -123.1177972,
+              49.2291929
+            ],
+            [
+              -123.1178023,
+              49.229018
+            ],
+            [
+              -123.1173536,
+              49.2290125
+            ],
+            [
+              -123.1173481,
+              49.2292007
+            ],
+            [
+              -123.1174136,
+              49.2292015
+            ],
+            [
+              -123.1174124,
+              49.2292431
+            ],
+            [
+              -123.1176959,
+              49.2292467
+            ],
+            [
+              -123.1176967,
+              49.2292209
+            ],
+            [
+              -123.1177417,
+              49.2292214
+            ],
+            [
+              -123.1177426,
+              49.2291922
+            ],
+            [
+              -123.1177972,
+              49.2291929
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1507572613",
+      "properties": {
+        "@id": "way/1507572613",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "2112",
+        "addr:postcode": "V6M 2B6",
+        "addr:province": "BC",
+        "addr:street": "West 42nd Avenue",
+        "amenity": "library",
+        "branch": "Kerrisdale",
+        "indoor": "room",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "internet_access:ssid": "VPL",
+        "level": "-1",
+        "name": "Vancouver Public Library Kerrisdale Branch",
+        "opening_hours": "Tu,Th 09:30-19:00; We,Fr 09:30-18:00; Sa,Su 09:30-17:00",
+        "operator": "Vancouver Public Library",
+        "operator:short": "VPL",
+        "operator:type": "public",
+        "operator:wikidata": "Q1376408",
+        "operator:wikipedia": "en:Vancouver Public Library",
+        "phone": "+1-604-665-3974",
+        "website": "https://www.vpl.ca/location/kerrisdale-branch",
+        "wikidata": "Q85704579"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -123.1563473,
+              49.2333973
+            ],
+            [
+              -123.1563505,
+              49.233294
+            ],
+            [
+              -123.1563083,
+              49.2332935
+            ],
+            [
+              -123.1562931,
+              49.2332932
+            ],
+            [
+              -123.1562936,
+              49.2332782
+            ],
+            [
+              -123.1562938,
+              49.2332712
+            ],
+            [
+              -123.1561822,
+              49.2332698
+            ],
+            [
+              -123.1561831,
+              49.2332405
+            ],
+            [
+              -123.1561563,
+              49.2332402
+            ],
+            [
+              -123.1561016,
+              49.2332394
+            ],
+            [
+              -123.1559407,
+              49.2332373
+            ],
+            [
+              -123.1559383,
+              49.2333134
+            ],
+            [
+              -123.1559359,
+              49.2333917
+            ],
+            [
+              -123.1560992,
+              49.2333939
+            ],
+            [
+              -123.1561008,
+              49.2333421
+            ],
+            [
+              -123.1561136,
+              49.2333423
+            ],
+            [
+              -123.1561431,
+              49.2333427
+            ],
+            [
+              -123.1561424,
+              49.2333643
+            ],
+            [
+              -123.1561415,
+              49.2333946
+            ],
+            [
+              -123.1563473,
+              49.2333973
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/249407303",
+      "properties": {
+        "@id": "node/249407303",
+        "addr:housenumber": "1950",
+        "addr:postcode": "V5P 2A8",
+        "addr:street": "Argyle Drive",
+        "amenity": "library",
+        "email": "info@vpl.ca",
+        "internet_access": "wlan",
+        "name": "VPL: Fraserview Branch",
+        "opening_hours": "Tu-We 09:30-19:00; Th-Fr 09:30-18:00; Sa-Su 09:30-17:00",
+        "operator": "Vancouver Public Library",
+        "operator:short": "VPL",
+        "operator:type": "public",
+        "operator:wikidata": "Q1376408",
+        "operator:wikipedia": "en:Vancouver Public Library",
+        "phone": "+1-604-665-3957",
+        "website": "https://www.vpl.ca/location/fraser-branch"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.066844,
+          49.2196414
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/582801479",
+      "properties": {
+        "@id": "node/582801479",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "1",
+        "addr:postcode": "V5T 3H7",
+        "addr:street": "Kingsway",
+        "amenity": "library",
+        "check_date:opening_hours": "2026-03-07",
+        "email": "info@vpl.ca",
+        "internet_access": "wlan",
+        "name": "VPL: Mount Pleasant Branch",
+        "opening_hours": "Mo-Fr 09:30-20:00; Sa-Su 09:30-17:00",
+        "operator": "Vancouver Public Library",
+        "operator:short": "VPL",
+        "operator:type": "public",
+        "operator:wikidata": "Q1376408",
+        "operator:wikipedia": "en:Vancouver Public Library",
+        "phone": "+1-604-665-3962",
+        "website": "https://www.vpl.ca/branches/mount-pleasant",
+        "wheelchair": "yes",
+        "wikidata": "Q85704626"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.100343,
+          49.2642773
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/644342011",
+      "properties": {
+        "@id": "node/644342011",
+        "addr:housenumber": "2425",
+        "addr:postcode": "V6K 3Y9",
+        "addr:street": "Macdonald Street",
+        "amenity": "library",
+        "email": "info@vpl.ca",
+        "internet_access": "wlan",
+        "name": "VPL: Kitsilano Branch",
+        "opening_hours": "Mo-Th 09:30-20:00; Fr 09:30-18:00; Sa-Su 09:30-17:00",
+        "operator": "Vancouver Public Library",
+        "operator:short": "VPL",
+        "operator:type": "public",
+        "operator:wikidata": "Q1376408",
+        "operator:wikipedia": "en:Vancouver Public Library",
+        "phone": "+1-604-665-3976",
+        "website": "https://www.vpl.ca/location/kitsilano-branch",
+        "wikidata": "Q85704630"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.168715,
+          49.2647206
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/938584585",
+      "properties": {
+        "@id": "node/938584585",
+        "addr:housenumber": "1455",
+        "addr:postcode": "V6H 4C5",
+        "addr:street": "West 10th Avenue",
+        "amenity": "library",
+        "check_date": "2026-07-07",
+        "email": "info@vpl.ca",
+        "internet_access": "wlan",
+        "name": "VPL: Firehall Branch",
+        "opening_hours": "Tu-We 09:30-19:00; Th-Fr 09:30-18:00; Sa-Su 09:30-17:00",
+        "operator": "Vancouver Public Library",
+        "operator:short": "VPL",
+        "operator:type": "public",
+        "operator:wikidata": "Q1376408",
+        "operator:wikipedia": "en:Vancouver Public Library",
+        "phone": "+1-604-665-3970",
+        "website": "https://www.vpl.ca/location/firehall-branch",
+        "wikidata": "Q85704534"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.137505,
+          49.2628124
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1431507584",
+      "properties": {
+        "@id": "node/1431507584",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "6076",
+        "addr:postcode": "V5W 2Z7",
+        "addr:province": "BC",
+        "addr:street": "Fraser Street",
+        "amenity": "library",
+        "email": "info@vpl.ca",
+        "internet_access": "wlan",
+        "name": "VPL: South Hill Branch",
+        "opening_hours": "Tu, Th 09:30-19:00; We, Fr 09:30-18:00; Sa-Su 09:30-17:00",
+        "operator": "Vancouver Public Library",
+        "operator:short": "VPL",
+        "operator:type": "public",
+        "operator:wikidata": "Q1376408",
+        "operator:wikipedia": "en:Vancouver Public Library",
+        "phone": "+1-604-665-3965",
+        "website": "https://www.vpl.ca/locations/south-hill-branch",
+        "wikidata": "Q85704557"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.090399,
+          49.2294991
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1687626375",
+      "properties": {
+        "@id": "node/1687626375",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "4575",
+        "addr:postcode": "V5Y 2M4",
+        "addr:province": "BC",
+        "addr:street": "Clancy Loranger Way",
+        "amenity": "library",
+        "email": "info@vpl.ca",
+        "internet_access": "wlan",
+        "name": "VPL: Terry Salman Branch",
+        "opening_hours": "Mo-Fr 09:30-20:00; Sa-Su 09:30-17:00",
+        "operator": "Vancouver Public Library",
+        "operator:short": "VPL",
+        "operator:type": "public",
+        "operator:wikidata": "Q1376408",
+        "operator:wikipedia": "en:Vancouver Public Library",
+        "phone": "+1-604-665-3964",
+        "website": "https://www.vpl.ca/location/terry-salman-branch",
+        "wheelchair": "yes",
+        "wikidata": "Q117472415"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.108171,
+          49.2440111
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1934829660",
+      "properties": {
+        "@id": "node/1934829660",
+        "addr:housenumber": "1661",
+        "addr:postcode": "V5L 4X4",
+        "addr:street": "Napier Street",
+        "amenity": "library",
+        "email": "info@vpl.ca",
+        "internet_access": "wlan",
+        "lgbtq": "welcome",
+        "lgbtq:signed": "yes",
+        "name": "VPL: Britannia Branch",
+        "opening_hours": "Mo-We 09:30-20:00; Sa-Su 09:30-17:00; Th-Fr 09:30-18:00",
+        "operator": "Vancouver Public Library",
+        "operator:short": "VPL",
+        "operator:type": "public",
+        "operator:wikidata": "Q1376408",
+        "phone": "+1-604-665-2222",
+        "toilets:wheelchair": "yes",
+        "website": "https://www.vpl.ca/location/britannia-branch",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0707081,
+          49.2749646
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1935695833",
+      "properties": {
+        "@id": "node/1935695833",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "1428",
+        "addr:postcode": "V5N 5Z1",
+        "addr:province": "BC",
+        "addr:street": "Cedar Cottage Mews",
+        "amenity": "library",
+        "check_date": "2026-11-20",
+        "email": "info@vpl.ca",
+        "internet_access": "wlan",
+        "name": "VPL: Kensington Branch",
+        "opening_hours": "Tu, Fr 09:30-18:00; We-Th 09:30-19:00; Sa-Su 09:30-17:00",
+        "operator": "Vancouver Public Library",
+        "operator:short": "VPL",
+        "operator:type": "public",
+        "operator:wikidata": "Q1376408",
+        "operator:wikipedia": "en:Vancouver Public Library",
+        "phone": "+1-604-665-3961",
+        "website": "https://www.vpl.ca/location/kensington-branch"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.075655,
+          49.2491218
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2488974531",
+      "properties": {
+        "@id": "node/2488974531",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "870",
+        "addr:postcode": "V6G 2L8",
+        "addr:province": "BC",
+        "addr:street": "Denman Street",
+        "amenity": "library",
+        "check_date": "2026-11-05",
+        "email": "info@vpl.ca",
+        "internet_access": "wlan",
+        "name": "VPL: Joe Fortes Branch",
+        "opening_hours": "Sa,Su 09:30-17:00; Mo,Fr 09:30-18:00; Tu-Th 09:30-20:00",
+        "operator": "Vancouver Public Library",
+        "operator:short": "VPL",
+        "operator:type": "public",
+        "operator:wikidata": "Q1376408",
+        "operator:wikipedia": "en:Vancouver Public Library",
+        "phone": "+1-604-665-3972",
+        "website": "https://www.vpl.ca/branches/details/joe_fortes_branch",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.13656,
+          49.2905053
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3390473902",
+      "properties": {
+        "@id": "node/3390473902",
+        "addr:housenumber": "7110",
+        "addr:postcode": "V5S 4W2",
+        "addr:street": "Kerr Street",
+        "amenity": "library",
+        "email": "info@vpl.ca",
+        "internet_access": "wlan",
+        "name": "VPL: Champlain Heights Branch",
+        "opening_hours": "Tu, Th 09:30-20:00; Mo, We, Fr 09:30-18:00; Sa-Su 09:30-17:00",
+        "operator": "Vancouver Public Library",
+        "operator:short": "VPL",
+        "operator:type": "public",
+        "operator:wikidata": "Q1376408",
+        "operator:wikipedia": "en:Vancouver Public Library",
+        "phone": "+1-604-665-3955",
+        "website": "https://www.vpl.ca/location/champlain-heights-branch",
+        "wikidata": "Q85704624"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.039568,
+          49.2189889
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4144835343",
+      "properties": {
+        "@id": "node/4144835343",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "8386",
+        "addr:postcode": "V6P 4Z7",
+        "addr:province": "BC",
+        "addr:street": "Granville Street",
+        "amenity": "library",
+        "email": "info@vpl.ca",
+        "internet_access": "wlan",
+        "name": "VPL: Marpole Branch",
+        "opening_hours": "Tu-We 09:30-19:00; Th-Fr 09:30-18:00; Sa-Su 09:30-17:00",
+        "operator": "Vancouver Public Library",
+        "operator:short": "VPL",
+        "operator:type": "public",
+        "operator:wikidata": "Q1376408",
+        "operator:wikipedia": "en:Vancouver Public Library",
+        "phone": "+1-604-665-3978",
+        "website": "https://www.vpl.ca/location/marpole-branch",
+        "wikidata": "Q85704562"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1402111,
+          49.2103246
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4993915650",
+      "properties": {
+        "@id": "node/4993915650",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "730",
+        "addr:postcode": "V6A 1R5",
+        "addr:province": "BC",
+        "addr:street": "East Hastings Street",
+        "amenity": "library",
+        "email": "info@vpl.ca",
+        "fixme": "unusual characters in name",
+        "internet_access": "wlan",
+        "name": "VPL: nə́c̓aʔmat ct Strathcona Branch",
+        "opening_hours": "Mo-Fr 09:00-21:00; Sa,Su 09:00-18:00",
+        "operator": "Vancouver Public Library",
+        "operator:short": "VPL",
+        "operator:type": "public",
+        "operator:wikidata": "Q1376408",
+        "operator:wikipedia": "en:Vancouver Public Library",
+        "phone": "+1-604-665-3967",
+        "website": "https://www.vpl.ca/location/nə́c̓aʔmat-ct-strathcona-branch",
+        "wikidata": "Q85704642"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.088858,
+          49.2809809
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5848006754",
+      "properties": {
+        "@id": "node/5848006754",
+        "addr:housenumber": "401",
+        "addr:postcode": "V6A 2T7",
+        "addr:street": "Main Street",
+        "amenity": "library",
+        "email": "info@vpl.ca",
+        "internet_access": "wlan",
+        "name": "VPL: Carnegie Branch",
+        "opening_hours": "Mo-Th 09:30-20:00; Fr 09:30-18:00; Sa-Su 09:30-17:00",
+        "operator": "Vancouver Public Library",
+        "operator:short": "VPL",
+        "operator:type": "public",
+        "operator:wikidata": "Q1376408",
+        "operator:wikipedia": "en:Vancouver Public Library",
+        "phone": "+1-604-665-3010",
+        "website": "https://www.vpl.ca/location/carnegie-branch",
+        "wikidata": "Q85704532"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.100006,
+          49.281056
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11965494982",
+      "properties": {
+        "@id": "node/11965494982",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "515",
+        "addr:postcode": "V6B 5K3",
+        "addr:street": "West Hastings Street",
+        "addr:unit": "1000",
+        "amenity": "library",
+        "branch": "Belzberg",
+        "level": "0",
+        "name": "Samuel and Frances Belzberg Library",
+        "opening_hours": "Mo-Fr 09:00-19:00",
+        "operator": "Simon Fraser University",
+        "operator:type": "private",
+        "operator:wikidata": "Q58092665",
+        "phone": "+1-778-782-5050",
+        "short_name": "Belzberg Library",
+        "website": "https://www.sfu.ca/vancouver/campus-services/belzberg-library.html"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.111908,
+          49.284238
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12408084101",
+      "properties": {
+        "@id": "node/12408084101",
+        "alt_name": "Ron Burnett Library + Learning Commons",
+        "amenity": "library",
+        "name": "Emily Carr University Library",
+        "operator": "Emily Carr University of Art and Design",
+        "operator:wikidata": "Q1337587",
+        "website": "https://www.ecuad.ca/library",
+        "wikidata": "Q112252409",
+        "wikipedia": "en:Emily Carr University Library"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0922382,
+          49.2673904
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12842830213",
+      "properties": {
+        "@id": "node/12842830213",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "4566",
+        "addr:postcode": "V6R 2J1",
+        "addr:province": "BC",
+        "addr:street": "West 10th Avenue",
+        "amenity": "library",
+        "check_date": "2026-10-22",
+        "email": "info@vpl.ca",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "name": "VPL: West Point Grey Branch",
+        "opening_hours": "Tu, Th 09:30-19:00; We, Fr 09:30-18:00; Sa-Su 09:30-17:00",
+        "operator": "Vancouver Public Library",
+        "operator:short": "VPL",
+        "operator:type": "public",
+        "operator:wikidata": "Q1376408",
+        "phone": "+1-604-665-3982",
+        "website": "https://www.vpl.ca/location/west-point-grey-branch"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.2110662,
+          49.2637379
+        ]
+      }
+    }
+  ]
+}

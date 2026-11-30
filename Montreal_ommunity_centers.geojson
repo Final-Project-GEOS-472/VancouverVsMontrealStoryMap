@@ -1,0 +1,5011 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-11-30T22:57:02Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "relation/18906958",
+      "properties": {
+        "@id": "relation/18906958",
+        "addr:city": "Montréal",
+        "addr:housenumber": "5347",
+        "addr:postcode": "H3T 1Y4",
+        "addr:province": "Québec",
+        "addr:street": "Chemin de la Côte-des-Neiges",
+        "addr:suburb": "Côte-des-Neiges–NDG",
+        "amenity": "community_centre",
+        "building": "civic;yes",
+        "building:levels": "4",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "internet_access:operator": "ZAP",
+        "internet_access:password": "no",
+        "internet_access:ssid": "MTLWiFi",
+        "name": "Centre communautaire de loisir de la Côte-Des-Neiges",
+        "opening_hours": "Mo-Sa 09:00-22:30; Su 10:00-21:00",
+        "phone": "+1 514 733 1478",
+        "type": "multipolygon",
+        "website": "https://www.cclcdn.qc.ca/"
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.622484,
+                45.4969163
+              ],
+              [
+                -73.6225588,
+                45.4969524
+              ],
+              [
+                -73.6227087,
+                45.4967877
+              ],
+              [
+                -73.6226942,
+                45.4967813
+              ],
+              [
+                -73.6225536,
+                45.4967195
+              ],
+              [
+                -73.6224474,
+                45.4968362
+              ],
+              [
+                -73.6225252,
+                45.4968702
+              ],
+              [
+                -73.622484,
+                45.4969163
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                -73.6224353,
+                45.496971
+              ],
+              [
+                -73.6223833,
+                45.4969483
+              ],
+              [
+                -73.6223312,
+                45.4970068
+              ],
+              [
+                -73.6220693,
+                45.4968939
+              ],
+              [
+                -73.6219036,
+                45.4970814
+              ],
+              [
+                -73.6223177,
+                45.4972676
+              ],
+              [
+                -73.6223583,
+                45.4972877
+              ],
+              [
+                -73.6225834,
+                45.4970334
+              ],
+              [
+                -73.6225463,
+                45.4970172
+              ],
+              [
+                -73.6224353,
+                45.496971
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/25509971",
+      "properties": {
+        "@id": "way/25509971",
+        "addr:housenumber": "2901",
+        "addr:postcode": "H8S 4B7",
+        "addr:street": "Boulevard Saint Joseph",
+        "addr:suburb": "Lachine",
+        "amenity": "community_centre",
+        "building": "yes",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "internet_access:operator": "ZAP",
+        "internet_access:password": "no",
+        "internet_access:ssid": "MTLWiFi",
+        "name": "Maison du Brasseur",
+        "note": "Ancienne résidence privée à monsieur Thomas Andrew Dawes, propriétaire de la Brasserie Dawes",
+        "phone": "+1 514 634 3471",
+        "start_date": "1862",
+        "tourism": "museum",
+        "website": "https://montreal.ca/lieux/maison-du-brasseur-complexe-culturel-guy-descary"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.6897931,
+              45.433339
+            ],
+            [
+              -73.6897924,
+              45.4334111
+            ],
+            [
+              -73.6898682,
+              45.4334115
+            ],
+            [
+              -73.6898681,
+              45.4334196
+            ],
+            [
+              -73.6899349,
+              45.4334199
+            ],
+            [
+              -73.6899347,
+              45.4334368
+            ],
+            [
+              -73.6899919,
+              45.4334371
+            ],
+            [
+              -73.689992,
+              45.4334265
+            ],
+            [
+              -73.6900614,
+              45.4334269
+            ],
+            [
+              -73.6900622,
+              45.4333541
+            ],
+            [
+              -73.6900625,
+              45.4333209
+            ],
+            [
+              -73.6900316,
+              45.4333208
+            ],
+            [
+              -73.6899964,
+              45.4333206
+            ],
+            [
+              -73.6899966,
+              45.4333006
+            ],
+            [
+              -73.6899284,
+              45.4333002
+            ],
+            [
+              -73.6899281,
+              45.4333283
+            ],
+            [
+              -73.6898699,
+              45.433328
+            ],
+            [
+              -73.6898698,
+              45.4333394
+            ],
+            [
+              -73.6897931,
+              45.433339
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/46843267",
+      "properties": {
+        "@id": "way/46843267",
+        "addr:city": "Montréal",
+        "addr:housenumber": "5005",
+        "addr:postcode": "H1K 2V8",
+        "addr:province": "Québec",
+        "addr:street": "Rue Mousseau",
+        "amenity": "community_centre",
+        "attribution": "Natural Resources Canada",
+        "building": "school",
+        "canvec:CODE": "2010082",
+        "canvec:UUID": "11CF452AFE88E5F4E0409C8467120387",
+        "name": "École Saint-Justin Annexe",
+        "source": "CanVec_Import_2009"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.5319126,
+              45.606122
+            ],
+            [
+              -73.5317731,
+              45.6063518
+            ],
+            [
+              -73.5319807,
+              45.6064134
+            ],
+            [
+              -73.5321216,
+              45.6061813
+            ],
+            [
+              -73.5320989,
+              45.6061745
+            ],
+            [
+              -73.5321462,
+              45.6060967
+            ],
+            [
+              -73.5320271,
+              45.6060613
+            ],
+            [
+              -73.5319784,
+              45.6061416
+            ],
+            [
+              -73.5319126,
+              45.606122
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/46844796",
+      "properties": {
+        "@id": "way/46844796",
+        "addr:city": "Montréal",
+        "addr:housenumber": "7655",
+        "addr:postcode": "H2A 2K8",
+        "addr:province": "QC",
+        "addr:street": "20e Avenue",
+        "amenity": "community_centre",
+        "building": "church",
+        "community_centre:for": "immigrants",
+        "name": "Association culturelle haïtienne La Perle Retrouvée",
+        "old_name": "Église Saint-Damase",
+        "website": "https://laperleretrouvee.net/"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.6005281,
+              45.5685896
+            ],
+            [
+              -73.6001781,
+              45.5684165
+            ],
+            [
+              -73.6001243,
+              45.5683933
+            ],
+            [
+              -73.6001154,
+              45.5684057
+            ],
+            [
+              -73.600083,
+              45.5684423
+            ],
+            [
+              -73.5999666,
+              45.568574
+            ],
+            [
+              -73.600175,
+              45.5686633
+            ],
+            [
+              -73.6001866,
+              45.5686496
+            ],
+            [
+              -73.6003957,
+              45.5687402
+            ],
+            [
+              -73.6005281,
+              45.5685896
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/46845111",
+      "properties": {
+        "@id": "way/46845111",
+        "addr:city": "Montréal",
+        "addr:housenumber": "10125",
+        "addr:postcode": "H2B 2L6",
+        "addr:street": "Rue Parthenais",
+        "amenity": "community_centre",
+        "building": "public",
+        "building:levels": "3",
+        "name": "Centre de loisirs Saints-Martyrs-Canadiens"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.6471831,
+              45.571541
+            ],
+            [
+              -73.6469499,
+              45.5718198
+            ],
+            [
+              -73.6472371,
+              45.5719375
+            ],
+            [
+              -73.6473675,
+              45.5717817
+            ],
+            [
+              -73.6478723,
+              45.5719885
+            ],
+            [
+              -73.6478857,
+              45.5719725
+            ],
+            [
+              -73.6479071,
+              45.5719469
+            ],
+            [
+              -73.6479914,
+              45.5718461
+            ],
+            [
+              -73.6474682,
+              45.5716317
+            ],
+            [
+              -73.6474518,
+              45.5716512
+            ],
+            [
+              -73.6471831,
+              45.571541
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/46865706",
+      "properties": {
+        "@id": "way/46865706",
+        "amenity": "community_centre",
+        "attribution": "Natural Resources Canada",
+        "building": "yes",
+        "canvec:CODE": "2010082",
+        "canvec:UUID": "11CF452ADB76E5F4E0409C8467120387",
+        "name": "Armenian Society From Istanbul",
+        "source": "CanVec_Import_2009"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.6930591,
+              45.532455
+            ],
+            [
+              -73.6929179,
+              45.5325647
+            ],
+            [
+              -73.6930207,
+              45.5326296
+            ],
+            [
+              -73.6929326,
+              45.532698
+            ],
+            [
+              -73.6928677,
+              45.532657
+            ],
+            [
+              -73.6927971,
+              45.5327118
+            ],
+            [
+              -73.6930757,
+              45.5328878
+            ],
+            [
+              -73.6931266,
+              45.5328482
+            ],
+            [
+              -73.6932831,
+              45.5329469
+            ],
+            [
+              -73.6935319,
+              45.5327535
+            ],
+            [
+              -73.6930591,
+              45.532455
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/46867717",
+      "properties": {
+        "@id": "way/46867717",
+        "amenity": "community_centre",
+        "building": "yes",
+        "name": "Centre de services communautaires du Monastère"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.5800896,
+              45.5247671
+            ],
+            [
+              -73.5799826,
+              45.5248842
+            ],
+            [
+              -73.5805706,
+              45.5251579
+            ],
+            [
+              -73.5806895,
+              45.5250374
+            ],
+            [
+              -73.5800896,
+              45.5247671
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/47175514",
+      "properties": {
+        "@id": "way/47175514",
+        "addr:city": "Montréal",
+        "addr:housenumber": "5160",
+        "addr:postcode": "H4H 1N8",
+        "addr:province": "QC",
+        "addr:street": "Boulevard LaSalle",
+        "amenity": "community_centre",
+        "building": "yes",
+        "name": "Quai 5160 - Maison de la culture de Verdun",
+        "sport": "multi",
+        "website": "https://montreal.ca/lieux/quai-5160-maison-de-la-culture-de-verdun",
+        "wikidata": "Q125506430"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.565597,
+              45.4533289
+            ],
+            [
+              -73.5654314,
+              45.4532613
+            ],
+            [
+              -73.5653887,
+              45.4533148
+            ],
+            [
+              -73.5651149,
+              45.4532039
+            ],
+            [
+              -73.5650931,
+              45.4531951
+            ],
+            [
+              -73.5648659,
+              45.4534687
+            ],
+            [
+              -73.5647467,
+              45.4536122
+            ],
+            [
+              -73.5647338,
+              45.4536071
+            ],
+            [
+              -73.5646435,
+              45.4535715
+            ],
+            [
+              -73.5645672,
+              45.4536672
+            ],
+            [
+              -73.5646484,
+              45.4537005
+            ],
+            [
+              -73.564599,
+              45.4537585
+            ],
+            [
+              -73.5649361,
+              45.4538974
+            ],
+            [
+              -73.5649622,
+              45.4538707
+            ],
+            [
+              -73.5651063,
+              45.4539312
+            ],
+            [
+              -73.5653318,
+              45.4536592
+            ],
+            [
+              -73.5652859,
+              45.4536407
+            ],
+            [
+              -73.5654805,
+              45.4534068
+            ],
+            [
+              -73.5655224,
+              45.4534248
+            ],
+            [
+              -73.565597,
+              45.4533289
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/47221127",
+      "properties": {
+        "@id": "way/47221127",
+        "addr:city": "Pierrefonds",
+        "addr:housename": "Centre Communautaire Marcel Morin",
+        "addr:housenumber": "14068",
+        "addr:postcode": "H8Z 1Y1",
+        "addr:street": "boul. Gouin Ouest",
+        "amenity": "community_centre",
+        "attribution": "Natural Resources Canada",
+        "building": "yes",
+        "canvec:CODE": "2010252",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "internet_access:operator": "ZAP",
+        "internet_access:password": "no",
+        "internet_access:ssid": "MTLWiFi",
+        "name": "Centre communautaire Marcel Morin",
+        "name:en": "Marcel Morin Community Centre",
+        "source": "CanVec_Import_2009"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.8508362,
+              45.4951054
+            ],
+            [
+              -73.8507603,
+              45.4951341
+            ],
+            [
+              -73.8506511,
+              45.4951754
+            ],
+            [
+              -73.8507219,
+              45.4952673
+            ],
+            [
+              -73.850481,
+              45.4953585
+            ],
+            [
+              -73.8506865,
+              45.4956256
+            ],
+            [
+              -73.8509311,
+              45.4955331
+            ],
+            [
+              -73.8511126,
+              45.4954644
+            ],
+            [
+              -73.8508362,
+              45.4951054
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/47332053",
+      "properties": {
+        "@id": "way/47332053",
+        "amenity": "community_centre",
+        "attribution": "Natural Resources Canada",
+        "building": "yes",
+        "canvec:CODE": "2010422",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "internet_access:operator": "ZAP",
+        "internet_access:password": "no",
+        "internet_access:ssid": "MTLWiFi",
+        "name": "Centre communautaire Monkland",
+        "source": "CanVec_Import_2009"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.632368,
+              45.4674717
+            ],
+            [
+              -73.6322862,
+              45.4675625
+            ],
+            [
+              -73.6324034,
+              45.4676091
+            ],
+            [
+              -73.6322736,
+              45.467759
+            ],
+            [
+              -73.6322873,
+              45.4677657
+            ],
+            [
+              -73.6319776,
+              45.4681152
+            ],
+            [
+              -73.6319638,
+              45.468112
+            ],
+            [
+              -73.6318316,
+              45.4682663
+            ],
+            [
+              -73.6319045,
+              45.4682973
+            ],
+            [
+              -73.6318885,
+              45.4683162
+            ],
+            [
+              -73.6320174,
+              45.4683713
+            ],
+            [
+              -73.6320041,
+              45.468387
+            ],
+            [
+              -73.632265,
+              45.4685016
+            ],
+            [
+              -73.6324272,
+              45.4683171
+            ],
+            [
+              -73.6321967,
+              45.4682174
+            ],
+            [
+              -73.6321993,
+              45.4682127
+            ],
+            [
+              -73.6321853,
+              45.4682076
+            ],
+            [
+              -73.632245,
+              45.4681383
+            ],
+            [
+              -73.6322533,
+              45.4681415
+            ],
+            [
+              -73.6322806,
+              45.4681116
+            ],
+            [
+              -73.6324863,
+              45.4682024
+            ],
+            [
+              -73.6326278,
+              45.4680482
+            ],
+            [
+              -73.6324155,
+              45.4679579
+            ],
+            [
+              -73.6324433,
+              45.4679296
+            ],
+            [
+              -73.6324308,
+              45.4679247
+            ],
+            [
+              -73.6324919,
+              45.467858
+            ],
+            [
+              -73.6325074,
+              45.4678642
+            ],
+            [
+              -73.6326349,
+              45.4677131
+            ],
+            [
+              -73.6327971,
+              45.4677853
+            ],
+            [
+              -73.6328759,
+              45.4676932
+            ],
+            [
+              -73.6326367,
+              45.4675889
+            ],
+            [
+              -73.632368,
+              45.4674717
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/62845484",
+      "properties": {
+        "@id": "way/62845484",
+        "addr:city": "Montréal",
+        "addr:housename": "Chalet François-Perrault",
+        "addr:housenumber": "7525",
+        "addr:street": "Rue François-Perrault",
+        "amenity": "community_centre",
+        "building": "yes",
+        "name": "Chalet François-Perrault",
+        "note": "Loisirs et développement communautaire"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.6004671,
+              45.5623132
+            ],
+            [
+              -73.6003614,
+              45.5624323
+            ],
+            [
+              -73.6003578,
+              45.5624363
+            ],
+            [
+              -73.6003879,
+              45.5624493
+            ],
+            [
+              -73.6003747,
+              45.562464
+            ],
+            [
+              -73.6006628,
+              45.5625929
+            ],
+            [
+              -73.6007517,
+              45.5624934
+            ],
+            [
+              -73.6008011,
+              45.5624379
+            ],
+            [
+              -73.6007424,
+              45.5624127
+            ],
+            [
+              -73.6007283,
+              45.5624282
+            ],
+            [
+              -73.6006423,
+              45.5623903
+            ],
+            [
+              -73.6005588,
+              45.5623536
+            ],
+            [
+              -73.6005712,
+              45.5623368
+            ],
+            [
+              -73.6005121,
+              45.5623113
+            ],
+            [
+              -73.6004962,
+              45.562326
+            ],
+            [
+              -73.6004671,
+              45.5623132
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/124134707",
+      "properties": {
+        "@id": "way/124134707",
+        "addr:city": "Montréal",
+        "addr:housenumber": "300",
+        "addr:postcode": "H2X 3X6",
+        "addr:province": "QC",
+        "addr:street": "Boulevard De Maisonneuve Est",
+        "amenity": "community_centre",
+        "building": "yes",
+        "community_centre": "cultural_centre",
+        "name": "Centre Pierre-Péladeau",
+        "ref": "Q",
+        "website": "https://pierre-mercure.uqam.ca",
+        "wikidata": "Q2944857"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.5620154,
+              45.5135684
+            ],
+            [
+              -73.5619795,
+              45.5135528
+            ],
+            [
+              -73.561939,
+              45.513598
+            ],
+            [
+              -73.5619867,
+              45.5136389
+            ],
+            [
+              -73.5619655,
+              45.5136641
+            ],
+            [
+              -73.5622721,
+              45.5137873
+            ],
+            [
+              -73.5623063,
+              45.513749
+            ],
+            [
+              -73.5625663,
+              45.5134564
+            ],
+            [
+              -73.5625529,
+              45.5134489
+            ],
+            [
+              -73.562561,
+              45.5134329
+            ],
+            [
+              -73.5620884,
+              45.5132174
+            ],
+            [
+              -73.5618891,
+              45.5134336
+            ],
+            [
+              -73.5620672,
+              45.5135139
+            ],
+            [
+              -73.5620294,
+              45.5135527
+            ],
+            [
+              -73.5620154,
+              45.5135684
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/130070820",
+      "properties": {
+        "@id": "way/130070820",
+        "addr:city": "Montréal",
+        "addr:housenumber": "7378",
+        "addr:postcode": "H2R 2H8",
+        "addr:province": "Québec",
+        "addr:street": "Rue Lajeunesse",
+        "alt_name": "Centre Lajeunesse",
+        "amenity": "community_centre",
+        "building": "yes",
+        "name": "Centre de Loisirs communautaires Lajeunesse",
+        "phone": "+1 514 278 2654",
+        "website": "https://centrelajeunesse.org/"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.6178211,
+              45.5405531
+            ],
+            [
+              -73.6178506,
+              45.5405026
+            ],
+            [
+              -73.61787,
+              45.5405082
+            ],
+            [
+              -73.6179068,
+              45.5404453
+            ],
+            [
+              -73.6178765,
+              45.5404367
+            ],
+            [
+              -73.61791,
+              45.5403793
+            ],
+            [
+              -73.6177446,
+              45.5403319
+            ],
+            [
+              -73.6177623,
+              45.5403016
+            ],
+            [
+              -73.6173633,
+              45.5401872
+            ],
+            [
+              -73.6173452,
+              45.5402182
+            ],
+            [
+              -73.6172109,
+              45.5401797
+            ],
+            [
+              -73.6171663,
+              45.5402562
+            ],
+            [
+              -73.6169206,
+              45.5401858
+            ],
+            [
+              -73.616869,
+              45.5402742
+            ],
+            [
+              -73.617206,
+              45.5403708
+            ],
+            [
+              -73.6171969,
+              45.5403864
+            ],
+            [
+              -73.6172474,
+              45.5404008
+            ],
+            [
+              -73.6172559,
+              45.5403862
+            ],
+            [
+              -73.6176582,
+              45.5405015
+            ],
+            [
+              -73.6176493,
+              45.5405167
+            ],
+            [
+              -73.6177028,
+              45.5405321
+            ],
+            [
+              -73.6177093,
+              45.540521
+            ],
+            [
+              -73.6178211,
+              45.5405531
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/130102519",
+      "properties": {
+        "@id": "way/130102519",
+        "addr:city": "Montréal",
+        "addr:housenumber": "660",
+        "addr:postcode": "H2R 1J1",
+        "addr:province": "Québec",
+        "addr:street": "Rue Villeray",
+        "amenity": "community_centre",
+        "building": "yes",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "internet_access:operator": "ZAP",
+        "internet_access:password": "no",
+        "internet_access:ssid": "MTLWiFi",
+        "name": "Maison de Quartier Villeray"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.6216422,
+              45.5431945
+            ],
+            [
+              -73.6215094,
+              45.5431352
+            ],
+            [
+              -73.621332,
+              45.5433297
+            ],
+            [
+              -73.6214649,
+              45.5433891
+            ],
+            [
+              -73.6216422,
+              45.5431945
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/216987973",
+      "properties": {
+        "@id": "way/216987973",
+        "amenity": "community_centre",
+        "building": "yes",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "internet_access:operator": "ZAP",
+        "internet_access:password": "no",
+        "internet_access:ssid": "MTLWiFi",
+        "name": "Centre Communautaire de l'Est de Pierrefonds"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.784614,
+              45.5049658
+            ],
+            [
+              -73.7844032,
+              45.5049223
+            ],
+            [
+              -73.7844456,
+              45.5048214
+            ],
+            [
+              -73.784674,
+              45.5048686
+            ],
+            [
+              -73.784713,
+              45.5047759
+            ],
+            [
+              -73.7841281,
+              45.504655
+            ],
+            [
+              -73.7840438,
+              45.5048552
+            ],
+            [
+              -73.7841198,
+              45.5048709
+            ],
+            [
+              -73.7840606,
+              45.5050117
+            ],
+            [
+              -73.784552,
+              45.5051133
+            ],
+            [
+              -73.784614,
+              45.5049658
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/242854891",
+      "properties": {
+        "@id": "way/242854891",
+        "addr:housenumber": "2901",
+        "addr:street": "Boulevard Saint-Joseph",
+        "amenity": "community_centre",
+        "building": "yes",
+        "email": "teapot@ccs-montreal.org",
+        "name": "The Teapot",
+        "name:fr": "La Théière",
+        "phone": "+1 514 637-5627",
+        "website": "https://www.teapot.org/"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.6900622,
+              45.4333541
+            ],
+            [
+              -73.6901618,
+              45.4333568
+            ],
+            [
+              -73.690169,
+              45.433225
+            ],
+            [
+              -73.690007,
+              45.4332147
+            ],
+            [
+              -73.6900316,
+              45.4333208
+            ],
+            [
+              -73.6900625,
+              45.4333209
+            ],
+            [
+              -73.6900622,
+              45.4333541
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/243013275",
+      "properties": {
+        "@id": "way/243013275",
+        "addr:city": "Montréal",
+        "addr:housenumber": "4200",
+        "addr:postcode": "H1V 1K1",
+        "addr:street": "Rue Ontario Est",
+        "amenity": "community_centre",
+        "building": "government",
+        "building:levels": "3",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "internet_access:operator": "ZAP",
+        "internet_access:password": "no",
+        "internet_access:ssid": "MTLWiFi",
+        "name": "Maison de la culture Maisonneuve",
+        "opening_hours": "We-Fr 13:00-19:00; Sa,Su 13:00-17:00",
+        "phone": "+1 514 872-2200",
+        "source": "survey;Bing 2012",
+        "website": "http://ville.montreal.qc.ca/portal/page?_pageid=95,244952&_dad=portal&_schema=PORTAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.540476,
+              45.5511229
+            ],
+            [
+              -73.5404598,
+              45.5511177
+            ],
+            [
+              -73.5403454,
+              45.5510814
+            ],
+            [
+              -73.54029,
+              45.5510638
+            ],
+            [
+              -73.5402835,
+              45.5510737
+            ],
+            [
+              -73.5402128,
+              45.5510513
+            ],
+            [
+              -73.5402218,
+              45.5510373
+            ],
+            [
+              -73.5401817,
+              45.5510246
+            ],
+            [
+              -73.5400967,
+              45.5509976
+            ],
+            [
+              -73.5399716,
+              45.5511906
+            ],
+            [
+              -73.540028,
+              45.5512085
+            ],
+            [
+              -73.5400333,
+              45.5512003
+            ],
+            [
+              -73.5402911,
+              45.5512823
+            ],
+            [
+              -73.5402853,
+              45.5512912
+            ],
+            [
+              -73.5403532,
+              45.5513128
+            ],
+            [
+              -73.5403839,
+              45.5512653
+            ],
+            [
+              -73.5403793,
+              45.5512638
+            ],
+            [
+              -73.5404416,
+              45.5511676
+            ],
+            [
+              -73.5404461,
+              45.551169
+            ],
+            [
+              -73.5404609,
+              45.5511462
+            ],
+            [
+              -73.540476,
+              45.5511229
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/243013276",
+      "properties": {
+        "@id": "way/243013276",
+        "addr:city": "Montréal",
+        "addr:housenumber": "4240",
+        "addr:postcode": "H1V 1K1",
+        "addr:street": "Rue Ontario Est",
+        "amenity": "community_centre",
+        "building": "civic",
+        "building:levels": "3",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "internet_access:operator": "ZAP",
+        "internet_access:password": "no",
+        "internet_access:ssid": "MTLWiFi",
+        "name": "Carrefour Jeunesse",
+        "operator": "CCSE Maisonneuve",
+        "phone": "+1 514 253 3828",
+        "roof:levels": "0",
+        "source": "survey;Bing 2012",
+        "website": "http://www.ccsemaisonneuve.qc.ca"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.5402551,
+              45.5515723
+            ],
+            [
+              -73.539996,
+              45.55149
+            ],
+            [
+              -73.5399816,
+              45.5515138
+            ],
+            [
+              -73.5399224,
+              45.5516056
+            ],
+            [
+              -73.5399157,
+              45.551614
+            ],
+            [
+              -73.5400223,
+              45.5516478
+            ],
+            [
+              -73.5400181,
+              45.5516544
+            ],
+            [
+              -73.5401705,
+              45.5517028
+            ],
+            [
+              -73.5402158,
+              45.551633
+            ],
+            [
+              -73.5402551,
+              45.5515723
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/293634783",
+      "properties": {
+        "@id": "way/293634783",
+        "addr:housenumber": "1550",
+        "addr:postcode": "H4L 5N7",
+        "addr:street": "Rue Elizabeth",
+        "addr:suburb": "Saint-Laurent",
+        "amenity": "community_centre",
+        "building": "yes",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "internet_access:operator": "Île Sans Fil",
+        "name": "Ressources Jeunesse St-Laurent",
+        "phone": "+1 514 748 0202",
+        "website": "www.rjsl.ca"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.6836108,
+              45.5232668
+            ],
+            [
+              -73.6834419,
+              45.5233969
+            ],
+            [
+              -73.6838199,
+              45.5236377
+            ],
+            [
+              -73.6839888,
+              45.5235075
+            ],
+            [
+              -73.6836108,
+              45.5232668
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/310731998",
+      "properties": {
+        "@id": "way/310731998",
+        "addr:city": "Montréal",
+        "addr:housenumber": "7405",
+        "addr:postcode": "H4B 1L5",
+        "addr:province": "QC",
+        "addr:street": "Avenue Harley",
+        "amenity": "community_centre",
+        "building": "yes",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "internet_access:operator": "ZAP",
+        "internet_access:password": "no",
+        "internet_access:ssid": "MTLWiFi",
+        "name": "Westhaven Elmhurst Community Recreation Association",
+        "phone": "+1-514-872-6134",
+        "website": "https://westhavenrecreation.org"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.6391048,
+              45.4548201
+            ],
+            [
+              -73.639075,
+              45.4547921
+            ],
+            [
+              -73.6389704,
+              45.4546842
+            ],
+            [
+              -73.6387213,
+              45.4547979
+            ],
+            [
+              -73.6388834,
+              45.4549338
+            ],
+            [
+              -73.6391048,
+              45.4548201
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/317375625",
+      "properties": {
+        "@id": "way/317375625",
+        "amenity": "community_centre",
+        "building": "yes",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "internet_access:operator": "ZAP",
+        "internet_access:password": "no",
+        "internet_access:ssid": "MTLWiFi",
+        "name": "Centre Récréatif Riviève-des-Prairies"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.5950351,
+              45.6268379
+            ],
+            [
+              -73.5948091,
+              45.6269575
+            ],
+            [
+              -73.5947669,
+              45.6269185
+            ],
+            [
+              -73.5943732,
+              45.6271267
+            ],
+            [
+              -73.5945677,
+              45.6273066
+            ],
+            [
+              -73.5948301,
+              45.6271678
+            ],
+            [
+              -73.5948778,
+              45.6272119
+            ],
+            [
+              -73.5951695,
+              45.6270577
+            ],
+            [
+              -73.5951585,
+              45.6270475
+            ],
+            [
+              -73.5952242,
+              45.6270127
+            ],
+            [
+              -73.5950351,
+              45.6268379
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/340442478",
+      "properties": {
+        "@id": "way/340442478",
+        "addr:city": "Montréal",
+        "addr:housenumber": "1857",
+        "addr:postcode": "H3H 1J9",
+        "addr:street": "Boulevard De Maisonneuve Ouest",
+        "amenity": "community_centre",
+        "building": "yes",
+        "building:levels": "4",
+        "check_date:opening_hours": "2024-05-21",
+        "name": "Foundation Of Catholic Community Services Inc",
+        "opening_hours:signed": "no",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.5816877,
+              45.4937074
+            ],
+            [
+              -73.5816311,
+              45.4937562
+            ],
+            [
+              -73.5815817,
+              45.4937968
+            ],
+            [
+              -73.5814795,
+              45.4938875
+            ],
+            [
+              -73.5815251,
+              45.4939109
+            ],
+            [
+              -73.5815695,
+              45.4939356
+            ],
+            [
+              -73.5816361,
+              45.493881
+            ],
+            [
+              -73.5816866,
+              45.4939067
+            ],
+            [
+              -73.5818368,
+              45.4937817
+            ],
+            [
+              -73.5816988,
+              45.4937062
+            ],
+            [
+              -73.5816877,
+              45.4937074
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/349671888",
+      "properties": {
+        "@id": "way/349671888",
+        "addr:city": "Montréal",
+        "addr:housenumber": "3183",
+        "addr:province": "QC",
+        "addr:street": "Rue Saint-Jacques",
+        "amenity": "community_centre",
+        "building": "yes",
+        "name": "Montréal Autochtone - Native Montreal"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.5808237,
+              45.4835347
+            ],
+            [
+              -73.5805519,
+              45.4833359
+            ],
+            [
+              -73.580405,
+              45.4834301
+            ],
+            [
+              -73.5806779,
+              45.4836234
+            ],
+            [
+              -73.5808237,
+              45.4835347
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/363150208",
+      "properties": {
+        "@id": "way/363150208",
+        "addr:housenumber": "1800",
+        "addr:street": "Letourneau",
+        "amenity": "community_centre",
+        "building": "residential",
+        "building:levels": "3",
+        "check_date": "2025-04-02",
+        "description": "Maison autogéré, anarchiste et activiste du Montréal.",
+        "facebook": "https://www.facebook.com/lecentresocial/",
+        "name": "Centre Social l'Achoppe",
+        "roof:levels": "0",
+        "roof:shape": "flat",
+        "website": "https://assoarmu.wordpress.com/"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.5381377,
+              45.5517099
+            ],
+            [
+              -73.5380498,
+              45.5518357
+            ],
+            [
+              -73.5380645,
+              45.5518407
+            ],
+            [
+              -73.5380506,
+              45.5518606
+            ],
+            [
+              -73.5381358,
+              45.5518898
+            ],
+            [
+              -73.5381494,
+              45.5518703
+            ],
+            [
+              -73.5381646,
+              45.5518755
+            ],
+            [
+              -73.5381686,
+              45.5518674
+            ],
+            [
+              -73.538237,
+              45.5517743
+            ],
+            [
+              -73.5382548,
+              45.5517464
+            ],
+            [
+              -73.5382421,
+              45.551742
+            ],
+            [
+              -73.5382485,
+              45.551733
+            ],
+            [
+              -73.5381581,
+              45.551702
+            ],
+            [
+              -73.5381498,
+              45.551714
+            ],
+            [
+              -73.5381377,
+              45.5517099
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/402040738",
+      "properties": {
+        "@id": "way/402040738",
+        "addr:city": "Montréal",
+        "addr:housenumber": "8370",
+        "addr:postcode": "H1R 3G6",
+        "addr:street": "Boulevard Lacordaire",
+        "amenity": "community_centre",
+        "building": "public",
+        "name": "Centre Leonardo Da Vinci",
+        "phone": "+1-514-955-8370",
+        "website": "https://cldv.ca/fr/"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.597439,
+              45.5858001
+            ],
+            [
+              -73.5973368,
+              45.5857021
+            ],
+            [
+              -73.597279,
+              45.5857316
+            ],
+            [
+              -73.5971733,
+              45.5856302
+            ],
+            [
+              -73.5971338,
+              45.585621
+            ],
+            [
+              -73.5971259,
+              45.5856135
+            ],
+            [
+              -73.5975801,
+              45.5853813
+            ],
+            [
+              -73.5974103,
+              45.5852187
+            ],
+            [
+              -73.5974226,
+              45.5852124
+            ],
+            [
+              -73.5973979,
+              45.5851888
+            ],
+            [
+              -73.5975832,
+              45.5850941
+            ],
+            [
+              -73.5974308,
+              45.584948
+            ],
+            [
+              -73.5972354,
+              45.5850479
+            ],
+            [
+              -73.5973159,
+              45.5851251
+            ],
+            [
+              -73.5968509,
+              45.5853627
+            ],
+            [
+              -73.5968662,
+              45.5853773
+            ],
+            [
+              -73.596602,
+              45.5855123
+            ],
+            [
+              -73.5967147,
+              45.5856204
+            ],
+            [
+              -73.596846,
+              45.5857462
+            ],
+            [
+              -73.5967666,
+              45.5857868
+            ],
+            [
+              -73.5969967,
+              45.5860073
+            ],
+            [
+              -73.5970816,
+              45.5859639
+            ],
+            [
+              -73.5971039,
+              45.5859526
+            ],
+            [
+              -73.5971228,
+              45.5859707
+            ],
+            [
+              -73.5973873,
+              45.5858356
+            ],
+            [
+              -73.597381,
+              45.5858296
+            ],
+            [
+              -73.597439,
+              45.5858001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/484744324",
+      "properties": {
+        "@id": "way/484744324",
+        "amenity": "community_centre",
+        "building": "yes",
+        "name": "Centre communautaire Painter",
+        "operator": "Ville de Montréal",
+        "website": "https://montreal.ca/lieux/centre-communautaire-painter"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.6761688,
+              45.5292162
+            ],
+            [
+              -73.676212,
+              45.5291405
+            ],
+            [
+              -73.6761987,
+              45.5291367
+            ],
+            [
+              -73.6761031,
+              45.5291093
+            ],
+            [
+              -73.6760322,
+              45.5291323
+            ],
+            [
+              -73.675975,
+              45.5291154
+            ],
+            [
+              -73.6759425,
+              45.5291055
+            ],
+            [
+              -73.675909,
+              45.5291633
+            ],
+            [
+              -73.6759081,
+              45.5291982
+            ],
+            [
+              -73.6758973,
+              45.5291907
+            ],
+            [
+              -73.67579,
+              45.5291614
+            ],
+            [
+              -73.6757191,
+              45.5292882
+            ],
+            [
+              -73.6757872,
+              45.5293069
+            ],
+            [
+              -73.6758985,
+              45.5293375
+            ],
+            [
+              -73.6759307,
+              45.5292825
+            ],
+            [
+              -73.6759351,
+              45.5292734
+            ],
+            [
+              -73.6759386,
+              45.5292633
+            ],
+            [
+              -73.6759385,
+              45.5292524
+            ],
+            [
+              -73.6759779,
+              45.5292769
+            ],
+            [
+              -73.6760636,
+              45.5293014
+            ],
+            [
+              -73.6760849,
+              45.5292659
+            ],
+            [
+              -73.6760957,
+              45.5292686
+            ],
+            [
+              -73.6761504,
+              45.529252
+            ],
+            [
+              -73.6761635,
+              45.529248
+            ],
+            [
+              -73.6761474,
+              45.5292235
+            ],
+            [
+              -73.6761688,
+              45.5292162
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/486275815",
+      "properties": {
+        "@id": "way/486275815",
+        "addr:city": "Montréal",
+        "addr:housenumber": "2901",
+        "addr:province": "QC",
+        "addr:street": "Boulevard Gouin Est",
+        "amenity": "community_centre",
+        "building": "yes",
+        "name": "Institut Pacifique",
+        "website": "https://institutpacifique.com/"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.6529919,
+              45.5824768
+            ],
+            [
+              -73.6532654,
+              45.582588
+            ],
+            [
+              -73.6533991,
+              45.5824267
+            ],
+            [
+              -73.6531256,
+              45.5823156
+            ],
+            [
+              -73.6530489,
+              45.5824081
+            ],
+            [
+              -73.6529919,
+              45.5824768
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/499766799",
+      "properties": {
+        "@id": "way/499766799",
+        "addr:city": "Montréal",
+        "addr:housenumber": "3001",
+        "addr:province": "QC",
+        "addr:street": "Rue De Louvain Est",
+        "amenity": "community_centre",
+        "building": "commercial",
+        "name": "Centre Lasallien Saint-Michel"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.6322237,
+              45.5719813
+            ],
+            [
+              -73.6323997,
+              45.5717792
+            ],
+            [
+              -73.6323143,
+              45.5717428
+            ],
+            [
+              -73.6323459,
+              45.571706
+            ],
+            [
+              -73.6319382,
+              45.5715347
+            ],
+            [
+              -73.6317982,
+              45.5716877
+            ],
+            [
+              -73.6318278,
+              45.5716993
+            ],
+            [
+              -73.6317498,
+              45.5717913
+            ],
+            [
+              -73.6319437,
+              45.5718758
+            ],
+            [
+              -73.6319555,
+              45.5718631
+            ],
+            [
+              -73.631973,
+              45.5718708
+            ],
+            [
+              -73.6322237,
+              45.5719813
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/655129595",
+      "properties": {
+        "@id": "way/655129595",
+        "amenity": "community_centre",
+        "attribution": "Natural Resources Canada",
+        "building": "office",
+        "canvec:CODE": "2010082",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "internet_access:operator": "ZAP",
+        "internet_access:password": "no",
+        "internet_access:ssid": "MTLWiFi",
+        "name": "Centre communautaire Marcel-Giroux",
+        "roof:shape": "flat",
+        "source": "CanVec_Import_2009"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.5766582,
+              45.4594528
+            ],
+            [
+              -73.5767985,
+              45.4594596
+            ],
+            [
+              -73.5768047,
+              45.459396
+            ],
+            [
+              -73.5766644,
+              45.4593892
+            ],
+            [
+              -73.5766773,
+              45.4592577
+            ],
+            [
+              -73.5764536,
+              45.4592469
+            ],
+            [
+              -73.5764597,
+              45.4591819
+            ],
+            [
+              -73.5762066,
+              45.459173
+            ],
+            [
+              -73.5761949,
+              45.4592926
+            ],
+            [
+              -73.5762173,
+              45.4592936
+            ],
+            [
+              -73.5762134,
+              45.4593334
+            ],
+            [
+              -73.5761851,
+              45.459332
+            ],
+            [
+              -73.5761748,
+              45.4594373
+            ],
+            [
+              -73.5762031,
+              45.4594387
+            ],
+            [
+              -73.5761948,
+              45.4595237
+            ],
+            [
+              -73.5766491,
+              45.4595455
+            ],
+            [
+              -73.5766582,
+              45.4594528
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/710573533",
+      "properties": {
+        "@id": "way/710573533",
+        "addr:city": "Montréal",
+        "addr:housenumber": "8060",
+        "addr:postcode": "H2R 2S9",
+        "addr:province": "QC",
+        "addr:street": "Avenue Christophe-Colomb",
+        "amenity": "community_centre",
+        "building": "yes",
+        "name": "Centre Culturel Roumain de Montréal"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.6241201,
+              45.5476379
+            ],
+            [
+              -73.6242903,
+              45.5474428
+            ],
+            [
+              -73.6239367,
+              45.5472915
+            ],
+            [
+              -73.6237838,
+              45.5474667
+            ],
+            [
+              -73.6240587,
+              45.5475843
+            ],
+            [
+              -73.6240413,
+              45.5476042
+            ],
+            [
+              -73.6241201,
+              45.5476379
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/787515156",
+      "properties": {
+        "@id": "way/787515156",
+        "addr:city": "Montréal",
+        "addr:housenumber": "10780",
+        "addr:street": "Rue Laverdure",
+        "amenity": "community_centre",
+        "building": "yes",
+        "name": "Centre communautaire Ahuntsic"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.6720926,
+              45.5525692
+            ],
+            [
+              -73.672237,
+              45.5523302
+            ],
+            [
+              -73.6721015,
+              45.55229
+            ],
+            [
+              -73.6720663,
+              45.5523482
+            ],
+            [
+              -73.6719499,
+              45.5523138
+            ],
+            [
+              -73.6719799,
+              45.5522641
+            ],
+            [
+              -73.6718638,
+              45.5522297
+            ],
+            [
+              -73.671729,
+              45.552453
+            ],
+            [
+              -73.6718409,
+              45.5524861
+            ],
+            [
+              -73.6718668,
+              45.5524432
+            ],
+            [
+              -73.6719929,
+              45.5524806
+            ],
+            [
+              -73.6719626,
+              45.5525307
+            ],
+            [
+              -73.6720926,
+              45.5525692
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/795265479",
+      "properties": {
+        "@id": "way/795265479",
+        "addr:city": "Montréal",
+        "addr:housenumber": "911",
+        "addr:province": "QC",
+        "addr:street": "Rue Jean-Talon Est",
+        "amenity": "community_centre",
+        "building": "yes",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "internet_access:operator": "ZAP",
+        "internet_access:password": "no",
+        "internet_access:ssid": "MTLWiFi",
+        "name": "Maison de la culture Claude-Léveillée",
+        "website": "https://montreal.ca/lieux/maison-de-la-culture-claude-leveillee"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.6138189,
+              45.5415355
+            ],
+            [
+              -73.6133992,
+              45.5413552
+            ],
+            [
+              -73.6133823,
+              45.5413799
+            ],
+            [
+              -73.6133473,
+              45.5413627
+            ],
+            [
+              -73.6132929,
+              45.5414227
+            ],
+            [
+              -73.6131665,
+              45.5413693
+            ],
+            [
+              -73.6131802,
+              45.5414244
+            ],
+            [
+              -73.613204,
+              45.5415191
+            ],
+            [
+              -73.6130398,
+              45.5417028
+            ],
+            [
+              -73.613075,
+              45.5417175
+            ],
+            [
+              -73.6130524,
+              45.5417423
+            ],
+            [
+              -73.6134629,
+              45.5419298
+            ],
+            [
+              -73.6135218,
+              45.5418639
+            ],
+            [
+              -73.6135558,
+              45.5418814
+            ],
+            [
+              -73.6137993,
+              45.5416185
+            ],
+            [
+              -73.613759,
+              45.5416047
+            ],
+            [
+              -73.6138189,
+              45.5415355
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1003040290",
+      "properties": {
+        "@id": "way/1003040290",
+        "addr:city": "Montréal",
+        "addr:housenumber": "5380",
+        "addr:postcode": "H3X 1J2",
+        "addr:province": "Québec",
+        "addr:street": "Avenue Bourret",
+        "amenity": "community_centre",
+        "building": "yes",
+        "name": "Centre Communautaire des Juifs de Russie",
+        "name:en": "Jewish Russian Community Center of Montreal",
+        "official_name": "David And Eda Schottenstein Chabad Community Centre",
+        "religion": "jewish"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.6401822,
+              45.4866647
+            ],
+            [
+              -73.6402514,
+              45.486581
+            ],
+            [
+              -73.6399404,
+              45.4864436
+            ],
+            [
+              -73.639861,
+              45.4865319
+            ],
+            [
+              -73.6400714,
+              45.4866162
+            ],
+            [
+              -73.6401822,
+              45.4866647
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1078368305",
+      "properties": {
+        "@id": "way/1078368305",
+        "addr:housenumber": "6630",
+        "addr:street": "Avenue Papineau",
+        "amenity": "community_centre",
+        "building": "yes",
+        "building:levels": "2",
+        "name": "Action Vie Montréal",
+        "official_name": "Action Communautaire de la Vie Montréalaise",
+        "short_name": "ACVM",
+        "website": "https://www.actionviemontreal.com/"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.5990853,
+              45.5441464
+            ],
+            [
+              -73.5991852,
+              45.544041
+            ],
+            [
+              -73.5992206,
+              45.5440037
+            ],
+            [
+              -73.5990576,
+              45.5439279
+            ],
+            [
+              -73.5989224,
+              45.5440706
+            ],
+            [
+              -73.5990853,
+              45.5441464
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1078368337",
+      "properties": {
+        "@id": "way/1078368337",
+        "addr:housenumber": "6865",
+        "addr:street": "Avenue Christophe-Colomb",
+        "amenity": "community_centre",
+        "building": "yes",
+        "building:levels": "4",
+        "name": "La Maisonnée"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.6066513,
+              45.5402933
+            ],
+            [
+              -73.6065618,
+              45.5403916
+            ],
+            [
+              -73.6068763,
+              45.5405321
+            ],
+            [
+              -73.6069658,
+              45.5404338
+            ],
+            [
+              -73.6066513,
+              45.5402933
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1158638229",
+      "properties": {
+        "@id": "way/1158638229",
+        "addr:city": "Montréal",
+        "addr:housenumber": "11991",
+        "addr:postcode": "H1E 2E5",
+        "addr:province": "Québec",
+        "addr:street": "Avenue Pierre Baillargeon",
+        "amenity": "community_centre",
+        "building": "yes",
+        "congregation": "Salesians of Don Bosco (SDB)",
+        "denomination": "catholic",
+        "email": "info@dbylc.com",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "internet_access:operator": "ZAP",
+        "internet_access:password": "no",
+        "internet_access:ssid": "MTLWiFi",
+        "name": "Don Bosco Youth Leadership Center",
+        "operator": "Salesians of Don Bosco Canada",
+        "operator:type": "religious",
+        "phone": "+1 514-648-4348",
+        "religion": "christian",
+        "website": "https://www.dbylc.com"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.5762552,
+              45.6412238
+            ],
+            [
+              -73.5760809,
+              45.6410625
+            ],
+            [
+              -73.5760983,
+              45.6410522
+            ],
+            [
+              -73.5760286,
+              45.6410044
+            ],
+            [
+              -73.5760239,
+              45.64101
+            ],
+            [
+              -73.575985,
+              45.6409851
+            ],
+            [
+              -73.5759696,
+              45.6409875
+            ],
+            [
+              -73.5759501,
+              45.6409753
+            ],
+            [
+              -73.5759716,
+              45.6409584
+            ],
+            [
+              -73.5758657,
+              45.640889
+            ],
+            [
+              -73.5757993,
+              45.6409378
+            ],
+            [
+              -73.575751,
+              45.6409069
+            ],
+            [
+              -73.5755874,
+              45.6410334
+            ],
+            [
+              -73.5755907,
+              45.6410466
+            ],
+            [
+              -73.5756189,
+              45.641077
+            ],
+            [
+              -73.5757396,
+              45.6411886
+            ],
+            [
+              -73.5757289,
+              45.6411938
+            ],
+            [
+              -73.5757611,
+              45.64122
+            ],
+            [
+              -73.5757691,
+              45.6412172
+            ],
+            [
+              -73.575816,
+              45.6412618
+            ],
+            [
+              -73.5758556,
+              45.6412997
+            ],
+            [
+              -73.5758905,
+              45.6413335
+            ],
+            [
+              -73.5759126,
+              45.6413541
+            ],
+            [
+              -73.5760011,
+              45.6414151
+            ],
+            [
+              -73.5762552,
+              45.6412238
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1256982444",
+      "properties": {
+        "@id": "way/1256982444",
+        "addr:city": "Montréal",
+        "addr:housenumber": "5005",
+        "addr:postcode": "H1M 2J9",
+        "addr:province": "Québec",
+        "addr:street": "Rue Du Quesne",
+        "amenity": "community_centre",
+        "building": "civic",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "internet_access:operator": "ZAP",
+        "internet_access:password": "no",
+        "internet_access:ssid": "MTLWiFi",
+        "name": "Centre Duquesne"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.5495111,
+              45.5786526
+            ],
+            [
+              -73.5493437,
+              45.5788988
+            ],
+            [
+              -73.5494442,
+              45.5789323
+            ],
+            [
+              -73.5496117,
+              45.5786861
+            ],
+            [
+              -73.5495111,
+              45.5786526
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1545501336",
+      "properties": {
+        "@id": "way/1545501336",
+        "addr:city": "Montréal",
+        "addr:housenumber": "5043",
+        "addr:postcode": "H2T 1V1",
+        "addr:province": "QC",
+        "addr:street": "Rue Saint-Dominique",
+        "amenity": "community_centre",
+        "building": "yes",
+        "community_centre": "cultural_centre",
+        "name": "Centre des musiciens du monde",
+        "website": "https://centredesmusiciensdumonde.com/",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.5914101,
+              45.5235333
+            ],
+            [
+              -73.5914651,
+              45.5235576
+            ],
+            [
+              -73.5914386,
+              45.523587
+            ],
+            [
+              -73.5913963,
+              45.5236341
+            ],
+            [
+              -73.5914667,
+              45.5236651
+            ],
+            [
+              -73.5915336,
+              45.5235908
+            ],
+            [
+              -73.5916012,
+              45.5236206
+            ],
+            [
+              -73.5916928,
+              45.5235187
+            ],
+            [
+              -73.5917213,
+              45.5235312
+            ],
+            [
+              -73.5917801,
+              45.5234659
+            ],
+            [
+              -73.5915586,
+              45.5233681
+            ],
+            [
+              -73.5914101,
+              45.5235333
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/458912995",
+      "properties": {
+        "@id": "node/458912995",
+        "amenity": "community_centre",
+        "check_date:opening_hours": "2026-11-29",
+        "name": "Table des regroupements provinciaux d'organismes communautaires et bénévoles",
+        "opening_hours:signed": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5696629,
+          45.5127742
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/913885741",
+      "properties": {
+        "@id": "node/913885741",
+        "addr:city": "Montreal",
+        "addr:housenumber": "850",
+        "addr:postcode": "H3J 0A1",
+        "addr:street": "Rue Dominion",
+        "amenity": "community_centre",
+        "name": "Centre communautaire Saint-Antoine 50+"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5776735,
+          45.4877051
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2422318905",
+      "properties": {
+        "@id": "node/2422318905",
+        "addr:housenumber": "1713",
+        "addr:street": "Rue Atateken",
+        "amenity": "community_centre",
+        "name": "Centre de soir Denise-Massé",
+        "website": "http://www.denise-masse.ca/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5606229,
+          45.5191886
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2422318992",
+      "properties": {
+        "@id": "node/2422318992",
+        "addr:housenumber": "1575",
+        "addr:street": "Rue Atateken",
+        "amenity": "community_centre",
+        "community_centre:for": "lgbtq",
+        "lgbtq": "primary",
+        "name": "L'asterisk",
+        "website": "https://www.lasterisk.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5590646,
+          45.5184737
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2445308609",
+      "properties": {
+        "@id": "node/2445308609",
+        "addr:city": "Monttréal",
+        "addr:housename": "Caserne 48",
+        "addr:housenumber": "3622",
+        "addr:postcode": "H1W 1J1",
+        "addr:street": "Rue Hochelaga",
+        "amenity": "community_centre",
+        "automatic_door": "no",
+        "entrance": "yes",
+        "name": "La Caserne 18-30",
+        "operator": "CCSE Maisonneuve",
+        "phone": "+1 514 872 4498",
+        "social_facility": "social_centre",
+        "source": "local_knowledge;website",
+        "website": "https://www.caserne1830.ca/",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5507927,
+          45.5473973
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2484176776",
+      "properties": {
+        "@id": "node/2484176776",
+        "addr:city": "Montréal",
+        "addr:housenumber": "3882",
+        "addr:province": "QC",
+        "addr:street": "Rue Wellington",
+        "amenity": "community_centre",
+        "check_date": "2024-08-04",
+        "max_age": "17",
+        "min_age": "12",
+        "name": "Maison des Jeunes Point de Mire",
+        "note": "Pour les 12 à 17 ans",
+        "opening_hours": "Mo-Th 15:00-22:00; Fr off; Sa off; Su off",
+        "phone": "+1-514-767-9301",
+        "website": "https://www.facebook.com/mdjpointdemire/",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5666647,
+          45.4651289
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2496131050",
+      "properties": {
+        "@id": "node/2496131050",
+        "addr:housenumber": "8628",
+        "addr:postcode": "H1L 2M4",
+        "addr:province": "QC",
+        "addr:street": "Rue Hochelaga Est",
+        "addr:suburb": "Mercier-Hochelaga-Maisonneuve",
+        "amenity": "community_centre",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "internet_access:operator": "Île Sans Fil",
+        "name": "Café Sésame",
+        "phone": "+1 514 493 7656",
+        "website": "https://www.lesesame.org/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.520251,
+          45.600475
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2496131060",
+      "properties": {
+        "@id": "node/2496131060",
+        "addr:housenumber": "4450",
+        "addr:postcode": "H2J 2W9",
+        "addr:province": "QC",
+        "addr:street": "Rue Saint-Hubert",
+        "addr:suburb": "Le Plateau-Mont-Royal",
+        "amenity": "community_centre",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "internet_access:operator": "Île Sans Fil",
+        "name": "Centre de services communautaires du Monastère",
+        "phone": "+1 514 521 9191",
+        "website": "https://www.cscmonastere.org/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5810067,
+          45.5253476
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2496131097",
+      "properties": {
+        "@id": "node/2496131097",
+        "addr:housenumber": "7110",
+        "addr:postcode": "H2A 3C4",
+        "addr:province": "QC",
+        "addr:street": "8e Avenue",
+        "addr:suburb": "Villeray-Saint-Michel-PE",
+        "amenity": "community_centre",
+        "internet_access": "wlan",
+        "name": "Loisirs communautaires Saint-Michel",
+        "phone": "+1 514 872 3498",
+        "website": "https://www.everyoneweb.fr/lcsm"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5992063,
+          45.5564087
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2500174455",
+      "properties": {
+        "@id": "node/2500174455",
+        "addr:housenumber": "1375",
+        "addr:postcode": "H4L 5K3",
+        "addr:province": "QC",
+        "addr:street": "Rue Grenet",
+        "addr:suburb": "Saint-Laurent",
+        "amenity": "community_centre",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "internet_access:operator": "Île Sans Fil",
+        "name": "Centre des Loisirs de Saint-Laurent",
+        "opening_hours": "Mo-Fr 08:00-21:00; Sa-Su 09:00-17:00",
+        "phone": "+1 514 855 6000",
+        "website": "https://montreal.ca/lieux/centre-des-loisirs-de-saint-laurent"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6908893,
+          45.5141591
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2500174457",
+      "properties": {
+        "@id": "node/2500174457",
+        "addr:city": "Montréal",
+        "addr:housenumber": "5700",
+        "addr:postcode": "H3W 3E8",
+        "addr:province": "QC",
+        "addr:street": "Avenue de Westbury",
+        "addr:suburb": "Côte-des-Neiges–NDG",
+        "amenity": "community_centre",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "internet_access:operator": "Île Sans Fil",
+        "name": "Cummings Centre for Senoirs",
+        "phone": "+1 514 342 1234",
+        "website": "https://www.cummingscentre.org/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6368478,
+          45.4894972
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4058675976",
+      "properties": {
+        "@id": "node/4058675976",
+        "addr:city": "Montréal",
+        "addr:housenumber": "429",
+        "addr:postcode": "H2L 2N9",
+        "addr:province": "QC",
+        "addr:street": "Avenue Viger Est",
+        "amenity": "community_centre",
+        "community_centre": "cultural_centre",
+        "email": "info@unionfrancaisedemontreal.org",
+        "name": "Union française de Montréal",
+        "outdoor_seating": "no",
+        "phone": "+1 514 845 5195",
+        "website": "https://www.unionfrancaisedemontreal.org/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5555192,
+          45.5122856
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4374599386",
+      "properties": {
+        "@id": "node/4374599386",
+        "addr:city": "Verdun",
+        "addr:housenumber": "262",
+        "addr:postcode": "H3E 1C9",
+        "addr:province": "QC",
+        "addr:street": "Rue Elgar",
+        "amenity": "community_centre",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "internet_access:operator": "ZAP",
+        "internet_access:password": "no",
+        "internet_access:ssid": "MTLWiFi",
+        "name": "Centre communautaire Elgar",
+        "operator": "Ville de Montréal",
+        "smoking": "no",
+        "website": "https://montreal.ca/en/places/centre-communautaire-elgar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5474463,
+          45.4568673
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4388301289",
+      "properties": {
+        "@id": "node/4388301289",
+        "addr:housenumber": "4054",
+        "addr:postcode": "H4P 1V5",
+        "addr:street": "Rue Jean-Talon Ouest",
+        "amenity": "community_centre",
+        "cuisine": "diner",
+        "name": "Chabad of The Town",
+        "opening_hours": "Mo-Th 09:00-16:00; Fr 09:00-14:00; Sa,Su off",
+        "phone": "+1-514-342-1777",
+        "website": "https://www.chabadtmr.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6446392,
+          45.5006636
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4415323042",
+      "properties": {
+        "@id": "node/4415323042",
+        "addr:city": "Montréal",
+        "addr:housenumber": "805",
+        "addr:province": "QC",
+        "addr:street": "Rue Manoogian",
+        "amenity": "community_centre",
+        "name": "Centre Alex Manoogian"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6671562,
+          45.517219
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4415323043",
+      "properties": {
+        "@id": "node/4415323043",
+        "addr:city": "Montréal",
+        "addr:housenumber": "825",
+        "addr:province": "QC",
+        "addr:street": "Rue Manoogian",
+        "amenity": "community_centre",
+        "name": "Centre culturel arménien Tékéyan",
+        "name:en": "Tekeyan Armenian Community Center",
+        "name:fr": "Centre culturel arménien Tékéyan",
+        "operator": "Association cutlurelle arménienne Tékéyan",
+        "operator:en": "Teyekan Armenian Cultural Association",
+        "operator:fr": "Association cutlurelle arménienne Tékéyan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.667434,
+          45.5166562
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4485352089",
+      "properties": {
+        "@id": "node/4485352089",
+        "amenity": "community_centre",
+        "name": "Centre socioculturel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.8817747,
+          45.488149
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4485575693",
+      "properties": {
+        "@id": "node/4485575693",
+        "addr:city": "Montréal",
+        "addr:housenumber": "55",
+        "addr:postcode": "H2N 1A4",
+        "addr:province": "QC",
+        "addr:street": "Rue de Louvain Ouest",
+        "addr:unit": "480",
+        "amenity": "community_centre",
+        "name": "Eastern Bloc",
+        "name:fr": "Eastern Bloc",
+        "website": "https://easternbloc.ca/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6556682,
+          45.5445086
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4486738500",
+      "properties": {
+        "@id": "node/4486738500",
+        "amenity": "community_centre",
+        "name": "Centre Communautaire Notre-Dame-de-Grâce"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6163389,
+          45.4775031
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4551777994",
+      "properties": {
+        "@id": "node/4551777994",
+        "addr:housenumber": "8825",
+        "addr:postcode": "H2M 2B2",
+        "addr:street": "Avenue André-Grasset",
+        "amenity": "community_centre",
+        "internet_access": "wlan",
+        "name": "Domaine Saint Supice",
+        "name:fr": "Domaine Saint Supice",
+        "opening_hours": "Mo-Su 08:00-23:00",
+        "phone": "+1-514-942-9775"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6342088,
+          45.5572816
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5189640460",
+      "properties": {
+        "@id": "node/5189640460",
+        "addr:city": "Montréal",
+        "addr:housenumber": "2075",
+        "addr:postcode": "H2L 2Y4",
+        "addr:province": "QC",
+        "addr:street": "Rue Plessis",
+        "amenity": "community_centre",
+        "community_centre:for": "lgbtq",
+        "email": "info@ccglm.org",
+        "facebook": "cclgbtqplus",
+        "lgbtq": "primary",
+        "name": "Centre communautaire LGBTQ+ de Montréal",
+        "opening_hours": "Mo,We 13:00-20:00; Tu-Su 13:00-18:00; Sa off",
+        "phone": "+1-514-528-8424",
+        "website": "http://www.cclgbtqplus.org/",
+        "wikidata": "Q17623881",
+        "wikipedia": "fr:Centre communautaire LGBTQ+ de Montréal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5618335,
+          45.5243074
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5233630692",
+      "properties": {
+        "@id": "node/5233630692",
+        "amenity": "community_centre",
+        "name": "Maison des Jeunes de la Côte-des-Neiges"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6316259,
+          45.5052121
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5649506329",
+      "properties": {
+        "@id": "node/5649506329",
+        "addr:city": "Montréal",
+        "addr:housenumber": "105",
+        "addr:postcode": "H2X 1G9",
+        "addr:street": "Rue Ontario Est",
+        "amenity": "community_centre",
+        "name": "Le Centre communautaire du Faubourg Saint-Laurent",
+        "name:fr": "Le Centre communautaire du Faubourg Saint-Laurent",
+        "office": "government",
+        "website": "https://www.economiesocialemontreal.net/repertoire/entreprises/centre-communautaire-du-faubourg-saint-laurent"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5666197,
+          45.5124182
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5676717522",
+      "properties": {
+        "@id": "node/5676717522",
+        "addr:city": "Montréal",
+        "addr:housenumber": "3819",
+        "addr:postcode": "H2L3A7",
+        "addr:province": "QC",
+        "addr:street": "Avenue Calixa-Lavallée",
+        "amenity": "community_centre",
+        "check_date": "2024-08-17",
+        "internet_access": "wlan",
+        "name": "Centre Culturel Calixa Lavallée",
+        "name:fr": "Centre Culturel Calixa Lavallée",
+        "phone": "+1-514-872-3947",
+        "website": "https://artneuf.net/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5693956,
+          45.5270684
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5699716732",
+      "properties": {
+        "@id": "node/5699716732",
+        "addr:housenumber": "12125",
+        "addr:street": "Rue Notre-Dame Est",
+        "amenity": "community_centre",
+        "name": "Centre Communautaire Roussin",
+        "opening_hours": "Mo-Th 08:30-20:00; Fr 08:30-18:00; Sa-Su 08:30-12:30",
+        "operator": "Ville de Montréal",
+        "operator:type": "public",
+        "operator:wikidata": "Q340",
+        "phone": "+1 514 645 4519",
+        "website": "https://montreal.ca/lieux/centre-communautaire-roussin"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.4905122,
+          45.6406658
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6035644386",
+      "properties": {
+        "@id": "node/6035644386",
+        "addr:city": "Montréal",
+        "addr:housenumber": "8155",
+        "addr:province": "QC",
+        "addr:street": "Rue Rousselot",
+        "amenity": "community_centre",
+        "email": "centrejaponais@bellnet.ca",
+        "name": "Centre culturel canadien japonais (CCCJ)",
+        "phone": "+1-514-728-1996",
+        "website": "http://www.jcccm-cccjm.ca"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6219291,
+          45.551455
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6074430797",
+      "properties": {
+        "@id": "node/6074430797",
+        "addr:city": "Montréal",
+        "addr:housenumber": "1900",
+        "addr:postcode": "H3K 2A4",
+        "addr:province": "QC",
+        "addr:street": "Rue Le Ber",
+        "amenity": "community_centre",
+        "description": "Un organisme à but non lucratif qui réunit des citoyen.ne.s des organismes culturels, communautaires, libertaires ou issus de l’économie sociale.",
+        "name": "Bâtiment 7",
+        "operator": "Bâtiment 7",
+        "start_date": "2009",
+        "website": "https://www.batiment7.org/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5523233,
+          45.4810209
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6266236207",
+      "properties": {
+        "@id": "node/6266236207",
+        "addr:housenumber": "1710",
+        "addr:street": "Beaudry",
+        "amenity": "community_centre",
+        "name": "Comité social centre-sud",
+        "opening_hours": "Mo-Fr 09:00-16:00",
+        "phone": "+1-514-596-7092",
+        "website": "https://comitesocialcentresud.wordpress.com"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5595201,
+          45.5201915
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6417576833",
+      "properties": {
+        "@id": "node/6417576833",
+        "amenity": "community_centre",
+        "name": "Centre Communautaire Notre-Dame-de-Grâce"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6137607,
+          45.4761447
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6699520193",
+      "properties": {
+        "@id": "node/6699520193",
+        "amenity": "community_centre",
+        "name": "Centre D'Encadrement Pour Jeunes Femmes Immigrantes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6922589,
+          45.521948
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6713313278",
+      "properties": {
+        "@id": "node/6713313278",
+        "amenity": "community_centre",
+        "name": "Centre des Femmes de Saint-Laurent"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6762068,
+          45.5103747
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6719539273",
+      "properties": {
+        "@id": "node/6719539273",
+        "addr:housenumber": "7985",
+        "amenity": "community_centre",
+        "name": "Le Châteaubriand"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5903374,
+          45.6313844
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6826775989",
+      "properties": {
+        "@id": "node/6826775989",
+        "amenity": "community_centre",
+        "community_centre": "meeting_room",
+        "name": "Forêt Dorée"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5471339,
+          45.52844
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7058688353",
+      "properties": {
+        "@id": "node/7058688353",
+        "amenity": "community_centre",
+        "name": "Seena Cultural Centre"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6233499,
+          45.4615102
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7433980016",
+      "properties": {
+        "@id": "node/7433980016",
+        "amenity": "community_centre",
+        "name": "Service des Loisirs et du Développement communautaire",
+        "operator": "Ville de Montréal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6979665,
+          45.544152
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7433980034",
+      "properties": {
+        "@id": "node/7433980034",
+        "addr:city": "Montréal",
+        "addr:housenumber": "3401",
+        "addr:postcode": "H4J 1L5",
+        "addr:province": "QC",
+        "addr:street": "Rue Olivar Asselin",
+        "amenity": "community_centre",
+        "name": "Centre Communautaire Arménien"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6973274,
+          45.5326577
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8034221766",
+      "properties": {
+        "@id": "node/8034221766",
+        "addr:city": "Montréal",
+        "addr:housenumber": "3904",
+        "addr:postcode": "H4C 1R1",
+        "addr:province": "Québec",
+        "addr:street": "Rue Notre-Dame Ouest",
+        "amenity": "community_centre",
+        "name": "Famijeunes",
+        "website": "https://www.famijeunes.org/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5828903,
+          45.4783758
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8353784922",
+      "properties": {
+        "@id": "node/8353784922",
+        "addr:city": "Montréal",
+        "addr:housenumber": "6585",
+        "addr:postcode": "H3S 2A5",
+        "addr:province": "QC",
+        "addr:street": "Chemin de la Côte-des-Neiges",
+        "amenity": "community_centre",
+        "name": "Centre APpleton",
+        "operator": "Ville de Montréal",
+        "operator:type": "government"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6353751,
+          45.502471
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8512069830",
+      "properties": {
+        "@id": "node/8512069830",
+        "addr:city": "Montréal",
+        "addr:housenumber": "29A",
+        "addr:province": "Québec",
+        "addr:street": "Avenue Shamrock",
+        "amenity": "community_centre",
+        "automated": "no",
+        "button_operated": "no",
+        "door": "hinged",
+        "entrance": "staircase",
+        "name": "Grupo Alcoholicos Anonimos Una Luz en Montreal",
+        "opening_hours:signed": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6166618,
+          45.5345285
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8929765713",
+      "properties": {
+        "@id": "node/8929765713",
+        "addr:city": "Montréal",
+        "addr:housenumber": "2876",
+        "addr:postcode": "H3S 1H3",
+        "addr:street": "Rue Goyer",
+        "amenity": "community_centre",
+        "community_centre:for": "muslim",
+        "name": "Centre Communautaire Darlington",
+        "religion": "muslim"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6301395,
+          45.5099892
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9203485748",
+      "properties": {
+        "@id": "node/9203485748",
+        "amenity": "community_centre",
+        "automatic_door": "yes",
+        "entrance": "yes",
+        "name": "Chalet du parc Willibrord",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5744794,
+          45.4592242
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9578145721",
+      "properties": {
+        "@id": "node/9578145721",
+        "addr:city": "Montréal",
+        "addr:housenumber": "10905",
+        "addr:postcode": "H2C 0A8",
+        "addr:province": "QC",
+        "addr:street": "Rue Basile-Routhier",
+        "amenity": "community_centre",
+        "name": "Pavillon d'accueil du Parcours Gouin",
+        "operator": "Ville de Montréal",
+        "operator:type": "public",
+        "website": "https://parcoursgouin.ca"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6726728,
+          45.5574804
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9589814576",
+      "properties": {
+        "@id": "node/9589814576",
+        "addr:city": "Montréal",
+        "addr:housenumber": "10300",
+        "addr:province": "QC",
+        "addr:street": "Rue Lajeunesse",
+        "amenity": "community_centre",
+        "name": "Maison de la culture Ahuntsic",
+        "opening_hours": "Tu-Fr 13:00-17:00; Sa,Su 11:00-17:00",
+        "operator": "Ville de Montréal",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.66257,
+          45.5534721
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9838796805",
+      "properties": {
+        "@id": "node/9838796805",
+        "addr:city": "Montréal",
+        "addr:housenumber": "15",
+        "addr:province": "QC",
+        "addr:street": "Avenue Highlands",
+        "amenity": "community_centre",
+        "name": "Centre communautaire Lasalle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6570656,
+          45.4259154
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9841568741",
+      "properties": {
+        "@id": "node/9841568741",
+        "addr:city": "Montréal",
+        "addr:housenumber": "8700",
+        "addr:province": "QC",
+        "addr:street": "Rue Hardy",
+        "amenity": "community_centre",
+        "name": "Centre récréatif et communautaire de LaSalle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6359041,
+          45.4331582
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9912528946",
+      "properties": {
+        "@id": "node/9912528946",
+        "amenity": "community_centre",
+        "check_date": "2022-08-27",
+        "check_date:opening_hours": "2022-08-27",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "name": "Centre communautaire Saint-Raymond",
+        "name:fr": "Centre communautaire Saint-Raymond",
+        "operator:type": "government",
+        "source": "survey",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6083537,
+          45.4696079
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9921734625",
+      "properties": {
+        "@id": "node/9921734625",
+        "addr:city": "Montréal",
+        "addr:housenumber": "2825",
+        "addr:province": "QC",
+        "addr:street": "Boulevard Henri-Bourassa Est",
+        "amenity": "community_centre",
+        "name": "Centre communautaire et culturel Doux Refuge"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6518566,
+          45.5810693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9921746996",
+      "properties": {
+        "@id": "node/9921746996",
+        "addr:city": "Montréal",
+        "addr:housenumber": "2574",
+        "addr:province": "QC",
+        "addr:street": "Rue Fleury Est",
+        "amenity": "community_centre",
+        "name": "Cercle des fermières d'Ahuntsic"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6462611,
+          45.5765622
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10782168351",
+      "properties": {
+        "@id": "node/10782168351",
+        "addr:city": "Montréal",
+        "addr:housenumber": "5111",
+        "addr:province": "QC",
+        "addr:street": "Rue Paré",
+        "amenity": "community_centre",
+        "name": "Centre communautaire de la Savane"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6539512,
+          45.4981534
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10785319349",
+      "properties": {
+        "@id": "node/10785319349",
+        "addr:city": "Montréal",
+        "addr:housenumber": "6875",
+        "addr:postcode": "H3W 3E4",
+        "addr:province": "QC",
+        "addr:street": "Boulevard Décarie",
+        "amenity": "community_centre",
+        "name": "Centre Communautaire MADA",
+        "name:en": "MADA Community Center",
+        "name:fr": "Centre Communautaire MADA",
+        "religion": "jewish"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6482293,
+          45.4925403
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10790392222",
+      "properties": {
+        "@id": "node/10790392222",
+        "addr:city": "Montréal",
+        "addr:housenumber": "4844",
+        "addr:postcode": "H3W 1A4",
+        "addr:province": "QC",
+        "addr:street": "Avenue de Courtrai",
+        "amenity": "community_centre",
+        "community_centre:for": "muslim",
+        "name": "Noor Cultural Center",
+        "operator:type": "private",
+        "religion": "muslim"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6460896,
+          45.4966704
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10790565935",
+      "properties": {
+        "@id": "node/10790565935",
+        "addr:city": "Montréal",
+        "addr:housenumber": "5120",
+        "addr:postcode": "H3W 1A7",
+        "addr:province": "QC",
+        "addr:street": "Avenue de Courtrai",
+        "addr:unit": "170",
+        "amenity": "community_centre",
+        "name": "Chabad Chai Center Jewish Community Center",
+        "religion": "jewish"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6476315,
+          45.4949269
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10812287958",
+      "properties": {
+        "@id": "node/10812287958",
+        "addr:city": "Montréal",
+        "addr:housenumber": "3781",
+        "addr:province": "QC",
+        "addr:street": "Rue Villeray",
+        "amenity": "community_centre",
+        "name": "Centre communautaire turc"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.599598,
+          45.5661588
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10870591530",
+      "properties": {
+        "@id": "node/10870591530",
+        "addr:city": "Montréal",
+        "addr:housenumber": "201",
+        "addr:province": "QC",
+        "addr:street": "Rue Berlioz",
+        "amenity": "community_centre",
+        "name": "La Station",
+        "website": "https://www.actionpreventionverdun.org/la-station/",
+        "wikidata": "Q7069911"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5444403,
+          45.4599431
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10873396353",
+      "properties": {
+        "@id": "node/10873396353",
+        "addr:housenumber": "6970",
+        "addr:street": "Rue Marquette",
+        "amenity": "community_centre",
+        "name": "Bureau de la communauté haïtienne de Montréal",
+        "opening_hours": "Mo-Fr 09:00-17:00",
+        "short_name": "BCHM",
+        "website": "https://www.bchm.ca/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6046514,
+          45.545744
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10968514578",
+      "properties": {
+        "@id": "node/10968514578",
+        "addr:city": "Montréal",
+        "addr:housenumber": "2170",
+        "addr:province": "QC",
+        "addr:street": "Avenue Charland",
+        "amenity": "community_centre",
+        "name": "Fondaiton kurde du Québec / Komela Kurda li Quebec"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6414068,
+          45.5684289
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11018712307",
+      "properties": {
+        "@id": "node/11018712307",
+        "addr:housenumber": "2705",
+        "addr:street": "Rue Masson",
+        "amenity": "community_centre",
+        "name": "Centre Masson",
+        "phone": "+1 514-872-6610",
+        "website": "https://montreal.ca/lieux/centre-dactivites-masson"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5760216,
+          45.5465834
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11034593337",
+      "properties": {
+        "@id": "node/11034593337",
+        "addr:housenumber": "5675",
+        "addr:street": "Rue Lafond",
+        "amenity": "community_centre",
+        "name": "Centre Communautaire Petite-Côte"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5767636,
+          45.5542371
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11060931105",
+      "properties": {
+        "@id": "node/11060931105",
+        "amenity": "community_centre",
+        "check_date": "2025-08-03",
+        "name": "A deux mains"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6278904,
+          45.46569
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11389765573",
+      "properties": {
+        "@id": "node/11389765573",
+        "amenity": "community_centre",
+        "name": "Église Sainte Rita"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6582737,
+          45.5546743
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11429231195",
+      "properties": {
+        "@id": "node/11429231195",
+        "addr:city": "Montréal",
+        "addr:housenumber": "5945",
+        "addr:province": "Québec",
+        "addr:street": "Rue Cartier",
+        "alt_name": "Grande Salle",
+        "amenity": "community_centre",
+        "capacity": "720",
+        "name": "Salle St-Jean Berchmans",
+        "website": "http://st-jean-berchmans.org/location.html"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5912418,
+          45.541864
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11429231196",
+      "properties": {
+        "@id": "node/11429231196",
+        "addr:city": "Montréal",
+        "addr:housenumber": "5945",
+        "addr:province": "Québec",
+        "addr:street": "Rue Cartier",
+        "amenity": "community_centre",
+        "capacity": "100",
+        "name": "Salle Cartier",
+        "website": "http://st-jean-berchmans.org/location.html"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5914763,
+          45.5418411
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11476851442",
+      "properties": {
+        "@id": "node/11476851442",
+        "addr:city": "Montréal",
+        "addr:housenumber": "9269",
+        "addr:province": "QC",
+        "addr:street": "Rue Lajeunesse",
+        "amenity": "community_centre",
+        "bicycle:repair": "yes",
+        "internet_access": "yes",
+        "internet_access:fee": "no",
+        "name": "Espace des Possibles Ahuntsic",
+        "operator": "Solon Collectif",
+        "repair": "assisted_self_service",
+        "website": "https://solon-collectif.org/action/espace-des-possibles-ahuntsic/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6478483,
+          45.5494244
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11610321913",
+      "properties": {
+        "@id": "node/11610321913",
+        "addr:city": "Montréal",
+        "addr:housenumber": "7111",
+        "addr:province": "QC",
+        "addr:street": "Avenue des Érables",
+        "amenity": "community_centre",
+        "name": "Centre Saint-Barthélemy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6033784,
+          45.5504392
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11768941454",
+      "properties": {
+        "@id": "node/11768941454",
+        "addr:city": "Montréal",
+        "addr:housenumber": "12225",
+        "addr:postcode": "H4J 2N7",
+        "addr:province": "QC",
+        "addr:street": "Rue Grenet",
+        "amenity": "community_centre",
+        "name": "Centre culturel et communautaire de Cartierville",
+        "operator": "Ville de Montréal",
+        "short_name": "4C"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.715764,
+          45.5299944
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11769857470",
+      "properties": {
+        "@id": "node/11769857470",
+        "addr:housenumber": "5105",
+        "addr:street": "Avenue De Gaspé",
+        "amenity": "community_centre",
+        "name": "5150 Gaspé - Bâtiment"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5912225,
+          45.5250236
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11775723128",
+      "properties": {
+        "@id": "node/11775723128",
+        "amenity": "community_centre",
+        "name": "L’Orangeraie"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5684468,
+          45.5123561
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11886363799",
+      "properties": {
+        "@id": "node/11886363799",
+        "addr:city": "Montréal",
+        "addr:housenumber": "4725",
+        "addr:province": "QC",
+        "addr:street": "Avenue Van Horne",
+        "amenity": "community_centre",
+        "name": "Centre communautaire des Phillippines - Centre Famas",
+        "name:en": "Famas Center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6368654,
+          45.4949022
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11972625853",
+      "properties": {
+        "@id": "node/11972625853",
+        "addr:city": "Montréal",
+        "addr:housenumber": "333",
+        "addr:province": "QC",
+        "addr:street": "Rue De Castelnau Est",
+        "amenity": "community_centre",
+        "name": "Associacao Dos Pais Montreal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6180016,
+          45.5382299
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11972778899",
+      "properties": {
+        "@id": "node/11972778899",
+        "addr:city": "Montréal",
+        "addr:housenumber": "7537",
+        "addr:province": "QC",
+        "addr:street": "Rue Saint-Hubert",
+        "amenity": "community_centre",
+        "community_center:for": "senior",
+        "name": "FADOQ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6185997,
+          45.5432942
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11973285004",
+      "properties": {
+        "@id": "node/11973285004",
+        "addr:city": "Montréal",
+        "addr:housenumber": "8043",
+        "addr:province": "QC",
+        "addr:street": "Rue Saint-Hubert",
+        "amenity": "community_centre",
+        "community_centre:for": "women",
+        "name": "Centre des femmes d'ici et d'ailleurs",
+        "phone": "+1-514-495-7728",
+        "website": "https://www.cdfia.net/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.625326,
+          45.5461085
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12080575065",
+      "properties": {
+        "@id": "node/12080575065",
+        "amenity": "community_centre",
+        "attribution": "Natural Resources Canada",
+        "canvec:CODE": "2010422",
+        "name": "CRCS Saint-Zotique",
+        "source": "CanVec_Import_2009"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5838414,
+          45.4727774
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12118820820",
+      "properties": {
+        "@id": "node/12118820820",
+        "addr:housenumber": "5132",
+        "addr:street": "Rue Wellington",
+        "amenity": "community_centre",
+        "check_date": "2024-08-18",
+        "name": "Réseau D'Entreaide de Verdun",
+        "opening_hours": "Mo 16:00-18:00; Tu off; We off; Th off; Fr off; Sa off; Su off",
+        "website": "https://reseaudentraidedeverdun.wordpress.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.567561,
+          45.4549793
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12216383501",
+      "properties": {
+        "@id": "node/12216383501",
+        "amenity": "community_centre",
+        "name": "QPIRG",
+        "opening_hours": "Mo-Th 12:00-18:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5797583,
+          45.4956586
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12255731343",
+      "properties": {
+        "@id": "node/12255731343",
+        "addr:housenumber": "65",
+        "addr:street": "Rue Saint-Viateur Est",
+        "amenity": "community_centre",
+        "check_date": "2025-05-31",
+        "check_date:opening_hours": "2025-05-31",
+        "community_centre": "family_centre",
+        "name": "La Maison Boussonnière",
+        "opening_hours": "Mo,Tu,Fr,Sa 09:30-12:30",
+        "website": "https://maisonbuissonniere.org/",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5981988,
+          45.5268851
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12346483636",
+      "properties": {
+        "@id": "node/12346483636",
+        "addr:city": "Montréal",
+        "addr:housenumber": "9227",
+        "addr:province": "QC",
+        "addr:street": "Boulevard Saint-Michel",
+        "amenity": "community_centre",
+        "name": "Centre communautaire La Patience"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6307409,
+          45.5734566
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12348738702",
+      "properties": {
+        "@id": "node/12348738702",
+        "addr:city": "Montréal",
+        "addr:housenumber": "9162",
+        "addr:province": "QC",
+        "addr:street": "Boulevard Saint-Michel",
+        "amenity": "community_centre",
+        "name": "Maison de la Famille de St-Michel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6292293,
+          45.5722188
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12401302321",
+      "properties": {
+        "@id": "node/12401302321",
+        "addr:housenumber": "4126",
+        "addr:street": "Saint-Denis",
+        "addr:unit": "301",
+        "amenity": "community_centre",
+        "community_centre:for": "lgbtq",
+        "name": "Centre de solidarité lesbienne",
+        "opening_hours": "Mo-Th 09:00-16:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.577162,
+          45.5211895
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12442432501",
+      "properties": {
+        "@id": "node/12442432501",
+        "amenity": "community_centre",
+        "contact:facebook": "Espace.des.Possibles.Petite.Patrie",
+        "internet_access": "wlan",
+        "name": "Espace des possibles"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6014959,
+          45.5375559
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12496155686",
+      "properties": {
+        "@id": "node/12496155686",
+        "addr:borough": "Rivière-des-Prairies",
+        "addr:city": "Montréal",
+        "addr:housenumber": "9140",
+        "addr:province": "QC",
+        "addr:street": "Boulevard Perras",
+        "amenity": "community_centre",
+        "name": "Centre Communautaire Rivière-Des-Prairies",
+        "operator": "Ville de Montréal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5773889,
+          45.6503773
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12532722745",
+      "properties": {
+        "@id": "node/12532722745",
+        "amenity": "community_centre",
+        "name": "La Maison d'Haïti"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6235691,
+          45.5706852
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12680478437",
+      "properties": {
+        "@id": "node/12680478437",
+        "addr:borough": "Outremont",
+        "addr:city": "Montréal",
+        "addr:housenumber": "999",
+        "addr:postcode": "H2V 3E6",
+        "addr:province": "QC",
+        "addr:street": "Avenue McEachran",
+        "amenity": "community_centre",
+        "community_centre": "community_hall",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "internet_access:operator": "ZAP",
+        "internet_access:password": "no",
+        "internet_access:ssid": "MTLWiFi",
+        "name": "Centre communautaire intergénérationnel",
+        "operator": "Ville de Montréal",
+        "short_name": "CCI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6193007,
+          45.5199437
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12793693738",
+      "properties": {
+        "@id": "node/12793693738",
+        "addr:city": "Montréal",
+        "addr:housenumber": "7626",
+        "addr:postcode": "H2R2N6",
+        "addr:province": "QC",
+        "addr:street": "Rue Saint-Hubert",
+        "amenity": "community_centre",
+        "community_center:for": "senior",
+        "name": "Centre des aînés de Villeray",
+        "website": "https://ainesvilleray.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6202127,
+          45.5437932
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12847979961",
+      "properties": {
+        "@id": "node/12847979961",
+        "addr:city": "Montréal",
+        "addr:housenumber": "8042",
+        "addr:province": "QC",
+        "addr:street": "Rue Saint-Hubert",
+        "amenity": "community_centre",
+        "community_center:for": "senior",
+        "name": "Vers Vous"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6255808,
+          45.545976
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13013530644",
+      "properties": {
+        "@id": "node/13013530644",
+        "addr:city": "Montreal",
+        "addr:housenumber": "2",
+        "addr:postcode": "H2Y 4B2",
+        "addr:province": "Quebec",
+        "addr:street": "De la Commune St W",
+        "amenity": "community_centre",
+        "check_date": "2026-05-18",
+        "community_centre": "cultural_centre",
+        "name": "Montreal Science Centre",
+        "opening_hours": "Mo-Su 10:00-17:00",
+        "website": "https://www.centredessciencesdemontreal.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5513296,
+          45.5046468
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13027153760",
+      "properties": {
+        "@id": "node/13027153760",
+        "addr:city": "Montréal",
+        "addr:housenumber": "1200",
+        "addr:street": "Rue du Sussex",
+        "amenity": "community_centre",
+        "community_centre": "cultural_centre",
+        "name": "Centre Sanaaq",
+        "operator": "Ville de Montréal",
+        "operator:type": "public"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5815394,
+          45.4892702
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13049317310",
+      "properties": {
+        "@id": "node/13049317310",
+        "amenity": "community_centre",
+        "community_centre": "community_hall",
+        "name": "Centrevie LifeCenter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.7017434,
+          45.5197642
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13049341582",
+      "properties": {
+        "@id": "node/13049341582",
+        "amenity": "community_centre",
+        "community_centre": "events_venue",
+        "name": "Salle de réception Sofia",
+        "name:en": "Sofia Reception Hall"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6479488,
+          45.4327818
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13327295138",
+      "properties": {
+        "@id": "node/13327295138",
+        "addr:housenumber": "2381",
+        "addr:street": "Rue De Biencourt",
+        "amenity": "community_centre",
+        "community_centre:for": "senior",
+        "entrance": "yes",
+        "operator": "Alternatives Communautaires d'habitation et d'intervention de milieu",
+        "operator:fr": "Alternatives Communautaires d'habitation et d'intervention de milieu",
+        "operator:short": "ACHIM",
+        "operator:short:fr": "ACHIM",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5958624,
+          45.4589625
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13594303870",
+      "properties": {
+        "@id": "node/13594303870",
+        "addr:city": "Montréal",
+        "addr:housenumber": "4521",
+        "addr:postcode": "H2T 1R2",
+        "addr:province": "QC",
+        "addr:street": "Boulevard Saint-Laurent",
+        "amenity": "community_centre",
+        "community_centre": "community_hall",
+        "email": "info@leministere.ca",
+        "name": "Le Ministère",
+        "phone": "+1-514-666-2326",
+        "website": "https://leministere.ca/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5868242,
+          45.5204539
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13747084684",
+      "properties": {
+        "@id": "node/13747084684",
+        "addr:housenumber": "5161",
+        "addr:street": "Wellington",
+        "amenity": "community_centre",
+        "description": "The Suspicious Fish provides our participants with the space, the structure, the giggles, and the awe.",
+        "name": "Suspicious Fish",
+        "opening_hours": "Su 10:00-14:00; We 18:00-21:00",
+        "phone": "+1-438-328-0232",
+        "website": "https://www.suspiciousfish.org/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5679613,
+          45.4548112
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13782817292",
+      "properties": {
+        "@id": "node/13782817292",
+        "addr:housenumber": "5691",
+        "addr:street": "Boulevard Saint-Laurent",
+        "amenity": "community_centre",
+        "check_date": "2026-09-13",
+        "community_centre": "cultural_centre",
+        "internet_access": "wlan",
+        "internet_access:fee": "customers",
+        "name": "¡Espace Amalgame?",
+        "payment:american_express": "yes",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "website": "https://espace-amalgame.com/",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6010493,
+          45.5269443
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13923391245",
+      "properties": {
+        "@id": "node/13923391245",
+        "addr:housenumber": "43",
+        "addr:street": "Rue des Soeurs-Grises",
+        "amenity": "community_centre",
+        "community_centre": "cultural_centre",
+        "name": "Espace culturel des Productions Feux Sacrés",
+        "phone": "+1 514-840-8815",
+        "website": "https://www.productionsfeuxsacres.ca/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5540665,
+          45.4986975
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14214730228",
+      "properties": {
+        "@id": "node/14214730228",
+        "addr:city": "Montréal",
+        "addr:housenumber": "2110",
+        "addr:province": "QC",
+        "addr:street": "Rue Mackay",
+        "amenity": "community_centre",
+        "community_centre:for": "lgbtq",
+        "contact:instagram": "centreforgenderadvocacy",
+        "lgbtq": "primary",
+        "lgbtq:transgender": "primary",
+        "name": "Centre for Gender Advocacy",
+        "name:en": "Centre for Gender Advocacy",
+        "name:fr": "Centre de lutte contre l'oppression des genres",
+        "opening_hours": "Tu-Th 15:00-17:00",
+        "toilets": "yes",
+        "toilets:access": "customers",
+        "toilets:wheelchair": "limited",
+        "website": "https://genderadvocacy.org/",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5797874,
+          45.4969987
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14255617473",
+      "properties": {
+        "@id": "node/14255617473",
+        "addr:city": "Montreal",
+        "addr:housenumber": "10780",
+        "addr:postcode": "H3L 2L9",
+        "addr:province": "Québec",
+        "addr:street": "rue laverdure",
+        "amenity": "community_centre",
+        "name": "Solidarité Ahuntsic",
+        "website": "https://solidariteahuntsic.org/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6719604,
+          45.5523968
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14269344282",
+      "properties": {
+        "@id": "node/14269344282",
+        "addr:city": "Montréal",
+        "addr:housenumber": "2110",
+        "addr:province": "QC",
+        "addr:street": "Rue Mackay",
+        "amenity": "community_centre",
+        "check_date": "2026-10-06",
+        "community_centre:for": "lgbtq",
+        "contact:instagram": "QueerConcordia",
+        "description": "Non-profit association and on-campus resource centre for the 2SLGBTQIA+ community and allies.",
+        "description:en": "Non-profit association and on-campus resource centre for the 2SLGBTQIA+ community and allies.",
+        "description:fr": "Association à but non lucratif et centre de ressources pour la communauté 2ELGBTQIA+ et allié·es.",
+        "email": "general@queerconcordia.ca",
+        "level": "1",
+        "lgbtq": "primary",
+        "name": "Queer Concordia",
+        "name:en": "Queer Concordia",
+        "name:fr": "Queer Concordia",
+        "opening_hours": "Mo-Th 11:00-16:00; Fr off || \"by appointment\"",
+        "phone": "+1 438-519-1337",
+        "website": "https://queerconcordia.ca/",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5798191,
+          45.4969642
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,3584 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-11-30T22:58:06Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "way/19912993",
+      "properties": {
+        "@id": "way/19912993",
+        "amenity": "library",
+        "building": "university",
+        "building:levels": "8",
+        "learning": "university",
+        "material": "concrete",
+        "name": "McLennan Library Building",
+        "name:fr": "Pavillon McLennan de la Bibliothèque",
+        "wheelchair": "yes",
+        "wikidata": "Q6802196",
+        "wikipedia": "en:McLennan Library Building"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.5764052,
+              45.5031376
+            ],
+            [
+              -73.576375,
+              45.5031223
+            ],
+            [
+              -73.5763602,
+              45.5031363
+            ],
+            [
+              -73.5762487,
+              45.5030847
+            ],
+            [
+              -73.5762635,
+              45.503069
+            ],
+            [
+              -73.5760827,
+              45.5029833
+            ],
+            [
+              -73.5760712,
+              45.5029934
+            ],
+            [
+              -73.5759603,
+              45.5029408
+            ],
+            [
+              -73.5759705,
+              45.5029296
+            ],
+            [
+              -73.5759351,
+              45.5029122
+            ],
+            [
+              -73.5758832,
+              45.5029619
+            ],
+            [
+              -73.5758187,
+              45.5029328
+            ],
+            [
+              -73.5757947,
+              45.5029594
+            ],
+            [
+              -73.5758122,
+              45.5029678
+            ],
+            [
+              -73.5757203,
+              45.5030631
+            ],
+            [
+              -73.5757021,
+              45.5030565
+            ],
+            [
+              -73.5756786,
+              45.5030809
+            ],
+            [
+              -73.5756933,
+              45.5030875
+            ],
+            [
+              -73.5755984,
+              45.5031846
+            ],
+            [
+              -73.5755826,
+              45.5031775
+            ],
+            [
+              -73.5755604,
+              45.5032011
+            ],
+            [
+              -73.5755797,
+              45.5032109
+            ],
+            [
+              -73.5754821,
+              45.5033106
+            ],
+            [
+              -73.5754642,
+              45.5033037
+            ],
+            [
+              -73.5754417,
+              45.5033258
+            ],
+            [
+              -73.5755026,
+              45.5033555
+            ],
+            [
+              -73.5754557,
+              45.5034042
+            ],
+            [
+              -73.5754913,
+              45.5034215
+            ],
+            [
+              -73.5754985,
+              45.5034138
+            ],
+            [
+              -73.57561,
+              45.5034679
+            ],
+            [
+              -73.5756444,
+              45.5034846
+            ],
+            [
+              -73.5757537,
+              45.5035365
+            ],
+            [
+              -73.5757899,
+              45.5035544
+            ],
+            [
+              -73.5758982,
+              45.5036069
+            ],
+            [
+              -73.5758897,
+              45.5036169
+            ],
+            [
+              -73.5759228,
+              45.5036321
+            ],
+            [
+              -73.5759366,
+              45.5036187
+            ],
+            [
+              -73.5759737,
+              45.5035829
+            ],
+            [
+              -73.5760362,
+              45.5036113
+            ],
+            [
+              -73.5760611,
+              45.5035868
+            ],
+            [
+              -73.5760467,
+              45.5035794
+            ],
+            [
+              -73.5760878,
+              45.5035369
+            ],
+            [
+              -73.5761235,
+              45.5035013
+            ],
+            [
+              -73.5761405,
+              45.503484
+            ],
+            [
+              -73.5761545,
+              45.5034907
+            ],
+            [
+              -73.5761777,
+              45.5034644
+            ],
+            [
+              -73.5761648,
+              45.5034589
+            ],
+            [
+              -73.5762105,
+              45.5034128
+            ],
+            [
+              -73.5762483,
+              45.5033712
+            ],
+            [
+              -73.5762583,
+              45.503361
+            ],
+            [
+              -73.5762728,
+              45.5033673
+            ],
+            [
+              -73.5762956,
+              45.5033456
+            ],
+            [
+              -73.5762816,
+              45.503337
+            ],
+            [
+              -73.576331,
+              45.5032864
+            ],
+            [
+              -73.576369,
+              45.5032476
+            ],
+            [
+              -73.5763783,
+              45.5032391
+            ],
+            [
+              -73.5763912,
+              45.5032451
+            ],
+            [
+              -73.5764157,
+              45.5032206
+            ],
+            [
+              -73.5763552,
+              45.5031913
+            ],
+            [
+              -73.5764052,
+              45.5031376
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/20168923",
+      "properties": {
+        "@id": "way/20168923",
+        "amenity": "library",
+        "building": "university",
+        "learning": "university",
+        "name": "Redpath Library Building",
+        "name:fr": "Pavillon Redpath de la Bibliothèque",
+        "wheelchair": "yes",
+        "wikidata": "Q4405650",
+        "wikipedia:en": "Redpath Hall"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.5762243,
+              45.5035214
+            ],
+            [
+              -73.5766859,
+              45.503744
+            ],
+            [
+              -73.5767318,
+              45.5036978
+            ],
+            [
+              -73.5769174,
+              45.5037875
+            ],
+            [
+              -73.5770548,
+              45.503854
+            ],
+            [
+              -73.5770691,
+              45.5038609
+            ],
+            [
+              -73.5772941,
+              45.503624
+            ],
+            [
+              -73.5772359,
+              45.5035969
+            ],
+            [
+              -73.5768936,
+              45.5034376
+            ],
+            [
+              -73.5765721,
+              45.5032879
+            ],
+            [
+              -73.5764987,
+              45.503252
+            ],
+            [
+              -73.576495,
+              45.5032502
+            ],
+            [
+              -73.5764547,
+              45.5032899
+            ],
+            [
+              -73.5764177,
+              45.5033277
+            ],
+            [
+              -73.5763325,
+              45.5034095
+            ],
+            [
+              -73.5763112,
+              45.5034311
+            ],
+            [
+              -73.5762931,
+              45.5034499
+            ],
+            [
+              -73.5762243,
+              45.5035214
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/23028929",
+      "properties": {
+        "@id": "way/23028929",
+        "addr:city": "Montréal",
+        "addr:housenumber": "475",
+        "addr:postcode": "H2L 5C4",
+        "addr:province": "Québec",
+        "addr:street": "Boulevard De Maisonneuve Est",
+        "air_conditioning": "yes",
+        "amenity": "library",
+        "building": "civic",
+        "building:levels": "5",
+        "building:levels:underground": "3",
+        "building:material": "glass",
+        "check_date": "2026-11-29",
+        "check_date:opening_hours": "2026-11-29",
+        "internet_access": "wlan",
+        "internet_access:fee": "customers",
+        "internet_access:ssid": "BAnQ_Public",
+        "name": "Grande Bibliothèque",
+        "name:formal": "Grande Bibliothèque",
+        "opening_hours": "Tu-Fr 09:00-21:00; Sa-Su 09:00-17:00; Mo off",
+        "opening_hours:url": "http://www.banq.qc.ca/a_propos_banq/informations_pratiques/grande_bibliotheque/index.html",
+        "operator": "Bibliothèque et Archives nationales du Québec",
+        "phone": "+1-514-873-1100",
+        "ref:isil": "QMBN",
+        "roof:shape": "flat",
+        "short_name": "BAnQ",
+        "website": "http://www.banq.qc.ca",
+        "wheelchair": "yes",
+        "wikidata": "Q3114903",
+        "wikipedia": "fr:Grande Bibliothèque"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.5616657,
+              45.5148674
+            ],
+            [
+              -73.5616607,
+              45.5148722
+            ],
+            [
+              -73.5616339,
+              45.5148981
+            ],
+            [
+              -73.5615936,
+              45.5149368
+            ],
+            [
+              -73.5616029,
+              45.514943
+            ],
+            [
+              -73.5616085,
+              45.5149467
+            ],
+            [
+              -73.5616205,
+              45.5149548
+            ],
+            [
+              -73.5616714,
+              45.5149889
+            ],
+            [
+              -73.5616764,
+              45.5149923
+            ],
+            [
+              -73.5616814,
+              45.5149956
+            ],
+            [
+              -73.5618087,
+              45.515081
+            ],
+            [
+              -73.5616446,
+              45.5152498
+            ],
+            [
+              -73.5616408,
+              45.5152537
+            ],
+            [
+              -73.561637,
+              45.5152576
+            ],
+            [
+              -73.5616123,
+              45.515283
+            ],
+            [
+              -73.5615798,
+              45.5153165
+            ],
+            [
+              -73.5615907,
+              45.5153225
+            ],
+            [
+              -73.5616305,
+              45.5153442
+            ],
+            [
+              -73.5622228,
+              45.5156651
+            ],
+            [
+              -73.5622856,
+              45.5156966
+            ],
+            [
+              -73.5623232,
+              45.5157142
+            ],
+            [
+              -73.5625022,
+              45.5157986
+            ],
+            [
+              -73.5626043,
+              45.515847
+            ],
+            [
+              -73.5626076,
+              45.5158482
+            ],
+            [
+              -73.5628114,
+              45.5159215
+            ],
+            [
+              -73.5630191,
+              45.5159962
+            ],
+            [
+              -73.5630617,
+              45.5159514
+            ],
+            [
+              -73.5630697,
+              45.5159429
+            ],
+            [
+              -73.5630863,
+              45.5159253
+            ],
+            [
+              -73.5632436,
+              45.5157614
+            ],
+            [
+              -73.5632461,
+              45.5157589
+            ],
+            [
+              -73.563258,
+              45.5157276
+            ],
+            [
+              -73.5632597,
+              45.5157231
+            ],
+            [
+              -73.563262,
+              45.5157172
+            ],
+            [
+              -73.5632697,
+              45.5156972
+            ],
+            [
+              -73.5632848,
+              45.5156583
+            ],
+            [
+              -73.5632918,
+              45.51564
+            ],
+            [
+              -73.563254,
+              45.5156223
+            ],
+            [
+              -73.5631991,
+              45.5155966
+            ],
+            [
+              -73.5630075,
+              45.515507
+            ],
+            [
+              -73.5628595,
+              45.5154377
+            ],
+            [
+              -73.5616657,
+              45.5148674
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/47225509",
+      "properties": {
+        "@id": "way/47225509",
+        "addr:city": "Montréal",
+        "addr:housenumber": "1080",
+        "addr:street": "Avenue Dollard",
+        "amenity": "library",
+        "attribution": "Natural Resources Canada",
+        "building": "yes",
+        "building:levels": "2",
+        "canvec:CODE": "2010252",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "internet_access:operator": "ZAP",
+        "internet_access:password": "no",
+        "internet_access:ssid": "MTLWiFi",
+        "name": "Bibliothèque L’Octogone",
+        "opening_hours": "Mo-Th 10:00-21:00; Fr-Su 10:00-17:00",
+        "phone": "+1-514-367-6384",
+        "source": "CanVec_Import_2009;bing",
+        "website": "https://montreal.ca/lieux/bibliotheque-loctogone",
+        "wheelchair": "yes",
+        "wikimedia_commons": "Category:Bibliothèque L'Octogone"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.6238698,
+              45.4239273
+            ],
+            [
+              -73.6236488,
+              45.4239207
+            ],
+            [
+              -73.6235328,
+              45.4239962
+            ],
+            [
+              -73.6235222,
+              45.4241286
+            ],
+            [
+              -73.6233935,
+              45.4242212
+            ],
+            [
+              -73.6233438,
+              45.4242192
+            ],
+            [
+              -73.6232759,
+              45.4241698
+            ],
+            [
+              -73.6230396,
+              45.4243235
+            ],
+            [
+              -73.6231363,
+              45.4243984
+            ],
+            [
+              -73.6231387,
+              45.4244423
+            ],
+            [
+              -73.6232118,
+              45.4245754
+            ],
+            [
+              -73.6232892,
+              45.4245753
+            ],
+            [
+              -73.6233201,
+              45.424439
+            ],
+            [
+              -73.6234522,
+              45.4244417
+            ],
+            [
+              -73.6234391,
+              45.4246663
+            ],
+            [
+              -73.6238181,
+              45.4246759
+            ],
+            [
+              -73.6238302,
+              45.4245904
+            ],
+            [
+              -73.6239205,
+              45.4245419
+            ],
+            [
+              -73.623929,
+              45.4243966
+            ],
+            [
+              -73.6238562,
+              45.4243455
+            ],
+            [
+              -73.6238699,
+              45.4242417
+            ],
+            [
+              -73.6240139,
+              45.4241421
+            ],
+            [
+              -73.6239844,
+              45.4241183
+            ],
+            [
+              -73.6239884,
+              45.4240106
+            ],
+            [
+              -73.6238698,
+              45.4239273
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/47332145",
+      "properties": {
+        "@id": "way/47332145",
+        "addr:city": "Montréal",
+        "addr:housenumber": "3100",
+        "addr:postcode": "H3T 1N8",
+        "addr:province": "Québec",
+        "addr:street": "Rue Jean-Brillant",
+        "amenity": "library",
+        "attribution": "Natural Resources Canada",
+        "building": "university",
+        "building:levels": "6",
+        "canvec:CODE": "2010252",
+        "layer": "1",
+        "name": "Pavillon Samuel-Bronfman;Bibliothèque des lettres et sciences humaines",
+        "opening_hours": "Mo-Su 07:00-23:00",
+        "operator": "Université de Montréal",
+        "source": "CanVec_Import_2009"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.6168328,
+              45.49908
+            ],
+            [
+              -73.6166036,
+              45.4991185
+            ],
+            [
+              -73.6166446,
+              45.499259
+            ],
+            [
+              -73.6165902,
+              45.4992694
+            ],
+            [
+              -73.616533,
+              45.4992795
+            ],
+            [
+              -73.6164354,
+              45.4992968
+            ],
+            [
+              -73.616005,
+              45.499371
+            ],
+            [
+              -73.6158172,
+              45.4995906
+            ],
+            [
+              -73.6161873,
+              45.4997459
+            ],
+            [
+              -73.6162063,
+              45.4997537
+            ],
+            [
+              -73.6163002,
+              45.4996465
+            ],
+            [
+              -73.6166053,
+              45.4995928
+            ],
+            [
+              -73.6166571,
+              45.4995836
+            ],
+            [
+              -73.6167122,
+              45.4995736
+            ],
+            [
+              -73.6167539,
+              45.4995667
+            ],
+            [
+              -73.6167638,
+              45.4995898
+            ],
+            [
+              -73.6168652,
+              45.4995731
+            ],
+            [
+              -73.6169026,
+              45.4995876
+            ],
+            [
+              -73.6169979,
+              45.4994757
+            ],
+            [
+              -73.6169768,
+              45.4994688
+            ],
+            [
+              -73.6170231,
+              45.4994136
+            ],
+            [
+              -73.6170312,
+              45.4994186
+            ],
+            [
+              -73.617043,
+              45.499423
+            ],
+            [
+              -73.6171585,
+              45.4992869
+            ],
+            [
+              -73.6170835,
+              45.4992551
+            ],
+            [
+              -73.6171275,
+              45.4992018
+            ],
+            [
+              -73.6170136,
+              45.499156
+            ],
+            [
+              -73.6170342,
+              45.4991294
+            ],
+            [
+              -73.616894,
+              45.4990716
+            ],
+            [
+              -73.6168328,
+              45.49908
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/92160984",
+      "properties": {
+        "@id": "way/92160984",
+        "addr:city": "Montréal",
+        "addr:housenumber": "3131",
+        "addr:postcode": "H1Y 1M4",
+        "addr:street": "Boulevard Rosemont",
+        "amenity": "library",
+        "building": "yes",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "internet_access:operator": "ZAP",
+        "internet_access:password": "no",
+        "internet_access:ssid": "MTLWiFi",
+        "name": "Bibliothèque de Rosemont",
+        "opening_hours": "Mo,We-Fr 10:00-18:00; Tu 13:00-20:00; Sa 10:00-17:00; Su 10:00-17:00",
+        "phone": "+1-514-872-4701",
+        "website": "https://montreal.ca/lieux/bibliotheque-de-rosemont",
+        "wikidata": "Q81843719"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.5825357,
+              45.5520618
+            ],
+            [
+              -73.5825501,
+              45.5520381
+            ],
+            [
+              -73.5823107,
+              45.5519668
+            ],
+            [
+              -73.5823393,
+              45.5519182
+            ],
+            [
+              -73.5824341,
+              45.5517637
+            ],
+            [
+              -73.5822717,
+              45.5517153
+            ],
+            [
+              -73.5821636,
+              45.551893
+            ],
+            [
+              -73.582134,
+              45.5519418
+            ],
+            [
+              -73.5821579,
+              45.5519489
+            ],
+            [
+              -73.5821874,
+              45.5519577
+            ],
+            [
+              -73.5821728,
+              45.5519817
+            ],
+            [
+              -73.5821503,
+              45.5520188
+            ],
+            [
+              -73.5822148,
+              45.552038
+            ],
+            [
+              -73.5822314,
+              45.5520106
+            ],
+            [
+              -73.5822666,
+              45.5520211
+            ],
+            [
+              -73.5822395,
+              45.5520656
+            ],
+            [
+              -73.5823651,
+              45.552103
+            ],
+            [
+              -73.5824883,
+              45.5521397
+            ],
+            [
+              -73.5825357,
+              45.5520618
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/158242593",
+      "properties": {
+        "@id": "way/158242593",
+        "addr:city": "Montréal",
+        "addr:housenumber": "5290",
+        "addr:postcode": "H3T 1Y2",
+        "addr:province": "Québec",
+        "addr:street": "Chemin de la Côte-des-Neiges",
+        "amenity": "library",
+        "building": "civic",
+        "building:levels": "2",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "internet_access:operator": "ZAP",
+        "internet_access:password": "no",
+        "internet_access:ssid": "MTLWiFi",
+        "name": "Bibliothèque de Côte-des-Neiges",
+        "opening_hours": "Sa,Su 10:00-17:00; Mo,Th,Fr 10:00-18:00; Tu,We 12:00-19:30",
+        "website": "https://montreal.ca/lieux/bibliotheque-de-cote-des-neiges"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.6222323,
+              45.4961198
+            ],
+            [
+              -73.622278,
+              45.4960861
+            ],
+            [
+              -73.6224765,
+              45.4959298
+            ],
+            [
+              -73.6225056,
+              45.4959026
+            ],
+            [
+              -73.6224273,
+              45.4958682
+            ],
+            [
+              -73.6223821,
+              45.4957299
+            ],
+            [
+              -73.6222838,
+              45.4956893
+            ],
+            [
+              -73.6222097,
+              45.4957732
+            ],
+            [
+              -73.6219753,
+              45.4960362
+            ],
+            [
+              -73.6220826,
+              45.4960833
+            ],
+            [
+              -73.6221885,
+              45.4961316
+            ],
+            [
+              -73.6222121,
+              45.4961098
+            ],
+            [
+              -73.6222323,
+              45.4961198
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/171582344",
+      "properties": {
+        "@id": "way/171582344",
+        "access": "yes",
+        "addr:city": "Outremont",
+        "addr:housenumber": "41",
+        "addr:province": "QC",
+        "addr:street": "Avenue Saint-Just",
+        "air_conditioning": "yes",
+        "amenity": "library",
+        "books": "comic;children;adults",
+        "building": "yes",
+        "building:levels": "3",
+        "check_date": "2026-11-21",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "internet_access:operator": "ZAP",
+        "internet_access:password": "no",
+        "internet_access:ssid": "MTLWiFi",
+        "name": "Bibliothèque Robert-Bourassa",
+        "opening_hours": "Mo-Fr 12:00-20:00; Sa-Su 10:00-17:00",
+        "operator": "Arrondissement d'Outremont",
+        "operator:type": "public",
+        "phone": "+1-514 495-6208",
+        "source": "Bing;local knowledge",
+        "toilets": "yes",
+        "website": "https://montreal.ca/lieux/bibliotheque-robert-bourassa",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.6083422,
+              45.5181191
+            ],
+            [
+              -73.608543,
+              45.5178896
+            ],
+            [
+              -73.6086459,
+              45.5178118
+            ],
+            [
+              -73.6086741,
+              45.5177909
+            ],
+            [
+              -73.6086457,
+              45.5177728
+            ],
+            [
+              -73.608689,
+              45.5177204
+            ],
+            [
+              -73.608527,
+              45.5176487
+            ],
+            [
+              -73.6083773,
+              45.5177634
+            ],
+            [
+              -73.6084041,
+              45.5177821
+            ],
+            [
+              -73.6081741,
+              45.518044
+            ],
+            [
+              -73.608232,
+              45.5180692
+            ],
+            [
+              -73.6082125,
+              45.5180924
+            ],
+            [
+              -73.6082453,
+              45.5181058
+            ],
+            [
+              -73.608264,
+              45.5180849
+            ],
+            [
+              -73.6083422,
+              45.5181191
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/186307179",
+      "properties": {
+        "@id": "way/186307179",
+        "addr:housenumber": "5434",
+        "addr:postcode": "H2V 4G7",
+        "addr:street": "Avenue du Parc",
+        "amenity": "library",
+        "building": "yes",
+        "building:levels": "2.5",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "internet_access:operator": "ZAP",
+        "internet_access:password": "no",
+        "internet_access:ssid": "MTLWiFi",
+        "name": "Bibliothèque Mordecai-Richler",
+        "name:en": "Bibliothèque Mordecai-Richler",
+        "name:fr": "Bibliothèque Mordecai-Richler",
+        "old_name:en": "Mile-End Library",
+        "old_name:fr": "Bibliothèque Mile-End",
+        "opening_hours": "Mo,Th 10:00-18:00; Tu,We 10:00-20:00; Fr 12:00-18:00; Sa 10:00-17:00; Su 12:00-17:00",
+        "source": "bing",
+        "website": "https://montreal.ca/lieux/bibliotheque-mordecai-richler",
+        "wheelchair": "yes",
+        "wikidata": "Q16506938",
+        "wikipedia": "fr:Bibliothèque Mordecai-Richler"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.6017103,
+              45.5218295
+            ],
+            [
+              -73.6017306,
+              45.5218067
+            ],
+            [
+              -73.6017985,
+              45.5217305
+            ],
+            [
+              -73.6019286,
+              45.5215844
+            ],
+            [
+              -73.6015936,
+              45.521438
+            ],
+            [
+              -73.6015651,
+              45.5214701
+            ],
+            [
+              -73.6015166,
+              45.5215245
+            ],
+            [
+              -73.6014751,
+              45.5215712
+            ],
+            [
+              -73.6015321,
+              45.5215961
+            ],
+            [
+              -73.6016221,
+              45.5216354
+            ],
+            [
+              -73.6015645,
+              45.5217001
+            ],
+            [
+              -73.6015222,
+              45.5216816
+            ],
+            [
+              -73.6014807,
+              45.5217282
+            ],
+            [
+              -73.6015381,
+              45.5217533
+            ],
+            [
+              -73.6015491,
+              45.5217411
+            ],
+            [
+              -73.6016745,
+              45.5217959
+            ],
+            [
+              -73.601663,
+              45.5218088
+            ],
+            [
+              -73.6017103,
+              45.5218295
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/240211072",
+      "properties": {
+        "@id": "way/240211072",
+        "addr:city": "Montréal",
+        "addr:housenumber": "10400",
+        "addr:street": "Avenue de Belleville",
+        "amenity": "library",
+        "building": "yes",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "internet_access:operator": "ZAP",
+        "internet_access:password": "no",
+        "internet_access:ssid": "MTLWiFi",
+        "name": "Bibliothèque Bellevile",
+        "website": "https://montreal.ca/lieux/bibliotheque-belleville"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.6424521,
+              45.5819647
+            ],
+            [
+              -73.6422894,
+              45.5818144
+            ],
+            [
+              -73.6421313,
+              45.5818981
+            ],
+            [
+              -73.642294,
+              45.5820485
+            ],
+            [
+              -73.6424521,
+              45.5819647
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/240211073",
+      "properties": {
+        "@id": "way/240211073",
+        "addr:city": "Montréal",
+        "addr:housenumber": "5400",
+        "addr:street": "Boulevard Henri-Bourassa",
+        "amenity": "library",
+        "building": "yes",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "internet_access:operator": "ZAP",
+        "internet_access:password": "no",
+        "internet_access:ssid": "MTLWiFi",
+        "name": "Bibliothèque Henri-Bourassa",
+        "phone": "+1-514-328-4125",
+        "website": "https://montreal.ca/lieux/bibliotheque-henri-bourassa"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.625234,
+              45.604682
+            ],
+            [
+              -73.6253204,
+              45.6046524
+            ],
+            [
+              -73.6252994,
+              45.6046225
+            ],
+            [
+              -73.6252565,
+              45.6046131
+            ],
+            [
+              -73.6252423,
+              45.6045921
+            ],
+            [
+              -73.6253334,
+              45.6045625
+            ],
+            [
+              -73.6252908,
+              45.6044973
+            ],
+            [
+              -73.6249529,
+              45.6046126
+            ],
+            [
+              -73.6249267,
+              45.6045719
+            ],
+            [
+              -73.6248933,
+              45.6045826
+            ],
+            [
+              -73.6249203,
+              45.6046236
+            ],
+            [
+              -73.6246848,
+              45.6047063
+            ],
+            [
+              -73.6247211,
+              45.604763
+            ],
+            [
+              -73.6251651,
+              45.6046178
+            ],
+            [
+              -73.6251772,
+              45.6046347
+            ],
+            [
+              -73.6249492,
+              45.6047109
+            ],
+            [
+              -73.6249724,
+              45.6047467
+            ],
+            [
+              -73.6250013,
+              45.6047519
+            ],
+            [
+              -73.6251298,
+              45.6047102
+            ],
+            [
+              -73.6251335,
+              45.6046953
+            ],
+            [
+              -73.6252239,
+              45.6046645
+            ],
+            [
+              -73.625234,
+              45.604682
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/266434824",
+      "properties": {
+        "@id": "way/266434824",
+        "addr:city": "Montréal",
+        "addr:housenumber": "2727",
+        "addr:postcode": "H4R 1T4",
+        "addr:street": "Boulevard Thimens",
+        "amenity": "library",
+        "building": "yes",
+        "building:levels": "2",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "internet_access:operator": "ZAP",
+        "internet_access:password": "no",
+        "internet_access:ssid": "MTLWiFi",
+        "name": "Bibliothèque du Boisé",
+        "phone": "+1-514-855-6130",
+        "source": "Bing",
+        "website": "https://montreal.ca/lieux/bibliotheque-du-boise",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.7047925,
+              45.5047328
+            ],
+            [
+              -73.7049278,
+              45.5046323
+            ],
+            [
+              -73.7050333,
+              45.5044728
+            ],
+            [
+              -73.7051091,
+              45.5044154
+            ],
+            [
+              -73.7057038,
+              45.5039668
+            ],
+            [
+              -73.7054458,
+              45.5038728
+            ],
+            [
+              -73.7055179,
+              45.5038179
+            ],
+            [
+              -73.7054175,
+              45.5037498
+            ],
+            [
+              -73.7048047,
+              45.5042242
+            ],
+            [
+              -73.704768,
+              45.504255
+            ],
+            [
+              -73.704731,
+              45.5042873
+            ],
+            [
+              -73.7047908,
+              45.504327
+            ],
+            [
+              -73.7048185,
+              45.5043454
+            ],
+            [
+              -73.7044467,
+              45.5046633
+            ],
+            [
+              -73.7046433,
+              45.504783
+            ],
+            [
+              -73.704746,
+              45.5047062
+            ],
+            [
+              -73.7047925,
+              45.5047328
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/308481767",
+      "properties": {
+        "@id": "way/308481767",
+        "access": "yes",
+        "addr:city": "Montréal",
+        "addr:housenumber": "500",
+        "addr:postcode": "H2S 0C4",
+        "addr:street": "Boulevard Rosemont",
+        "amenity": "library",
+        "building": "civic",
+        "check_date": "2025-01-08",
+        "check_date:internet_access": "2025-01-08",
+        "elevator": "yes",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "name": "Bibliothèque Marc-Favreau",
+        "opening_hours": "Sa,Su 10:00-17:00; Mo-Fr 10:00-18:00",
+        "operator": "Ville de Montréal",
+        "phone": "+1-514-872-7272",
+        "source": "http://ville.montreal.qc.ca/portal/page?_pageid=4276,5623059&_dad=portal&_schema=PORTAL&section=accueil&lieu=438",
+        "website": "https://montreal.ca/lieux/bibliotheque-marc-favreau",
+        "wheelchair": "yes",
+        "wikidata": "Q81843789",
+        "wikipedia": "fr:Bibliothèque Marc-Favreau"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.5969647,
+              45.5320556
+            ],
+            [
+              -73.5970612,
+              45.5320986
+            ],
+            [
+              -73.5971887,
+              45.531958
+            ],
+            [
+              -73.5972769,
+              45.5319973
+            ],
+            [
+              -73.5972973,
+              45.5319748
+            ],
+            [
+              -73.5973444,
+              45.5319957
+            ],
+            [
+              -73.597435,
+              45.5318958
+            ],
+            [
+              -73.5974647,
+              45.5318631
+            ],
+            [
+              -73.5973352,
+              45.5318055
+            ],
+            [
+              -73.5973511,
+              45.5317873
+            ],
+            [
+              -73.5971787,
+              45.5317095
+            ],
+            [
+              -73.5970279,
+              45.5316014
+            ],
+            [
+              -73.5969728,
+              45.5315656
+            ],
+            [
+              -73.5969004,
+              45.5316448
+            ],
+            [
+              -73.5969464,
+              45.531679
+            ],
+            [
+              -73.5969253,
+              45.5317037
+            ],
+            [
+              -73.596884,
+              45.5316865
+            ],
+            [
+              -73.5967904,
+              45.531766
+            ],
+            [
+              -73.596874,
+              45.5318157
+            ],
+            [
+              -73.5968956,
+              45.5317959
+            ],
+            [
+              -73.5969522,
+              45.5318211
+            ],
+            [
+              -73.5971126,
+              45.5318925
+            ],
+            [
+              -73.5969647,
+              45.5320556
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/366524826",
+      "properties": {
+        "@id": "way/366524826",
+        "addr:city": "Montréal",
+        "addr:housenumber": "1380",
+        "addr:postcode": "H4L 2H2",
+        "addr:province": "Quebec",
+        "addr:street": "Rue de l'Église",
+        "amenity": "library",
+        "building": "yes",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "internet_access:operator": "ZAP",
+        "internet_access:password": "no",
+        "internet_access:ssid": "MTLWiFi",
+        "name": "Bibliothèque du Vieux-Saint-Laurent",
+        "opening_hours": "Mo-We 10:00-20:00; Th-Fr 10:00-18:00; Sa-Su 10:00-17:00",
+        "operator:type": "government",
+        "website": "https://montreal.ca/lieux/bibliotheque-du-vieux-saint-laurent"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.6763012,
+              45.5129062
+            ],
+            [
+              -73.6764694,
+              45.5127824
+            ],
+            [
+              -73.6765747,
+              45.5127469
+            ],
+            [
+              -73.6765527,
+              45.5127022
+            ],
+            [
+              -73.676693,
+              45.5125962
+            ],
+            [
+              -73.6766587,
+              45.512528
+            ],
+            [
+              -73.6766169,
+              45.5125209
+            ],
+            [
+              -73.6765882,
+              45.5124589
+            ],
+            [
+              -73.6766119,
+              45.5124344
+            ],
+            [
+              -73.6765518,
+              45.5123947
+            ],
+            [
+              -73.6762777,
+              45.5125979
+            ],
+            [
+              -73.6762301,
+              45.5125681
+            ],
+            [
+              -73.6761342,
+              45.5126413
+            ],
+            [
+              -73.676294,
+              45.5127474
+            ],
+            [
+              -73.6761814,
+              45.5128325
+            ],
+            [
+              -73.6763012,
+              45.5129062
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/657758468",
+      "properties": {
+        "@id": "way/657758468",
+        "addr:city": "Montréal",
+        "addr:housenumber": "5955",
+        "addr:postcode": "H4H 1H6",
+        "addr:province": "Québec",
+        "addr:street": "Rue Bannantyne",
+        "amenity": "library",
+        "attribution": "Natural Resources Canada",
+        "building": "yes",
+        "canvec:CODE": "2010252",
+        "check_date": "2026-07-11",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "internet_access:operator": "ZAP",
+        "internet_access:password": "no",
+        "internet_access:ssid": "MTLWiFi",
+        "name": "Bibliothèque Jacqueline-de-Repentigny",
+        "opening_hours": "Mo-Fr 10:00-18:00; Sa, Su 10:00-17:00",
+        "operator": "Ville de Montréal",
+        "operator:type": "government",
+        "operator:wikidata": "Q340",
+        "source": "CanVec_Import_2009",
+        "website": "https://montreal.ca/lieux/bibliotheque-jacqueline-de-repentigny",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.5780849,
+              45.4484992
+            ],
+            [
+              -73.5780888,
+              45.4484994
+            ],
+            [
+              -73.5780982,
+              45.4483913
+            ],
+            [
+              -73.5777307,
+              45.4483753
+            ],
+            [
+              -73.5777215,
+              45.4484807
+            ],
+            [
+              -73.5777146,
+              45.4484804
+            ],
+            [
+              -73.5777092,
+              45.4485332
+            ],
+            [
+              -73.5777031,
+              45.4485927
+            ],
+            [
+              -73.5777084,
+              45.4485929
+            ],
+            [
+              -73.5776977,
+              45.4487002
+            ],
+            [
+              -73.5780686,
+              45.4487186
+            ],
+            [
+              -73.5780793,
+              45.4486118
+            ],
+            [
+              -73.578074,
+              45.4486115
+            ],
+            [
+              -73.5780849,
+              45.4484992
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/744393091",
+      "properties": {
+        "@id": "way/744393091",
+        "amenity": "library",
+        "building:part": "yes",
+        "name": "Humanities and Social Sciences Library"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.5764052,
+              45.5031376
+            ],
+            [
+              -73.576375,
+              45.5031223
+            ],
+            [
+              -73.5763602,
+              45.5031363
+            ],
+            [
+              -73.5762487,
+              45.5030847
+            ],
+            [
+              -73.5762635,
+              45.503069
+            ],
+            [
+              -73.5760827,
+              45.5029833
+            ],
+            [
+              -73.5760712,
+              45.5029934
+            ],
+            [
+              -73.5759603,
+              45.5029408
+            ],
+            [
+              -73.5759705,
+              45.5029296
+            ],
+            [
+              -73.5759351,
+              45.5029122
+            ],
+            [
+              -73.5758832,
+              45.5029619
+            ],
+            [
+              -73.5758187,
+              45.5029328
+            ],
+            [
+              -73.5757947,
+              45.5029594
+            ],
+            [
+              -73.5758122,
+              45.5029678
+            ],
+            [
+              -73.5757203,
+              45.5030631
+            ],
+            [
+              -73.5757021,
+              45.5030565
+            ],
+            [
+              -73.5756786,
+              45.5030809
+            ],
+            [
+              -73.5756933,
+              45.5030875
+            ],
+            [
+              -73.5755984,
+              45.5031846
+            ],
+            [
+              -73.5755826,
+              45.5031775
+            ],
+            [
+              -73.5755604,
+              45.5032011
+            ],
+            [
+              -73.5755797,
+              45.5032109
+            ],
+            [
+              -73.5754821,
+              45.5033106
+            ],
+            [
+              -73.5754642,
+              45.5033037
+            ],
+            [
+              -73.5754417,
+              45.5033258
+            ],
+            [
+              -73.5755026,
+              45.5033555
+            ],
+            [
+              -73.5754557,
+              45.5034042
+            ],
+            [
+              -73.5754913,
+              45.5034215
+            ],
+            [
+              -73.5754985,
+              45.5034138
+            ],
+            [
+              -73.57561,
+              45.5034679
+            ],
+            [
+              -73.5756444,
+              45.5034846
+            ],
+            [
+              -73.5757537,
+              45.5035365
+            ],
+            [
+              -73.5757899,
+              45.5035544
+            ],
+            [
+              -73.5758982,
+              45.5036069
+            ],
+            [
+              -73.5758897,
+              45.5036169
+            ],
+            [
+              -73.5759228,
+              45.5036321
+            ],
+            [
+              -73.5759366,
+              45.5036187
+            ],
+            [
+              -73.5759737,
+              45.5035829
+            ],
+            [
+              -73.5760362,
+              45.5036113
+            ],
+            [
+              -73.5760611,
+              45.5035868
+            ],
+            [
+              -73.5760467,
+              45.5035794
+            ],
+            [
+              -73.5760878,
+              45.5035369
+            ],
+            [
+              -73.5761235,
+              45.5035013
+            ],
+            [
+              -73.5761405,
+              45.503484
+            ],
+            [
+              -73.5761545,
+              45.5034907
+            ],
+            [
+              -73.5761777,
+              45.5034644
+            ],
+            [
+              -73.5761648,
+              45.5034589
+            ],
+            [
+              -73.5762105,
+              45.5034128
+            ],
+            [
+              -73.5762483,
+              45.5033712
+            ],
+            [
+              -73.5762583,
+              45.503361
+            ],
+            [
+              -73.5762728,
+              45.5033673
+            ],
+            [
+              -73.5762956,
+              45.5033456
+            ],
+            [
+              -73.5762816,
+              45.503337
+            ],
+            [
+              -73.576331,
+              45.5032864
+            ],
+            [
+              -73.576369,
+              45.5032476
+            ],
+            [
+              -73.5763783,
+              45.5032391
+            ],
+            [
+              -73.5763912,
+              45.5032451
+            ],
+            [
+              -73.5764157,
+              45.5032206
+            ],
+            [
+              -73.5763552,
+              45.5031913
+            ],
+            [
+              -73.5764052,
+              45.5031376
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1034319536",
+      "properties": {
+        "@id": "way/1034319536",
+        "addr:city": "Montréal",
+        "addr:housenumber": "7070",
+        "addr:postcode": "H1J 1G4",
+        "addr:street": "Rue Jarry Est",
+        "amenity": "library",
+        "building": "yes",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "internet_access:operator": "ZAP",
+        "internet_access:password": "no",
+        "internet_access:ssid": "MTLWiFi",
+        "name": "Bibliothèque du Haut-Anjou",
+        "website": "https://montreal.ca/lieux/bibliotheque-du-haut-anjou"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.5757865,
+              45.6010949
+            ],
+            [
+              -73.5756388,
+              45.6010306
+            ],
+            [
+              -73.5755078,
+              45.6011778
+            ],
+            [
+              -73.5756555,
+              45.6012422
+            ],
+            [
+              -73.5757865,
+              45.6010949
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1377904754",
+      "properties": {
+        "@id": "way/1377904754",
+        "access": "yes",
+        "air_conditioning": "no",
+        "amenity": "library",
+        "building": "container",
+        "name": "Bibliothèque de Plage de Verdun",
+        "opening_hours": "Fr-Su 10:00-17:00; Aug 26-Jun 24 off",
+        "operator": "Ville de Montréal",
+        "operator:type": "government",
+        "polling_station": "no",
+        "website": "https://montreal.ca/lieux/plage-urbaine-de-verdun",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.5607587,
+              45.462566
+            ],
+            [
+              -73.5607426,
+              45.4625367
+            ],
+            [
+              -73.5606656,
+              45.4625574
+            ],
+            [
+              -73.5606817,
+              45.4625867
+            ],
+            [
+              -73.5607587,
+              45.462566
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1486119656",
+      "properties": {
+        "@id": "way/1486119656",
+        "addr:city": "Montréal",
+        "addr:housenumber": "1870",
+        "addr:postcode": "H1W 2Y6",
+        "addr:province": "Québec",
+        "addr:street": "Rue Davidson",
+        "amenity": "library",
+        "building:part": "yes",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "name": "Bibliothèque d'Hochelaga",
+        "opening_hours": "Mo,Th,Fr 10:00-18:00; Tu,We 13:00-18:00; Sa,Su 10:00-16:00",
+        "website": "https://montreal.ca/lieux/bibliotheque-hochelaga",
+        "wikidata": "Q64450786"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.5456466,
+              45.5424681
+            ],
+            [
+              -73.5457696,
+              45.5422682
+            ],
+            [
+              -73.5454874,
+              45.542192
+            ],
+            [
+              -73.5453697,
+              45.5423849
+            ],
+            [
+              -73.5454453,
+              45.5424072
+            ],
+            [
+              -73.5455094,
+              45.5424261
+            ],
+            [
+              -73.5455239,
+              45.5424305
+            ],
+            [
+              -73.5456466,
+              45.5424681
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1199684762",
+      "properties": {
+        "@id": "node/1199684762",
+        "amenity": "library",
+        "check_date": "2025-10-09",
+        "check_date:internet_access": "2025-10-09",
+        "internet_access": "wlan",
+        "level": "1-4",
+        "name": "Bibliothèque R.-Howard-Webster",
+        "name:en": "R. Howard Webster Library",
+        "name:fr": "Bibliothèque R.-Howard-Webster",
+        "note": "Valid student/faculty/staff Concordia ID card required 23:00-07:00 and on University holidays",
+        "opening_hours": "Jan 05-12 Mo-Fr 09:00-21:00; Jan 05-12,May 05-Sep 01 Sa,Su 10:00-21:00; Jan 13-May 04,Sep 02-Dec 23 00:00-24:00; May 05-Sep 01 Mo-Th 09:00-22:00; May 05-Sep 01 Fr 09:00-21:00; May 19,Jun 24,Jul 01,Sep 01,Dec 24-Jan 04 off",
+        "opening_hours:url": "https://library.concordia.ca/locations/index.php",
+        "website": "https://library.concordia.ca/",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5779337,
+          45.4968158
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1282763807",
+      "properties": {
+        "@id": "node/1282763807",
+        "amenity": "library",
+        "name": "Schulich Library of Science and Engineering",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5753707,
+          45.5049357
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1433216456",
+      "properties": {
+        "@id": "node/1433216456",
+        "addr:city": "Montréal",
+        "addr:housenumber": "10300",
+        "addr:province": "QC",
+        "addr:street": "Rue Lajeunesse",
+        "amenity": "library",
+        "name": "Bibliothèque Hélène-Charbonneau",
+        "old_name": "Bibliothèque d'Ahuntsic",
+        "opening_hours": "Mo 13:00-18:00; Tu-Th 13:00-20:30; Sa,Su 10:00-17:00",
+        "operator": "Ville de Montréal",
+        "phone": "+1 514 872 0568",
+        "website": "https://montreal.ca/lieux/bibliotheque-dahuntsic",
+        "wheelchair": "yes",
+        "wikidata": "Q27942297",
+        "wikipedia": "fr:Bibliothèque d'Ahuntsic"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6626049,
+          45.553483
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1573462626",
+      "properties": {
+        "@id": "node/1573462626",
+        "addr:city": "Montréal",
+        "addr:housenumber": "1050",
+        "addr:province": "QC",
+        "addr:street": "Rue d'Hibernia",
+        "amenity": "library",
+        "name": "Bibliothèque Saint-Charles",
+        "opening_hours": "Mo-Fr 09:00-18:00; Tu,We 13:00-20:00; Sa 10:00-17:00; Su 12:00-17:00",
+        "operator": "Ville de Montréal",
+        "website": "https://montreal.ca/lieux/bibliotheque-saint-charles"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5635716,
+          45.4791571
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2296203845",
+      "properties": {
+        "@id": "node/2296203845",
+        "addr:city": "Montréal",
+        "addr:housename": "Complexe William-Hingston",
+        "addr:housenumber": "421",
+        "addr:postcode": "H3N 1K2",
+        "addr:province": "Québec",
+        "addr:street": "Rue Saint-Roch",
+        "amenity": "library",
+        "name": "Bibliothèque de Parc-Extension",
+        "opening_hours": "Mo, Fr 12:00-18:00; Tu, We 10:00-20:00; Th 10:00-18:00; Sa 10:00-17:00; Su 11:00-17:00",
+        "phone": "+1-514-872-6071",
+        "website": "https://montreal.ca/lieux/bibliotheque-de-parc-extension",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6289844,
+          45.5314163
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2406495181",
+      "properties": {
+        "@id": "node/2406495181",
+        "addr:city": "Verdun",
+        "addr:housenumber": "260",
+        "addr:postcode": "H3E 1C9",
+        "addr:province": "QC",
+        "addr:street": "Rue Elgar",
+        "amenity": "library",
+        "name": "Bibliothèque de l'Île des soeurs",
+        "website": "https://montreal.ca/lieux/bibliotheque-de-lile-des-soeurs"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5473453,
+          45.4569489
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2433948971",
+      "properties": {
+        "@id": "node/2433948971",
+        "addr:city": "Montréal",
+        "addr:housenumber": "3101",
+        "addr:province": "QC",
+        "addr:street": "Chemin de la Tour",
+        "amenity": "library",
+        "level": "4",
+        "name": "Bibliothèque de droit",
+        "operator": "Université de Montréal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6171999,
+          45.4986121
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2433948972",
+      "properties": {
+        "@id": "node/2433948972",
+        "amenity": "library",
+        "level": "8",
+        "name": "Bibliothèque de physique",
+        "operator": "Université de Montréal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6148234,
+          45.5029925
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2433948973",
+      "properties": {
+        "@id": "node/2433948973",
+        "amenity": "library",
+        "level": "7",
+        "name": "Bibliothèque de chimie",
+        "operator": "Université de Montréal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6147649,
+          45.503135
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2433948974",
+      "properties": {
+        "@id": "node/2433948974",
+        "amenity": "library",
+        "level": "6",
+        "name": "Bibliothèques des sciences de la santé",
+        "operator": "Université de Montréal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.614935,
+          45.5026942
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2433948976",
+      "properties": {
+        "@id": "node/2433948976",
+        "amenity": "library",
+        "level": "2",
+        "name": "Bibliothèque de mathématiques et informatique",
+        "operator": "Université de Montréal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6155064,
+          45.5008286
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2505201225",
+      "properties": {
+        "@id": "node/2505201225",
+        "addr:city": "Montréal",
+        "addr:housename": "AEELI",
+        "addr:housenumber": "2035",
+        "addr:postcode": "H2X 2T3",
+        "addr:province": "QC",
+        "addr:street": "Boulevard Saint-Laurent",
+        "amenity": "library",
+        "books": "anarchism",
+        "check_date": "2025-08-28",
+        "contact:email": "dira@riseup.net",
+        "name": "Bibliothèque DIRA",
+        "opening_hours": "Tu-Fr 17:00-20:00; Sa 14:00-17:00; PH off",
+        "operator": "Bibliothèque DIRA",
+        "operator:type": "community",
+        "phone": "+1-514-843-2018",
+        "start_date": "2005",
+        "website": "https://bibliothequedira.wordpress.com/",
+        "wheelchair": "no",
+        "wikidata": "Q5287679",
+        "wikipedia": "fr:L'Insoumise (librairie)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5674635,
+          45.5117249
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2717319167",
+      "properties": {
+        "@id": "node/2717319167",
+        "addr:housenumber": "3755",
+        "addr:street": "Botrel",
+        "amenity": "library",
+        "contact:phone": "+1-514-872-2398",
+        "contact:website": "http://ville.montreal.qc.ca/portal/page?_pageid=4276,5623059&_dad=portal&_schema=PORTAL&section=accueil&lieu=35",
+        "name": "Bibliothèque de Notre-Dame-de-Grâce",
+        "opening_hours": "Tu-We 12:00-20:00;Th-Fr 10:00-18:00;Sa-Su 10:00-17:00",
+        "website": "https://montreal.ca/lieux/bibliotheque-de-notre-dame-de-grace"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6143992,
+          45.4755031
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3134022378",
+      "properties": {
+        "@id": "node/3134022378",
+        "addr:city": "Montréal",
+        "addr:housenumber": "110",
+        "addr:postcode": "H8Y 1G8",
+        "addr:street": "Rue Cartier",
+        "amenity": "library",
+        "name": "Bibliothèque de Roxboro",
+        "website": "https://montreal.ca/lieux/bibliotheque-william-g-boll"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.8145453,
+          45.5026224
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3140448822",
+      "properties": {
+        "@id": "node/3140448822",
+        "addr:city": "Montréal",
+        "addr:housenumber": "2093",
+        "addr:postcode": "H2L 3C9",
+        "addr:street": "Rue de la Visitation",
+        "amenity": "library",
+        "internet_access": "yes",
+        "internet_access:fee": "no",
+        "level": "3",
+        "name": "Bibliothèque Père-Ambroise",
+        "opening_hours": "Tu,We 10:00-20:00; Th,Fr 10:00-18:00; Sa 10:00-17:00; Su 12:00-17:00; Mo 10:00-18:00",
+        "website": "https://montreal.ca/lieux/bibliotheque-pere-ambroise"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5626849,
+          45.5227932
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3140449616",
+      "properties": {
+        "@id": "node/3140449616",
+        "addr:city": "Montréal",
+        "addr:housenumber": "8420",
+        "addr:postcode": "H1R 3G5",
+        "addr:street": "Boulevard Lacordaire",
+        "amenity": "library",
+        "name": "Bibliothèque de Saint-Léonard",
+        "website": "https://montreal.ca/lieux/bibliotheque-de-saint-leonard",
+        "wikidata": "Q27508748",
+        "wikipedia": "fr:Bibliothèque de Saint-Léonard"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5977342,
+          45.5866552
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3140460420",
+      "properties": {
+        "@id": "node/3140460420",
+        "addr:city": "Montréal",
+        "addr:housenumber": "2550",
+        "addr:postcode": "H2K 1W7",
+        "addr:province": "QC",
+        "addr:street": "Rue Ontario Est",
+        "air_conditioning": "yes",
+        "amenity": "library",
+        "email": "bibliofrontenac@montreal.ca",
+        "name": "Bibliothèque Frontenac",
+        "opening_hours": "Mo,Tu,Th,Fr 10:00-18:00; We 10:00-19:00; Sa 10:00-17:00; Su 12:00-17:00",
+        "phone": "+1-514-872-7888",
+        "website": "https://montreal.ca/lieux/bibliotheque-frontenac",
+        "wheelchair": "yes",
+        "wikidata": "Q24932109",
+        "wikipedia": "fr:Bibliothèque Frontenac"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5517134,
+          45.5329177
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3140464836",
+      "properties": {
+        "@id": "node/3140464836",
+        "addr:city": "Montréal",
+        "addr:housenumber": "7601",
+        "addr:postcode": "H2A 3L6",
+        "addr:street": "Rue François-Perrault",
+        "amenity": "library",
+        "name": "Bibliothèque de Saint-Michel",
+        "website": "https://montreal.ca/lieux/bibliotheque-de-saint-michel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6020202,
+          45.5621974
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3140474576",
+      "properties": {
+        "@id": "node/3140474576",
+        "addr:city": "Montréal",
+        "addr:housenumber": "4740",
+        "addr:postcode": "H1H 1V2",
+        "addr:street": "Rue De Charleroi",
+        "amenity": "library",
+        "name": "Bibliothèque de Charleroi",
+        "website": "https://montreal.ca/lieux/bibliotheque-yves-ryan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6315415,
+          45.5965067
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3140481409",
+      "properties": {
+        "@id": "node/3140481409",
+        "addr:city": "Montréal",
+        "addr:housenumber": "7500",
+        "addr:postcode": "H1K 3X9",
+        "addr:street": "Avenue Goncourt",
+        "amenity": "library",
+        "name": "Bibliothèque Jean-Corbeil",
+        "opening_hours": "Mo-Th 00:00-20:00; Fr 00:00-18:00; Su 00:00-17:00; Sa off",
+        "website": "https://montreal.ca/lieux/bibliotheque-jean-corbeil"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5587928,
+          45.6030237
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3140494850",
+      "properties": {
+        "@id": "node/3140494850",
+        "addr:city": "Montréal",
+        "addr:housenumber": "12225",
+        "addr:postcode": "H4J 2N7",
+        "addr:street": "Rue Grenet",
+        "amenity": "library",
+        "name": "Bibliothèque de Cartierville",
+        "website": "https://montreal.ca/lieux/bibliotheque-de-cartierville"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.7159741,
+          45.5301968
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3140501163",
+      "properties": {
+        "@id": "node/3140501163",
+        "addr:city": "Montréal",
+        "addr:housenumber": "4170",
+        "addr:postcode": "H4J 1H1",
+        "addr:street": "Rue De Salaberry",
+        "amenity": "library",
+        "name": "Bibliothèque De Salaberry",
+        "website": "https://montreal.ca/lieux/bibliotheque-de-salaberry"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.7038342,
+          45.5346141
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3140551828",
+      "properties": {
+        "@id": "node/3140551828",
+        "addr:city": "Montréal",
+        "addr:housenumber": "4707",
+        "addr:postcode": "H4C 1S9",
+        "addr:street": "Rue Notre-Dame Ouest",
+        "amenity": "library",
+        "name": "Bibliothèque de Saint-Henri",
+        "opening_hours": "Mo,Th,Fr 10:00-18:00; Tu 13:00-20:00; We 10:00-20:00; Sa 10:00-17:00; Su 12:00-17:00",
+        "phone": "+1 514-872-2879",
+        "website": "https://montreal.ca/lieux/bibliotheque-saint-henri"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5891097,
+          45.4726461
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3140555107",
+      "properties": {
+        "@id": "node/3140555107",
+        "addr:city": "Montréal",
+        "addr:housenumber": "183",
+        "addr:postcode": "H8R 1B1",
+        "addr:street": "Rue des Érables",
+        "amenity": "library",
+        "name": "Bibliothèque de Saint-Pierre",
+        "website": "https://montreal.ca/lieux/bibliotheque-de-saint-pierre"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6514999,
+          45.4457731
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3140556525",
+      "properties": {
+        "@id": "node/3140556525",
+        "addr:city": "Montréal",
+        "addr:housenumber": "2450",
+        "addr:postcode": "H3J 1L8",
+        "addr:street": "Rue Workman",
+        "amenity": "library",
+        "internet_access": "yes",
+        "internet_access:fee": "no",
+        "internet_access:ssid": "MTL-WiFi",
+        "level": "0;1",
+        "name": "Bibliothèque Réjean-Ducharme",
+        "opening_hours": "Mo 12:00-18:00; Tu 10:00-20:00; We 13:00-20:00; Th, Fr 10:00-18:00; Sa, Su 10:00-17:00",
+        "operator": "Ville de Montréal",
+        "operator:type": "government",
+        "phone": "+1 514 872-2001",
+        "website": "https://montreal.ca/lieux/bibliotheque-rejean-ducharme",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5750672,
+          45.4836019
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3140560513",
+      "properties": {
+        "@id": "node/3140560513",
+        "addr:city": "Montréal",
+        "addr:housenumber": "6052",
+        "addr:postcode": "H4E 3E6",
+        "addr:street": "Boulevard Monk",
+        "amenity": "library",
+        "check_date:opening_hours": "2024-09-01",
+        "name": "Bibliothèque Marie-Uguay",
+        "opening_hours": "Su 12:00-17:00; Sa 10:00-17:00; Mo,Th,Fr 10:00-18:00; Tu 13:00-20:00; We 10:00-20:00",
+        "website": "https://montreal.ca/lieux/bibliotheque-marie-uguay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5954481,
+          45.4576905
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3140563632",
+      "properties": {
+        "@id": "node/3140563632",
+        "addr:city": "Montréal",
+        "addr:housenumber": "6707",
+        "addr:postcode": "H2G 2P8",
+        "addr:street": "Avenue De Lorimier",
+        "amenity": "library",
+        "name": "Bibliothèque de La Petite-Patrie",
+        "opening_hours": "Mo,Tu 10:00-18:00; We 13:00-20:00; Th,Fr 10:00-18:00; Sa,Su 10:00-17:00",
+        "website": "https://montreal.ca/lieux/bibliotheque-de-la-petite-patrie",
+        "wikidata": "Q81843675"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5982926,
+          45.5474061
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3140563724",
+      "properties": {
+        "@id": "node/3140563724",
+        "addr:city": "Montréal",
+        "addr:housenumber": "6473",
+        "addr:postcode": "H1N 1C5",
+        "addr:province": "QC",
+        "addr:street": "Rue Sherbrooke Est",
+        "amenity": "library",
+        "check_date:opening_hours": "2025-11-11",
+        "internet_access": "yes",
+        "internet_access:fee": "no",
+        "internet_access:ssid": "MTLWiFi",
+        "name": "Bibliothèque Langelier",
+        "opening_hours": "Sa-Mo 10:00-17:00; Tu,We 12:00-22:00; Th,Fr 10:00-18:00",
+        "phone": "+1-514-872-2640",
+        "website": "https://montreal.ca/lieux/bibliotheque-langelier",
+        "wheelchair": "yes",
+        "wikidata": "Q27097050",
+        "wikipedia": "fr:Bibliothèque Langelier"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.544147,
+          45.5816816
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3140573805",
+      "properties": {
+        "@id": "node/3140573805",
+        "addr:city": "Montréal",
+        "addr:housenumber": "8105",
+        "addr:postcode": "H1L 2K9",
+        "addr:province": "QC",
+        "addr:street": "Rue Hochelaga",
+        "amenity": "library",
+        "internet_access": "yes",
+        "internet_access:fee": "no",
+        "internet_access:ssid": "MTLWiFi",
+        "name": "Bibliothèque de Mercier",
+        "opening_hours": "Sa-Mo 10:00-17:00; Tu-Th 11:00-19:00; Fr10:00-18:00",
+        "phone": "+1-514-872-8738",
+        "website": "https://montreal.ca/lieux/bibliotheque-mercier",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5236768,
+          45.5955039
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3140575197",
+      "properties": {
+        "@id": "node/3140575197",
+        "addr:city": "Montréal",
+        "addr:housenumber": "14 001",
+        "addr:postcode": "H1A 1T9",
+        "addr:street": "Rue Notre-Dame Est",
+        "amenity": "library",
+        "name": "Bibliothèque Serge-Bouchard",
+        "old_name": "Bibliothèque de Pointe-aux-Trembles",
+        "website": "https://montreal.ca/lieux/bibliotheque-serge-bouchard"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.494856,
+          45.6680518
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3140578648",
+      "properties": {
+        "@id": "node/3140578648",
+        "addr:city": "Montréal",
+        "addr:housenumber": "9001",
+        "addr:postcode": "H1E 3J7",
+        "addr:street": "Boulevard Perras",
+        "amenity": "library",
+        "name": "Bibliothèque de Rivière-des-Prairies",
+        "toilets:wheelchair": "yes",
+        "website": "https://montreal.ca/lieux/bibliotheque-de-riviere-des-prairies",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5790735,
+          45.6499172
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3188873465",
+      "properties": {
+        "@id": "node/3188873465",
+        "addr:city": "Montréal",
+        "addr:housenumber": "535",
+        "addr:postcode": "H2L 2P3",
+        "addr:province": "Québec",
+        "addr:street": "Avenue Viger Est",
+        "amenity": "library",
+        "name": "BAnQ Vieux-Montréal, Édifice Gilles-Hocquart"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5546515,
+          45.5132734
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3588548575",
+      "properties": {
+        "@id": "node/3588548575",
+        "amenity": "library"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5917029,
+          45.5207623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4022185267",
+      "properties": {
+        "@id": "node/4022185267",
+        "addr:city": "Montréal",
+        "addr:housenumber": "6400",
+        "addr:postcode": "H4B 1H3",
+        "addr:province": "Québec",
+        "addr:street": "Avenue de Monkland",
+        "amenity": "library",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "name": "Bibliothèque Benny",
+        "opening_hours": "Mo, Th-Fr 10:00-18:00; Tu-We 12:00-19:30; Sa-Su 10:00-17:00",
+        "website": "https://montreal.ca/lieux/bibliotheque-benny",
+        "wikidata": "Q24025394",
+        "wikipedia": "fr:Bibliothèque Benny"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6309558,
+          45.4663823
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4326275841",
+      "properties": {
+        "@id": "node/4326275841",
+        "addr:city": "Montréal",
+        "addr:housenumber": "3000",
+        "addr:postcode": "H3T 2A7",
+        "addr:province": "Québec",
+        "addr:street": "Chemin de la Côte-Sainte-Catherine",
+        "air_conditioning": "yes",
+        "amenity": "library",
+        "internet_access": "yes",
+        "internet_access:fee": "customers",
+        "level": "2",
+        "name": "Bibliothèque de HEC Montréal",
+        "opening_hours": "Mo-Th 08:00-23:30; Fr 08:00-22:00; Sa-Su 10:00-22:00; PH off",
+        "phone": "+1-514-340-6220",
+        "toilets:wheelchair": "yes",
+        "website": "https://www.hec.ca/biblio/",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6207251,
+          45.5032834
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4412516988",
+      "properties": {
+        "@id": "node/4412516988",
+        "amenity": "library",
+        "check_date": "2026-11-13",
+        "level": "7",
+        "name": "Bibliothèque Louise-Lalonde-Lamarre",
+        "opening_hours": "\"Differs by week\"",
+        "opening_hours:url": "https://www.polymtl.ca/biblio/en/hours",
+        "operator": "Polytechnique Montréal",
+        "operator:type": "public",
+        "website": "https://www.polymtl.ca/biblio/en"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6142194,
+          45.5043842
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4485352090",
+      "properties": {
+        "@id": "node/4485352090",
+        "amenity": "library",
+        "name": "Bibliothèque Éliane-Labastrou",
+        "old_name": "Bibliothèque de L'Île-Bizard",
+        "website": "https://montreal.ca/lieux/bibliotheque-de-lile-bizard"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.8823134,
+          45.4886567
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4723279250",
+      "properties": {
+        "@id": "node/4723279250",
+        "addr:city": "Montréal",
+        "addr:housenumber": "465",
+        "addr:postcode": "H2J 1W3",
+        "addr:province": "Québec",
+        "addr:street": "Avenue du Mont-Royal Est",
+        "amenity": "library",
+        "internet_access": "wlan",
+        "internet_access:ssid": "MtlWifi",
+        "level": "0",
+        "name": "Bibliothèque du Plateau-Mont-Royal",
+        "name:en": "Plateau Mont-Royal Library",
+        "opening_hours": "Mo,Fr 12:00-18:00; Tu,We 10:00-20:00; Th 12:00-20:00; Sa 11:00-17:00; Su 12:00-17:00",
+        "operator": "Arrondissement du Plateau-Mont-Royal",
+        "phone": "+1-514-872-2270",
+        "website": "https://montreal.ca/lieux/bibliotheque-du-plateau-mont-royal",
+        "wheelchair": "yes",
+        "wikidata": "Q30737965"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5824623,
+          45.5248812
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4763192550",
+      "properties": {
+        "@id": "node/4763192550",
+        "addr:city": "Montréal",
+        "addr:housenumber": "7355",
+        "addr:postcode": "H2R 2S5",
+        "addr:province": "QC",
+        "addr:street": "Avenue Christophe-Colomb",
+        "air_conditioning": "yes",
+        "amenity": "library",
+        "name": "Bibliothèque Le Prevost",
+        "opening_hours": "Mo 13:00-18:00; Tu 12:00-20:00; We 10:00-20:00; Th,Fr 10:00-18:00; Sa,Su 10:00-17:00; PH off",
+        "website": "https://montreal.ca/lieux/bibliotheque-le-prevost",
+        "wheelchair": "yes",
+        "wikidata": "Q28987310",
+        "wikipedia": "fr:Bibliothèque Le Prévost"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6145722,
+          45.5438649
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5021552710",
+      "properties": {
+        "@id": "node/5021552710",
+        "addr:housenumber": "122",
+        "addr:street": "Rue Bernard Ouest",
+        "amenity": "library",
+        "check_date": "2026-09-20",
+        "contact:instagram": "winoimport",
+        "level": "G",
+        "name": "Libraire Wino",
+        "name:fr": "Libraire Wino",
+        "opening_hours": "Mo-Fr 11:00-18:00; Sa-Su 11:00-17:00",
+        "phone": "+1 514-379-3600",
+        "website": "https://www.librariewinobooks.com",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6033684,
+          45.5258156
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5189640458",
+      "properties": {
+        "@id": "node/5189640458",
+        "addr:city": "Montréal",
+        "addr:housenumber": "2075",
+        "addr:postcode": "H2L 2Y4",
+        "addr:province": "QC",
+        "addr:street": "Rue Plessis",
+        "amenity": "library",
+        "email": "info@ccglm.org",
+        "facebook": "bibliolgbtqplus",
+        "lgbtq": "primary",
+        "name": "Bibliothèque à livres ouverts",
+        "opening_hours": "Mo,We 13:00-20:00; Tu-Su 13:00-18:00; Sa off",
+        "phone": "+1-514-528-8424",
+        "website": "http://biblio.ccglm.org/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5618534,
+          45.5243179
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5228362339",
+      "properties": {
+        "@id": "node/5228362339",
+        "amenity": "library",
+        "email": "mediatheque@cinematheque.qc.ca",
+        "level": "-1",
+        "name": "Médiathèque Guy-L.-Coté",
+        "opening_hours": "Tu-Fr 13:00-17:00",
+        "operator": "Cinémathèque québécoise",
+        "website": "https://www.guylcote.com/cinema/mediatheque/",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5627172,
+          45.5138164
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5308341605",
+      "properties": {
+        "@id": "node/5308341605",
+        "addr:city": "Montréal",
+        "addr:housenumber": "12002",
+        "addr:postcode": "H1G 3W1",
+        "addr:street": "Boulevard Rolland",
+        "amenity": "library",
+        "internet_access": "wlan",
+        "name": "Bibliothèque Julio-Jean-Pierre",
+        "website": "https://montreal.ca/lieux/bibliotheque-julio-jean-pierre-mcc"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6206211,
+          45.616093
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5851437281",
+      "properties": {
+        "@id": "node/5851437281",
+        "amenity": "library",
+        "name": "Bibliotheque du Jardin"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5579804,
+          45.5583452
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6577389356",
+      "properties": {
+        "@id": "node/6577389356",
+        "addr:city": "Montréal",
+        "addr:housenumber": "4839",
+        "addr:postcode": "H2H 2A2",
+        "addr:province": "QC",
+        "addr:street": "Rue de Bordeaux",
+        "amenity": "library",
+        "entrance": "yes",
+        "name": "Centre de documentation Marius-Barbeau",
+        "office": "research",
+        "website": "https://www.cdmb.ca",
+        "wikidata": "Q16303531"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5768839,
+          45.5366865
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7356726095",
+      "properties": {
+        "@id": "node/7356726095",
+        "amenity": "library",
+        "name": "Bibliothèque Saul-Bellow",
+        "opening_hours": "Mo-Th 10:00-21:00, Fr-Su 10:00-17:00",
+        "operator": "Ville de Montréal",
+        "website": "https://montreal.ca/lieux/bibliotheque-saul-bellow",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6916816,
+          45.4400376
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7357344596",
+      "properties": {
+        "@id": "node/7357344596",
+        "addr:city": "Pierrefonds",
+        "addr:housenumber": "13555",
+        "addr:postcode": "H9A 1A6",
+        "addr:street": "Boulevard de Pierrefonds",
+        "amenity": "library",
+        "contact:phone": "+1-514-620-4181",
+        "name": "Bibliothèque de Pierrefonds",
+        "name:en": "Pierrefonds Public Library",
+        "website": "https://montreal.ca/lieux/bibliotheque-de-pierrefonds"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.8475197,
+          45.4960289
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8353776205",
+      "properties": {
+        "@id": "node/8353776205",
+        "access": "yes",
+        "amenity": "library",
+        "internet_access": "terminal",
+        "name": "Bibliothèque Interculturelle",
+        "operator": "Bibliothèques de Montréal",
+        "operator:type": "public",
+        "phone": "+1-514-868-4715",
+        "website": "https://montreal.ca/lieux/bibliotheque-interculturelle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.636872,
+          45.5032164
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9975870918",
+      "properties": {
+        "@id": "node/9975870918",
+        "addr:city": "Lasalle",
+        "addr:postcode": "H8N 1S2",
+        "addr:province": "QC",
+        "addr:street": "Boulevard Newman",
+        "amenity": "library",
+        "internet_access": "no",
+        "name": "Bibliothèque l'Octogone",
+        "opening_hours": "closed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6353681,
+          45.4329011
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10778462877",
+      "properties": {
+        "@id": "node/10778462877",
+        "addr:city": "Montréal",
+        "addr:housenumber": "2940",
+        "addr:postcode": "H3T 1B9",
+        "addr:province": "Québec",
+        "addr:street": "Chemin de la Côte-Sainte-Catherine",
+        "amenity": "library",
+        "name": "Bibliothèque d'Aménagement",
+        "opening_hours": "Mo-Th 08:00-21:00; Fr 08:00-20:00; Sa-Su 12:00-17:00; PH off",
+        "operator": "Université de Montréal",
+        "operator:type": "university",
+        "website": "https://bib.umontreal.ca/travailler/les-bibliotheques/amenagement"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6207826,
+          45.5048472
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10801652898",
+      "properties": {
+        "@id": "node/10801652898",
+        "addr:city": "Montréal",
+        "addr:housenumber": "1001",
+        "addr:postcode": "H4A 3J1",
+        "addr:province": "QC",
+        "addr:street": "Boulevard Décarie",
+        "amenity": "library",
+        "name": "Centre de ressources McConnell - Bibliothèque médicale",
+        "name:en": "McConnell Resource Centre - Medical Library",
+        "name:fr": "Centre de ressources McConnell - Bibliothèque médicale",
+        "operator": "Université McGill",
+        "operator:en": "McGill University"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6019634,
+          45.4723804
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11385723637",
+      "properties": {
+        "@id": "node/11385723637",
+        "addr:city": "Montréal",
+        "addr:housenumber": "9155",
+        "addr:postcode": "H2M 1Y8",
+        "addr:province": "QC",
+        "addr:street": "Rue Saint-Hubert",
+        "amenity": "library",
+        "internet_access": "yes",
+        "internet_access:fee": "no",
+        "internet_access:ssid": "eduroam",
+        "name": "Bibliothèque du Collège Ahuntsic"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.641511,
+          45.5523067
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11402606701",
+      "properties": {
+        "@id": "node/11402606701",
+        "amenity": "library",
+        "name": "croque livres (en été)",
+        "opening_hours": "24/7",
+        "operator": "Bénévole",
+        "operator:type": "private_non_profit"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5406694,
+          45.5452875
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11570460851",
+      "properties": {
+        "@id": "node/11570460851",
+        "addr:city": "Montréal",
+        "addr:housenumber": "4816",
+        "addr:postcode": "H2J 2N6",
+        "addr:street": "Rue Rivard",
+        "amenity": "library",
+        "leisure": "dance",
+        "name": "Bibliothèque de la Danse Vincent-Warren",
+        "phone": "+1-514-849-4929 x231",
+        "website": "http://bibliodanse.ca/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.586865,
+          45.526355
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12518718121",
+      "properties": {
+        "@id": "node/12518718121",
+        "addr:city": "Montréal",
+        "addr:housenumber": "5151",
+        "addr:postcode": "H3W 1M6",
+        "addr:province": "QC",
+        "addr:street": "Chemin de la Côte-Sainte-Catherine",
+        "amenity": "library",
+        "name": "Bibliothèque publique juive",
+        "name:en": "Jewish public Library",
+        "name:fr": "Bibliothèque publique juive"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6363136,
+          45.4890136
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12720704714",
+      "properties": {
+        "@id": "node/12720704714",
+        "access": "permissive",
+        "addr:city": "Montréal",
+        "addr:housenumber": "400",
+        "addr:postcode": "H2L 2C5",
+        "addr:province": "Québec",
+        "addr:street": "Rue Sainte-Catherine Est",
+        "amenity": "library",
+        "internet_access": "eduroam",
+        "internet_access:ssid": "eduroam",
+        "level": "-1",
+        "level:ref": "M",
+        "name": "Bibliothèque centrale (UQAM)",
+        "website": "https://bibliotheques.uqam.ca/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5587767,
+          45.5138309
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13296569667",
+      "properties": {
+        "@id": "node/13296569667",
+        "amenity": "library",
+        "name": "Vanier Library (VL)",
+        "note": "Valid student/faculty/staff Concordia ID card required 23:00-07:00 and on University holidays",
+        "opening_hours": "Jan 05-12 Mo-Fr 09:00-21:00; Jan 05-12,May 05-Sep 01 Sa,Su 10:00-21:00; Jan 13-May 04,Sep 02-Dec 23 00:00-24:00; May 05-Sep 01 Mo-Th 09:00-22:00; May 05-Sep 01 Fr 09:00-21:00; May 19,Jun 24,Jul 01,Sep 01,Dec 24-Jan 04 off",
+        "opening_hours:url": "https://library.concordia.ca/locations/vanier.php",
+        "website": "https://library.concordia.ca/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6384119,
+          45.4590645
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13397537554",
+      "properties": {
+        "@id": "node/13397537554",
+        "addr:city": "Montréal",
+        "addr:housenumber": "3660",
+        "addr:postcode": "H3A 1W9",
+        "addr:province": "QC",
+        "addr:street": "Rue Peel",
+        "amenity": "library",
+        "name": "Nahum Gelber Law Library",
+        "name:fr": "Bibliothèque de droit Nahum Gelber",
+        "opening_hours": "Mo-Fr 09:00-17:00; Sa,Su,PH off"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5806099,
+          45.5035038
+        ]
+      }
+    }
+  ]
+}
