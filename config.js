@@ -34,7 +34,7 @@ var config = {
     layers: [
             { id: "cities",
             type: "circle",
-            data: "van_montreal.geojson",
+            data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/van_montreal.geojson",
             paint: { 'circle-color':'#F28C28','circle-opacity': 0.8},
             // The fields to show in a popup when the mouse is over an area
            // popup: ["NAME", "LANDUSE", "OTHER"],
