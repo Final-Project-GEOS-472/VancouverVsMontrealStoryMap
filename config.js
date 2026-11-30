@@ -26,7 +26,7 @@ var config = {
 
     title: "Livability of Canadian Cities: Montreal vs. Vancouver",
     subtitle: "",
-    byline: "Lillian Cadwell, Eden McClellen Bodkins, and Jocelyn",
+    byline: "Lillian Cadwell, Eden McClellan Bodkins, and Jocelyn",
     footer: "Data: <a href='https://github.com/UBCGeodata/ubc-geospatial-opendata' target='_blank'>UBC Geodata</a>. Imagery: EOxCloudless <a href='https://cloudless.eox.at' target='_blank'>https://cloudless.eox.at</a> by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2024). Elevation (chapter four): Terrain Tiles, accessed on 29 October 2026 from <a href='https://registry.opendata.aws/terrain-tiles' target='_blank'>https://registry.opendata.aws/terrain-tiles</a>. Videos: Musqueam Indian Band (chapter five) and Metro Vancouver (chapter six), on Vimeo. Basemap: <a href='https://openfreemap.org/' target='_blank'>OpenFreeMap</a>, <a href='https://openmaptiles.org/' target='_blank'>OpenMapTiles</a>, © <a href='https://www.openstreetmap.org/copyright' target='_blank'>OpenStreetMap contributors</a>. Created using the <a href='https://github.com/opengeos/maplibre-gl-storymaps' target='_blank'>MapLibre Storytelling</a> template, inspired by <a href='https://github.com/mapbox/storytelling' target='_blank'>Mapbox Storytelling</a>.",
 
     // The layers your story can show. Each layer starts invisible.
@@ -56,6 +56,15 @@ var config = {
             paint: { 'circle-color':'#7A4BB3','circle-opacity': 0.8},
             // The fields to show in a popup when the mouse is over an area
            // popup: ["NAME", "LANDUSE", "OTHER"],
+            // A black outline around the area under the mouse
+           // outline: true
+        },
+         { id: "vancouver_libraries",
+            type: "circle",
+            data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/Vancouver_libraries.geojson",
+            paint: { 'circle-color':'#6699CC','circle-opacity': 0.6},
+            // The fields to show in a popup when the mouse is over an area
+           // popup: ["name"],
             // A black outline around the area under the mouse
            // outline: true
         },
