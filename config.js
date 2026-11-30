@@ -59,9 +59,9 @@ var config = {
             // A black outline around the area under the mouse
            // outline: true
         },
-         { id: "Vancouver_libraries",
+         { id: "vancouver_libraries",
             type: "circle",
-            data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/Vancouver_libraries.geojson",
+            data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/vancouver_libraries.geojson",
             paint: { 'circle-color':'#6699CC','circle-opacity': 0.6},
             // The fields to show in a popup when the mouse is over an area
            // popup: ["name"],
@@ -93,7 +93,7 @@ var config = {
          //       { color: "#e7298a", label: "Future 2050+" }
       ],
             // The layer landuse, at opacity 0.6. (show: ["landuse"] would show it fully.)
-            show: [ "vancouver_bars", "vancouver_cafes", "Vancouver_libraries"]
+            show: [ "vancouver_bars", "vancouver_cafes", "vancouver_libraries"]
             // The reader can move and zoom the map in this chapter
         },
         {
