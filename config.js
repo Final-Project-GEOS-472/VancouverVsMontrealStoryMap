@@ -35,7 +35,7 @@ var config = {
             { id: "cities",
             type: "circle",
             data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/van_montreal.geojson",
-            paint: { 'circle-color':'#F28C28','circle-opacity': 0.8},
+            paint: { 'circle-color':'#F28C28','circle-opacity': 0.6},
             // The fields to show in a popup when the mouse is over an area
            // popup: ["NAME", "LANDUSE", "OTHER"],
             // A black outline around the area under the mouse
@@ -44,7 +44,7 @@ var config = {
         { id: "vancouver_bars",
             type: "circle",
             data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/vancouver_bars_pubs.geojson",
-            paint: { 'circle-color':'#301934','circle-opacity': 0.8},
+            paint: { 'circle-color':'#097969','circle-opacity': 0.6},
             // The fields to show in a popup when the mouse is over an area
            // popup: ["NAME", "LANDUSE", "OTHER"],
             // A black outline around the area under the mouse
@@ -72,16 +72,16 @@ var config = {
 },
         {
             alignment: "left",
-            title: "Vancouver: Bars and Cafes",
+            title: "Vancouver Amenities",
             description: "write something here",
             location: { center: [-123.133008,49.250170], zoom: 12, pitch: 0, bearing: 0 },
             // The legend: the colours of the landuse layer's paint, with their meaning
-           // legend: [
-          //      { color: "#1b9e77", label: "Existing" },
-          //      { color: "#d95f02", label: "Expansion" },
+            legend: [
+             { color: "#097969", label: "Cafes" },
+               { color: "#d95f02", label: "Bars and Pubs" }
          //       { color: "#7570b3", label: "2050" },
          //       { color: "#e7298a", label: "Future 2050+" }
-     //       ],
+      ],
             // The layer landuse, at opacity 0.6. (show: ["landuse"] would show it fully.)
             show: [ "vancouver_bars", "vancouver_cafes"]
             // The reader can move and zoom the map in this chapter
