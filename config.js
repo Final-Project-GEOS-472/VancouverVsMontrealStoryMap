@@ -88,6 +88,7 @@ var config = {
             legend: [
              { color: "#7A4BB3", label: "Cafes" },
                { color: "#097969", label: "Bars and Pubs" }
+                { color: "#6699CC", label: "Libraries" }
          //       { color: "#7570b3", label: "2050" },
          //       { color: "#e7298a", label: "Future 2050+" }
       ],
