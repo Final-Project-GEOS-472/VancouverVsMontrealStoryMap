@@ -53,7 +53,7 @@ var config = {
         { id: "vancouver_cafes",
             type: "circle",
             data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/vancouver_cafes.geojson",
-            paint: { 'circle-color':'#FFFFFF','circle-opacity': 0.8},
+            paint: { 'circle-color':'#7A4BB3','circle-opacity': 0.8},
             // The fields to show in a popup when the mouse is over an area
            // popup: ["NAME", "LANDUSE", "OTHER"],
             // A black outline around the area under the mouse
@@ -77,8 +77,8 @@ var config = {
             location: { center: [-123.133008,49.250170], zoom: 12, pitch: 0, bearing: 0 },
             // The legend: the colours of the landuse layer's paint, with their meaning
             legend: [
-             { color: "#097969", label: "Cafes" },
-               { color: "#d95f02", label: "Bars and Pubs" }
+             { color: "#7A4BB3", label: "Cafes" },
+               { color: #097969", label: "Bars and Pubs" }
          //       { color: "#7570b3", label: "2050" },
          //       { color: "#e7298a", label: "Future 2050+" }
       ],
