@@ -59,7 +59,7 @@ var config = {
             // A black outline around the area under the mouse
            // outline: true
         },
-         { id: "vancouver_libraries",
+         { id: "Vancouver_libraries",
             type: "circle",
             data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/Vancouver_libraries.geojson",
             paint: { 'circle-color':'#6699CC','circle-opacity': 0.6},
