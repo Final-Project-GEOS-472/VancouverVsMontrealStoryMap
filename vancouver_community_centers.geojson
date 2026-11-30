@@ -1,0 +1,1701 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/16277861",
+    "addr:housenumber": "4397",
+    "addr:street": "West 2nd Avenue",
+    "amenity": "community_centre",
+    "leisure": "sports_centre",
+    "name": "West Point Grey Community Centre",
+    "not:name": "West Point Gray Community Centre",
+    "operator": "West Point Grey Community Association;Vancouver Board of Parks and Recreation",
+    "operator:type": "public",
+    "phone": "+1-604-257-8140",
+    "toilets": "yes",
+    "type": "multipolygon",
+    "website": "https://westpointgrey.org/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.204487,
+     49.2716207
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/16282485",
+    "addr:city": "Vancouver",
+    "addr:housenumber": "6260",
+    "addr:postcode": "V5S 2X7",
+    "addr:street": "Killarney Street",
+    "amenity": "community_centre",
+    "name": "Killarney Community Centre",
+    "toilets": "yes",
+    "type": "multipolygon",
+    "website": "https://killarneycentre.ca/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.0434696,
+     49.2269162
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/18694476",
+    "addr:housenumber": "2750",
+    "addr:postcode": "V5Z 4M2",
+    "addr:street": "Heather Street",
+    "amenity": "community_centre",
+    "building": "university",
+    "community_centre": "club_home",
+    "community_centre:for": "students",
+    "name": "University of British Columbia Medical Student and Alumni Centre",
+    "official_name": "William A. Webber Medical Student and Alumni Centre",
+    "short_name": "MSAC",
+    "type": "multipolygon",
+    "website": "https://alumni.med.ubc.ca/msac/msac-vancouver/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.1197141,
+     49.2608014
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/37060490",
+    "addr:city": "Vancouver",
+    "addr:province": "BC",
+    "amenity": "community_centre",
+    "building": "yes",
+    "name": "Kerrisdale Community Centre",
+    "opening_hours": "Mo-Fr 06:30-22:00; Sa,Su 09:00-18:00",
+    "roof:colour": "#908983",
+    "toilets": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.1563547,
+     49.2329801
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/37393074",
+    "addr:housenumber": "5175",
+    "addr:street": "Dumfries Street",
+    "amenity": "community_centre",
+    "building": "civic",
+    "name": "Kensington Community Centre & Pool",
+    "phone": "+1-604-718-6200",
+    "toilets": "yes",
+    "website": "https://vancouver.ca/parks-recreation-culture/kensington-community-centre.aspx"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.0748671,
+     49.2372317
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/51744575",
+    "addr:city": "Vancouver",
+    "addr:housenumber": "1318",
+    "addr:province": "BC",
+    "addr:street": "Cartwright Street",
+    "amenity": "community_centre",
+    "building": "civic",
+    "name": "False Creek Community Centre",
+    "opening_hours": "Mo-Fr 09:00-21:30; Sa-Su 09:00-16:00",
+    "phone": "+1-604-257-8195",
+    "roof:colour": "#b0afad",
+    "smoking": "no",
+    "website": "https://falsecreekcc.ca/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.1342608,
+     49.2694192
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/53559273",
+    "amenity": "community_centre",
+    "building": "yes",
+    "name": "Dunbar Community Centre"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.1858647,
+     49.2436514
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/53949912",
+    "addr:housenumber": "2690",
+    "addr:street": "Larch Street",
+    "amenity": "community_centre",
+    "building": "civic",
+    "loc_name": "Kitsilano Community Centre",
+    "name": "Kitsilano War Memorial Community Centre",
+    "opening_hours": "Mo-Fr 07:00-22:00; Sa,Su 08:30-20:00",
+    "phone": "+1-604-257-6976",
+    "toilets": "yes",
+    "website": "https://kitscc.com/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.1617664,
+     49.2614684
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/54122856",
+    "amenity": "community_centre",
+    "building": "yes",
+    "name": "Jericho Hill Centre"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.199224,
+     49.2675939
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/92406908",
+    "addr:housenumber": "2929",
+    "addr:postcode": "V5M 2Y3",
+    "addr:street": "East 22nd Avenue",
+    "amenity": "community_centre",
+    "building": "civic",
+    "email": "renfrewcc@vancouver.ca",
+    "fax": "+1-604-257-8392",
+    "name": "Renfrew Community Centre",
+    "phone": "+1-604-257-8392",
+    "website": "https://www.renfrewcc.com"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.0431831,
+     49.2513212
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/121142933",
+    "addr:city": "Vancouver",
+    "addr:housenumber": "1",
+    "addr:postcode": "V5Y 0B1",
+    "addr:street": "Athletes Way",
+    "alt_name": "Creekside Community Centre",
+    "amenity": "community_centre",
+    "building": "yes",
+    "building:levels": "3",
+    "check_date:opening_hours": "2026-02-27",
+    "email": "creekside@vancouver.ca",
+    "name": "Creekside Community Recreation Centre",
+    "opening_hours": "Mo-Th 06:30-22:00; Fr 06:30-20:30; Sa-Su 09:00-17:00",
+    "phone": "+1-604-257-3050",
+    "roof:shape": "flat",
+    "website": "https://vancouver.ca/parks-recreation-culture/creekside-community-recreation-centre.aspx"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.1054426,
+     49.2717754
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/149964050",
+    "addr:housenumber": "801",
+    "addr:street": "West 22nd Avenue",
+    "amenity": "community_centre",
+    "building": "civic",
+    "name": "Douglas Park Community Centre",
+    "phone": "+1-604-257-8130",
+    "website": "https://douglasparkcc.org/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.1225576,
+     49.2522304
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/159261501",
+    "addr:housenumber": "1",
+    "addr:postcode": "V5T 3H7",
+    "addr:street": "Kingsway",
+    "amenity": "community_centre",
+    "building": "apartments",
+    "check_date": "2026-03-08",
+    "check_date:opening_hours": "2026-03-08",
+    "drinking_water": "yes",
+    "name": "Mount Pleasant Community Centre",
+    "opening_hours": "Mo-Fr 06:00-22:00; Sa 08:00-18:00; Su 09:00-18:00",
+    "toilets": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.1000316,
+     49.2641449
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/165450791",
+    "addr:housenumber": "154",
+    "addr:street": "East 10th Avenue",
+    "amenity": "community_centre",
+    "building:part": "yes",
+    "check_date": "2024-05-16",
+    "community_centre": "parish_hall",
+    "denomination": "ukrainian_orthodox",
+    "name": "Ukrainian Orthodox Centre",
+    "phone": "+1-604-876-4747",
+    "religion": "christian",
+    "website": "https://uocvancouver.com/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.1018516,
+     49.2616163
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/185722029",
+    "addr:housenumber": "3102",
+    "addr:street": "Main Street",
+    "amenity": "community_centre",
+    "building": "yes",
+    "building:levels": "3",
+    "community_centre": "community_hall",
+    "heritage:website": "https://www.heritagesitefinder.ca/location/3102-main-st-vancouver-bc",
+    "name": "Heritage Hall",
+    "start_date": "1916",
+    "website": "https://heritagehallvancouver.ca/",
+    "wikidata": "Q60785625"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.1005518,
+     49.257176
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/214590458",
+    "addr:housenumber": "950",
+    "addr:street": "West 41st Avenue",
+    "amenity": "community_centre",
+    "building": "yes",
+    "building:levels": "2",
+    "name": "Jewish Community Centre"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.1266576,
+     49.2334351
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/272214521",
+    "addr:housenumber": "6810",
+    "addr:street": "Main Street",
+    "amenity": "community_centre",
+    "building": "civic",
+    "name": "Sunset Community Centre",
+    "phone": "+1-604-718-6505",
+    "toilet": "yes",
+    "website": "https://vancouver.ca/parks-recreation-culture/sunset-community-centre.aspx"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.1011922,
+     49.2228302
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/284770878",
+    "addr:city": "Vancouver",
+    "addr:housenumber": "3360",
+    "addr:postcode": "V5N 4M4",
+    "addr:street": "Victoria Drive",
+    "amenity": "community_centre",
+    "building": "civic",
+    "leisure": "sports_centre",
+    "name": "Trout Lake Community Centre",
+    "note": "Opening hours may change after quarter 2 of 2019."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.0653561,
+     49.2549376
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/293135164",
+    "addr:housenumber": "728",
+    "addr:street": "Kingsway",
+    "amenity": "community_centre",
+    "building": "yes",
+    "building:levels": "2",
+    "community_centre": "community_hall",
+    "name": "Vancouver Hungarian Cultural Society",
+    "phone": "+1-604-879-4720",
+    "website": "https://www.hungariansociety.ca/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.0894906,
+     49.2561517
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/293136150",
+    "addr:housenumber": "1134",
+    "addr:street": "Kingsway",
+    "amenity": "community_centre",
+    "building": "hall",
+    "building:levels": "2",
+    "community_centre": "cultural_centre",
+    "name": "Polish Veterans Association in BC",
+    "phone": "+1-604-873-2821",
+    "website": "https://polishveteransassociationinbc.org/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.0813016,
+     49.2524216
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/298855110",
+    "addr:city": "Vancouver",
+    "addr:housenumber": "50",
+    "addr:province": "BC",
+    "addr:street": "East Pender Street",
+    "amenity": "community_centre",
+    "building": "yes",
+    "community_centre": "cultural_centre",
+    "name": "Chinese Cultural Centre",
+    "phone": "+1-604-658-8850",
+    "roof:colour": "#bbbbbb",
+    "website": "https://www.cccvan.com/",
+    "wikidata": "Q28224474",
+    "wikipedia": "en:Chinese Cultural Centre, Vancouver"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.1034523,
+     49.2800242
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/300337705",
+    "addr:housenumber": "805",
+    "addr:street": "East Pender Street",
+    "amenity": "community_centre",
+    "building": "yes",
+    "building:levels": "2",
+    "community_centre": "cultural_centre",
+    "name": "Ukrainian Cultural Centre",
+    "operator": "Association of United Ukrainian Canadians - Vancouver",
+    "operator:short": "AUUC - Vancouver",
+    "phone": "+1-604-254-3436",
+    "website": "https://www.auucvancouver.ca/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.0870818,
+     49.2804581
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/302791074",
+    "addr:housenumber": "1607",
+    "addr:street": "East Hastings Street",
+    "amenity": "community_centre",
+    "building": "yes",
+    "building:levels": "1",
+    "name": "Vancouver Aboriginal Friendship Centre Society",
+    "website": "https://vafcs.org/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.0720207,
+     49.2815738
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/304299753",
+    "addr:city": "Vancouver",
+    "addr:housenumber": "3096",
+    "addr:postcode": "V5K 2A3",
+    "addr:street": "East Hastings Street",
+    "amenity": "community_centre",
+    "building": "yes",
+    "building:levels": "2",
+    "check_date:opening_hours": "2025-12-06",
+    "email": "hastings.communitycentre@vancouver.ca",
+    "name": "Hastings Community Centre",
+    "opening_hours": "Mo-Fr 09:00-21:45; Sa 09:00-16:45; Su 10:00-14:00",
+    "phone": "+1-604-718-6222",
+    "website": "https://hastingscc.ca/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.0395362,
+     49.2807055
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/310612766",
+    "addr:city": "Vancouver",
+    "addr:housenumber": "1447",
+    "addr:province": "BC",
+    "addr:street": "Barclay Street",
+    "amenity": "community_centre",
+    "building": "detached",
+    "building:levels": "2",
+    "building:material": "wood",
+    "building:start_date": "1905",
+    "heritage:website": "https://www.heritagesitefinder.ca/location/1447-barclay-st-vancouver-bc",
+    "historic": "house",
+    "name": "Barclay Manor",
+    "operator": "West End Community Centre Association;Vancouver Board of Parks and Recreation",
+    "operator:short": "WECCA",
+    "operator:type": "public",
+    "roof:colour": "#545253",
+    "roof:levels": "0",
+    "website": "https://westendcc.ca/barclay-manor/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.1313351,
+     49.2867172
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/311648447",
+    "addr:city": "Vancouver",
+    "addr:housenumber": "1019",
+    "addr:postcode": "V6G 2A7",
+    "addr:province": "BC",
+    "addr:street": "Broughton Street",
+    "amenity": "community_centre",
+    "building": "residential",
+    "building:levels": "2",
+    "email": "welcome@gordonhouse.org",
+    "internet_access": "wlan",
+    "name": "Gordon Neighbourhood House",
+    "opening_hours": "Mo-Fr 10:00-15:00",
+    "phone": "+1-604-683-2554",
+    "roof:colour": "#646466",
+    "website": "https://gordonhouse.org/",
+    "wheelchair": "no"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.1336174,
+     49.2856337
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/323203962",
+    "addr:housenumber": "2425",
+    "addr:street": "Oxford Street",
+    "amenity": "community_centre",
+    "building": "yes",
+    "name": "Kiwassa Neighbourhood House",
+    "opening_hours": "Mo-Fr 08:30-16:00",
+    "phone": "+1-604-254-5401",
+    "website": "https://www.kiwassa.ca/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.0554733,
+     49.2858767
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/339860316",
+    "addr:city": "Vancouver",
+    "addr:housenumber": "5988",
+    "addr:street": "Nanaimo Street",
+    "amenity": "community_centre",
+    "building": "yes",
+    "name": "Nancy Styles Hall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.0584467,
+     49.2294992
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/356502422",
+    "addr:city": "Vancouver",
+    "addr:housenumber": "6184",
+    "addr:postcode": "V5Z 3N4",
+    "addr:province": "BC",
+    "addr:street": "Ash Street",
+    "amenity": "community_centre",
+    "building:levels": "4",
+    "name": "Peretz Centre for Secular Jewish Culture"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.1176196,
+     49.2291323
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/356529606",
+    "addr:housenumber": "4474",
+    "addr:street": "Rupert Street",
+    "amenity": "community_centre",
+    "building": "yes",
+    "club": "freemasonry",
+    "name": "Park Lodge Hall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.0333479,
+     49.24471
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/358000077",
+    "addr:housenumber": "2605",
+    "addr:street": "East Pender Street",
+    "amenity": "community_centre",
+    "building": "community_hall",
+    "community_centre": "community_hall",
+    "culture": "Friulan",
+    "name": "Famee Furlane",
+    "phone": "+1-6042536437",
+    "roof:shape": "flat",
+    "source:addr": "City of Vancouver - Property addresses 2026-03-11",
+    "website": "https://fameefurlanevancouver.com/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.0519408,
+     49.2806382
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/358531243",
+    "addr:city": "Vancouver",
+    "addr:housenumber": "1965",
+    "addr:province": "BC",
+    "addr:street": "West Broadway",
+    "amenity": "community_centre",
+    "building": "yes",
+    "check_date:opening_hours": "2024-10-03",
+    "name": "Ohel Ya'akov Community Kollel",
+    "opening_hours:signed": "no"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.1510766,
+     49.264573
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/397326306",
+    "addr:city": "Vancouver",
+    "addr:housenumber": "8886",
+    "addr:province": "BC",
+    "addr:street": "Hudson Street",
+    "amenity": "community_centre",
+    "building": "yes",
+    "check_date": "2025-02-24",
+    "name": "Scottish Cultural Centre",
+    "roof:colour": "#7f726c",
+    "website": "https://scottishculturalcentre.com/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.1343753,
+     49.2045232
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/541643876",
+    "addr:city": "Vancouver",
+    "addr:housenumber": "3350",
+    "addr:province": "British Columbia",
+    "addr:street": "Maquinna Drive",
+    "amenity": "community_centre",
+    "building": "civic",
+    "building:levels": "2",
+    "check_date": "2026-01-04",
+    "name": "Champlain Heights Community Centre",
+    "opening_hours": "Jul-Aug Mo-Th 07:00-21:00; Jul-Aug Fr 07:00-22:00; Jul-Aug Sa-Su 09:00-13:00; Sep-Jun Mo-Th 07:00-22:00; Sep-Jun Fr 07:00-21:00; Sep-Jun Sa-Su 09:00-16:00; PH \"off\"",
+    "toilets": "yes",
+    "website": "https://champlainheightscc.ca/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.0321396,
+     49.214851
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/583432723",
+    "amenity": "community_centre",
+    "building": "yes",
+    "name": "Britannia Community Centre"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.0705494,
+     49.2751229
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/952219172",
+    "addr:housenumber": "920",
+    "addr:street": "East Hastings Street",
+    "amenity": "community_centre",
+    "name": "RayCam Co-operative Centre",
+    "opening_hours": "Mo-Fr 09:00-21:00; Sa 09:00-17:00",
+    "phone": "+1-604-257-6949",
+    "toilets": "yes",
+    "website": "https://vancouver.ca/parks-recreation-culture/ray-cam-co-operative-centre.aspx"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.0836596,
+     49.2807626
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/953607908",
+    "addr:housenumber": "215",
+    "addr:street": "East 17th Avenue",
+    "amenity": "community_centre",
+    "community_centre": "cultural_centre",
+    "name": "Vancouver Welsh Society",
+    "website": "https://www.welshsociety.com/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.1008124,
+     49.2560323
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/958039726",
+    "addr:city": "Vancouver",
+    "addr:housenumber": "800",
+    "addr:postcode": "V5T 1Y1",
+    "addr:province": "BC",
+    "addr:street": "East Broadway",
+    "amenity": "community_centre",
+    "name": "Mt. Pleasant Neighbourhood House",
+    "phone": "+1-604-879-8208",
+    "website": "https://www.mpnh.org/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.086787,
+     49.2621851
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1058680978",
+    "addr:city": "Vancovuer",
+    "addr:housenumber": "181",
+    "addr:province": "BC",
+    "addr:street": "Roundhouse Mews",
+    "amenity": "community_centre",
+    "building": "civic",
+    "changing_table": "yes",
+    "material": "brick",
+    "name": "Roundhouse Community Centre",
+    "opening_hours": "Mo-Fr 09:00-21:45; Sa,Su 09:00-16:45",
+    "roof:colour": "#876865",
+    "website": "https://www.roundhouse.ca/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.1217986,
+     49.2733665
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1193870482",
+    "amenity": "community_centre",
+    "name": "Italian Cultural Centre",
+    "start_date": "1977",
+    "website": "https://www.italianculturalcentre.ca/",
+    "wikidata": "Q16987665"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.0503857,
+     49.2570075
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1194880042",
+    "amenity": "community_centre",
+    "name": "Frog Hollow Neighbourhood House",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "operator": "Association of Neighbourhood Houses of BC",
+    "operator:type": "private_non_profit",
+    "phone": "+1-604-251-1225",
+    "website": "https://www.froghollow.bc.ca/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.0446322,
+     49.2654139
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1197956138",
+    "amenity": "community_centre",
+    "name": "Jewish Community Centre of Greater Vancouver",
+    "website": "https://www.jccgv.com/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.125935,
+     49.2334745
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1201198256",
+    "amenity": "community_centre",
+    "name": "Cedar Cottage Neighbourhood House"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.0655802,
+     49.248894
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1204496498",
+    "addr:city": "Vancouver",
+    "addr:housenumber": "2311",
+    "addr:street": "Cassiar Street",
+    "amenity": "community_centre",
+    "name": "Thunderbird Community Centre",
+    "phone": "+1-604-713-1818",
+    "toilets": "yes",
+    "website": "https://www.thunderbirdcc.ca"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.0312455,
+     49.2639807
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1225130023",
+    "addr:city": "Vancouver",
+    "addr:housenumber": "6161",
+    "addr:postcode": "V5Z 3B2",
+    "addr:province": "BC",
+    "addr:street": "Cambie Street",
+    "amenity": "community_centre",
+    "building": "yes",
+    "building:levels": "3",
+    "changing_table": "yes",
+    "check_date": "2026-06-17",
+    "community_centre": "cultural_centre",
+    "description": "Francophone community centre",
+    "name": "Alliance Française",
+    "start_date": "2024",
+    "website": "https://www.alliancefrancaise.ca/en/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.116672,
+     49.2287673
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1268198132",
+    "addr:housenumber": "8585",
+    "addr:street": "Hudson Street",
+    "amenity": "community_centre",
+    "name": "Marpole Neighbourhood House",
+    "operator": "Association of Neighbourhood Houses of BC",
+    "phone": "+1-604-628-5663",
+    "website": "https://www.marpolenh.org/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.1349039,
+     49.2088585
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1417368987",
+    "addr:city": "Vancouver",
+    "addr:housenumber": "7780",
+    "addr:postcode": "V6P 0L6",
+    "addr:province": "BC",
+    "addr:street": "Oak Street",
+    "amenity": "community_centre",
+    "building": "yes",
+    "email": "marpolecc@vancouver.ca",
+    "name": "Marpole Community Centre",
+    "not:name": "Marpole Oakridge Community Centre",
+    "note": "This new community centre replaced the old Marpole Oakridge Community Centre.",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa-Su 09:00-17:00",
+    "phone": "+1 604 257 8180",
+    "start_date": "2026-11-16",
+    "website": "https://vancouver.ca/parks-recreation-culture/marpole-community-centre.aspx"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.1290632,
+     49.2147879
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1502585720",
+    "addr:housenumber": "401",
+    "addr:street": "Main Street",
+    "amenity": "community_centre",
+    "name": "Carnegie Community Centre",
+    "opening_hours": "Mo-Su 09:00-23:00",
+    "website": "https://vancouver.ca/parks-recreation-culture/carnegie-community-centre.aspx",
+    "wikidata": "Q5043884"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.1000524,
+     49.2811232
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1722590761",
+    "addr:city": "Vancouver",
+    "addr:housenumber": "3634",
+    "addr:street": "West Broadway",
+    "amenity": "community_centre",
+    "name": "Greek Seniors Society"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.184467,
+     49.2641901
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2900172775",
+    "addr:city": "Vancouver",
+    "addr:housenumber": "8401",
+    "addr:postcode": "V6P 3J9",
+    "addr:street": "Cambie Street",
+    "amenity": "community_centre",
+    "name": "Soka Gakkei International Association of Canada"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.1173448,
+     49.2096974
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/3736898383",
+    "addr:city": "Vancouver",
+    "addr:housenumber": "1138",
+    "addr:province": "BC",
+    "addr:street": "Burrard Street",
+    "amenity": "community_centre",
+    "check_date:opening_hours": "2022-09-03",
+    "community_centre": "youth_centre",
+    "name": "Directions Youth Services",
+    "opening_hours:signed": "no"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.128033,
+     49.2796142
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/3743637092",
+    "addr:city": "Vancouver",
+    "addr:housenumber": "609",
+    "addr:postcode": "V6B 5R1",
+    "addr:province": "BC",
+    "addr:street": "Helmcken Street",
+    "amenity": "community_centre",
+    "check_date": "2026-02-05",
+    "name": "Gathering Place",
+    "opening_hours": "11:00-22:00",
+    "opening_hours:covid19": "restricted",
+    "operator": "City of Vancouver",
+    "operator:type": "government",
+    "phone": "+1 604 665 2391",
+    "website": "https://vancouver.ca/parks-recreation-culture/gathering-place-community-centre.aspx"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.123614,
+     49.2777635
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4584961251",
+    "addr:city": "Vancouver",
+    "addr:housenumber": "511",
+    "addr:postcode": "V5T 1X4",
+    "addr:street": "East Broadway",
+    "amenity": "community_centre",
+    "name": "Tonari Gumi– Japanese Community Volunteers Association",
+    "phone": "+1-604-687-2172"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.0926291,
+     49.2626883
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4731553452",
+    "addr:city": "Vancouver",
+    "addr:province": "BC",
+    "amenity": "community_centre",
+    "name": "Piranha"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.1068858,
+     49.280766
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4731553453",
+    "addr:city": "Vancouver",
+    "addr:province": "BC",
+    "amenity": "community_centre",
+    "name": "Game Center",
+    "name:en": "Game Center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.106855,
+     49.2807019
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4937598266",
+    "addr:city": "Vancouver",
+    "addr:housenumber": "6470",
+    "addr:street": "Victoria Drive",
+    "amenity": "community_centre",
+    "name": "South Vancouver Neighbourhood House"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.0655768,
+     49.2255037
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4971491092",
+    "addr:city": "Vancouver",
+    "addr:housenumber": "5288",
+    "addr:province": "BC",
+    "addr:street": "Joyce Street",
+    "amenity": "community_centre",
+    "email": "info@cnh.bc.ca",
+    "name": "Collingwood Neighbourhood House",
+    "phone": "+1-604-435-0323",
+    "website": "https://www.cnh.bc.ca/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.032835,
+     49.2367332
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4993915652",
+    "addr:city": "Vancouver",
+    "addr:housenumber": "573",
+    "addr:street": "East Hastings Street",
+    "amenity": "community_centre",
+    "check_date": "2024-01-29",
+    "name": "Downtown Eastside Neighbourhood House",
+    "phone": "+1-604-215-2030",
+    "website": "https://www.dtesnhouse.ca/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.0917942,
+     49.2813473
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5574370218",
+    "addr:city": "Vancouver",
+    "addr:housenumber": "1320",
+    "addr:postcode": "V5L 1S3",
+    "addr:street": "East Hastings Street",
+    "amenity": "community_centre",
+    "check_date": "2024-01-29",
+    "name": "Korean Community Centre",
+    "phone": "+1-604-255-3739"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.0767324,
+     49.2811586
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5746206151",
+    "addr:housenumber": "2970",
+    "addr:street": "East 22nd Avenue",
+    "alt_name": "Alice Frith Centre",
+    "amenity": "community_centre",
+    "community_centre:for": "seniors",
+    "name": "Renfrew Collingwood Seniors' Centre",
+    "website": "https://www.rencollseniors.ca/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.0423852,
+     49.2503749
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6177388099",
+    "addr:housenumber": "139",
+    "addr:street": "East Pender Street",
+    "amenity": "community_centre",
+    "community_centre": "community_hall",
+    "name": "Mah Society of Canada",
+    "phone": "+1-604-251-3535"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.1009225,
+     49.280522
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6459188516",
+    "addr:city": "Vancouver",
+    "addr:housenumber": "720",
+    "addr:postcode": "V6A 1R5",
+    "addr:province": "BC",
+    "addr:street": "East Hastings Street",
+    "amenity": "community_centre",
+    "check_date": "2024-01-29",
+    "name": "YWCA Cause We Care House",
+    "phone": "+1-604-282-3113"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.0890396,
+     49.2809933
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7576061064",
+    "addr:city": "Vancouver",
+    "addr:housenumber": "312",
+    "addr:postcode": "V6A 2T2",
+    "addr:province": "BC",
+    "addr:street": "Main Street",
+    "amenity": "community_centre",
+    "name": "La Boussole Centre Communataire",
+    "name:en": "La Boussole Community Center",
+    "name:fr": "La Boussole Centre Communataire",
+    "office": "ngo",
+    "phone": "+1-604-683-7337"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.099214,
+     49.282082
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11057664431",
+    "addr:housenumber": "116",
+    "addr:street": "East Pender Street",
+    "amenity": "community_centre",
+    "community_centre": "community_hall",
+    "name": "The Chinese Freemasons",
+    "phone": "+1-604-488-0258"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.1017948,
+     49.2803142
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11062762217",
+    "addr:housenumber": "123A",
+    "addr:street": "East Pender Street",
+    "amenity": "community_centre",
+    "community_centre": "community_hall",
+    "email": "wongsyvr@gmail.com",
+    "name": "Wongs' Benevolent Association",
+    "phone": "+1-604-681-5931",
+    "website": "https://www.facebook.com/Wongsyvr"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.101447,
+     49.2805327
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11139909344",
+    "addr:housenumber": "480",
+    "addr:street": "Broughton Street",
+    "amenity": "community_centre",
+    "name": "Coal Harbour Community Centre",
+    "opening_hours": "Mo-Th 09:00-21:00; Fr-Sa 09:00-17:00; Su 10:00-17:00",
+    "operator": "City of Vancouver;West End Community Centre Association",
+    "phone": "+1-604-718-8222",
+    "toilets": "yes",
+    "website": "https://vancouver.ca/parks-recreation-culture/coal-harbour-community-centre.aspx"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.125114,
+     49.2904149
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11168413680",
+    "addr:housenumber": "1965",
+    "addr:street": "West Broadway",
+    "amenity": "community_centre",
+    "name": "Community Kollel",
+    "website": "https://thekollel.com/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.1496801,
+     49.2639667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/12189196001",
+    "addr:housenumber": "6777",
+    "addr:postcode": "V6N 4C6",
+    "addr:street": "seyləš - Salish Drive",
+    "amenity": "community_centre",
+    "internet_access": "wlan",
+    "name": "Musqueam Community Centre",
+    "opening_hours": "Mo-Fr 08:30-21:00; Sa-Su 10:00-17:00",
+    "phone": "+1-604-263-3261",
+    "website": "https://www.musqueam.bc.ca/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.1991947,
+     49.2242293
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/12532262697",
+    "addr:housenumber": "404",
+    "addr:street": "Alexander Street",
+    "amenity": "community_centre",
+    "name": "Evelyne Saller Centre",
+    "operator": "City of Vancouver",
+    "operator:type": "government",
+    "phone": "+1-604-665-3075",
+    "website": "https://vancouver.ca/parks-recreation-culture/evelyne-saller-centre.aspx"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.0948183,
+     49.2838452
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/12557765871",
+    "addr:housenumber": "509",
+    "addr:street": "East Hastings Street",
+    "amenity": "community_centre",
+    "community_centre": "seniors_centre",
+    "name": "Downtown Eastside Seniors Centre",
+    "opening_hours": "Mo-Fr 08:30-15:00",
+    "operator": "The Vancouver Second Mile Society",
+    "operator:type": "private_non_profit",
+    "phone": "+1-604-254-2194",
+    "website": "http://www.vsms.ca/test/dtes_seniors_centre"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.093087,
+     49.2813793
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/12563725072",
+    "addr:housenumber": "1814",
+    "addr:street": "Pandora Street",
+    "addr:unit": "202",
+    "amenity": "community_centre",
+    "community_centre": "community_hall",
+    "name": "What Lab",
+    "website": "https://whatlab.ca/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.0677593,
+     49.2828853
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13305188089",
+    "addr:city": "Vancouver",
+    "addr:housenumber": "8",
+    "addr:province": "BC",
+    "addr:street": "East Pender Street",
+    "amenity": "community_centre",
+    "community_centre": "community_hall",
+    "name": "8EAST",
+    "website": "https://www.8east.ca/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.1041933,
+     49.2802624
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13322288401",
+    "addr:housenumber": "2026",
+    "addr:postcode": "V5P1M7",
+    "addr:street": "East 43rd Avenue",
+    "amenity": "community_centre",
+    "name": "Victoria Drive Community Hall Rentals"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.0647273,
+     49.2311174
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13323676878",
+    "addr:city": "Vancouver",
+    "addr:housenumber": "251",
+    "addr:province": "BC",
+    "addr:street": "East Pender Street",
+    "amenity": "community_centre",
+    "community_centre": "community_hall",
+    "name": "Kong Chow Benevolent Association of Canada"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.0984399,
+     49.2804815
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13323676893",
+    "addr:city": "Vancouver",
+    "addr:housenumber": "240",
+    "addr:province": "BC",
+    "addr:street": "Keefer Street",
+    "amenity": "community_centre",
+    "community_centre": "community_hall",
+    "name": "Lung Jen Benevolent Society"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.099417,
+     49.279309
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13828793438",
+    "addr:housenumber": "601",
+    "addr:postcode": "V6A 3V8",
+    "addr:street": "Keefer Street",
+    "amenity": "community_centre",
+    "name": "Strathcona Community Centre",
+    "opening_hours": "Mo-Fr 09:00-21:00; Sa 09:00-17:00; Su 10:00-14:00",
+    "phone": "+1-604-713-1838",
+    "website": "https://vancouver.ca/parks-recreation-culture/strathcona-community-centre.aspx"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.0917129,
+     49.2796442
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13892018269",
+    "addr:city": "Vancouver",
+    "addr:housenumber": "5802",
+    "addr:province": "BC",
+    "addr:street": "Choy Yuen Crescent",
+    "amenity": "community_centre",
+    "name": "Oakridge Civic Centre",
+    "operator": "City of Vancouver",
+    "operator:type": "government"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.1211783,
+     49.2329178
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13950959101",
+    "addr:housenumber": "4575",
+    "addr:postcode": "V5Y2M4",
+    "addr:street": "Clancy Loranger Way",
+    "amenity": "community_centre",
+    "name": "Hillcrest Community Centre",
+    "website": "https://hillcrestcommunitycentre.com/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.1078586,
+     49.2437382
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/14409754691",
+    "addr:housenumber": "3973",
+    "addr:street": "Dumfries Street",
+    "amenity": "community_centre",
+    "name": "Cedar Cottage Neighbourhood House",
+    "phone": "+1-604-874-4231",
+    "short_name": "CCNH",
+    "website": "https://www.cedarcottage.org/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.0735334,
+     49.2496107
+    ]
+   }
+  }
+ ]
+}
