@@ -85,7 +85,6 @@ var config = {
             // The layer landuse, at opacity 0.6. (show: ["landuse"] would show it fully.)
             show: [ "vancouver_bars", "vancouver_cafes"]
             // The reader can move and zoom the map in this chapter
-            exploreAllowed: true
         },
         {
             alignment: "center",
