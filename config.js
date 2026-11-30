@@ -3,8 +3,8 @@ var config = {
     style: "https://tiles.openfreemap.org/styles/positron",
 
     // A marker at the centre of each chapter's view
-     showMarkers: true,
-    markerColor: "#3FB1CE",
+     //showMarkers: true,
+   // markerColor: "#3FB1CE",
 
     // A small overview map in one corner
     inset: true,
@@ -45,6 +45,11 @@ var config = {
                     "Future 2050+", "#e7298a",
                     "#999999"]
             },
+
+            { id: "cities",
+            type: "circle",
+            data" "https://github.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/blob/353748ca1ddd224b6c63d51b0b46939aed6946d5/van_montreal.geojson",
+            paint: { 'circle-color':'#F28C28	','circle-opacity': 0.8},
             // The fields to show in a popup when the mouse is over an area
             popup: ["NAME", "LANDUSE", "OTHER"],
             // A black outline around the area under the mouse
@@ -56,10 +61,12 @@ var config = {
     chapters: [
         {
             alignment: "left",
-            title: "The Geography Building",
+            title: "Montreal and Vancouver",
             description: "Chapter one. The marker shows the Geography Building. The UBC Vancouver campus is on the traditional, ancestral and unceded territory of the <a href='https://www.musqueam.bc.ca/' target='_blank'>xʷməθkʷəy̓əm (Musqueam)</a> people.",
-            location: { center:[-99.113987,49.569577], zoom: 3, pitch: 0, bearing: 0 }
+            location: { center:[ -102.212103, 56.092745,], zoom: 3, pitch: 0, bearing: 0 },
             // No show line: this chapter shows no layers
+             show: { cities: 0.6 },
+            exploreAllowed: true}
         },
         {
             alignment: "right",
