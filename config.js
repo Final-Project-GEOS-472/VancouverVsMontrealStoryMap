@@ -3,7 +3,8 @@ var config = {
     style: "https://tiles.openfreemap.org/styles/positron",
 
     // A marker at the centre of each chapter's view
-    
+     showMarkers: true,
+    markerColor: "#3FB1CE",
 
     // A small overview map in one corner
     inset: true,
@@ -57,7 +58,7 @@ var config = {
             alignment: "left",
             title: "The Geography Building",
             description: "Chapter one. The marker shows the Geography Building. The UBC Vancouver campus is on the traditional, ancestral and unceded territory of the <a href='https://www.musqueam.bc.ca/' target='_blank'>xʷməθkʷəy̓əm (Musqueam)</a> people.",
-            location: { center: [-123.2561, 49.2660], zoom: 16, pitch: 45, bearing: -20 }
+            location: { center: [49.520859, -99.113987], zoom: 30, pitch: 45, bearing: -20 }
             // No show line: this chapter shows no layers
         },
         {
