@@ -49,7 +49,7 @@ var config = {
             alignment: "left",
             title: "Montreal and Vancouver",
             description: "Chapter one. The marker shows the Geography Building. The UBC Vancouver campus is on the traditional, ancestral and unceded territory of the <a href='https://www.musqueam.bc.ca/' target='_blank'>xʷməθkʷəy̓əm (Musqueam)</a> people.",
-            location: { center:[ -102.212103, 56.092745,], zoom: 3, pitch: 0, bearing: 0 },
+            location: { center:[ -102.212103, 56.092745], zoom: 3, pitch: 0, bearing: 0 },
             // No show line: this chapter shows no layers
             show: { cities: 0.6 },
             exploreAllowed: true
