@@ -58,7 +58,7 @@ var config = {
             alignment: "left",
             title: "The Geography Building",
             description: "Chapter one. The marker shows the Geography Building. The UBC Vancouver campus is on the traditional, ancestral and unceded territory of the <a href='https://www.musqueam.bc.ca/' target='_blank'>xʷməθkʷəy̓əm (Musqueam)</a> people.",
-            location: { center:[-99.113987, 49.520859], zoom: 2.5, pitch: 45, bearing: -20 }
+            location: { center:[-123.245, 49.26], zoom: 3, pitch: 45, bearing: -20 }
             // No show line: this chapter shows no layers
         },
         {
