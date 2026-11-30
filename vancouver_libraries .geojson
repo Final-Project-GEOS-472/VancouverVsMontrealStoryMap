@@ -1,0 +1,350 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "VPL: Central Library",
+    "operator": "Vancouver Public Library",
+    "website": "https://www.vpl.ca/location/central-library"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.1155611,
+     49.2797087
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "VPL: Renfrew Branch",
+    "operator": "Vancouver Public Library",
+    "website": "https://www.vpl.ca/location/renfrew-branch"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.0420466,
+     49.2509856
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "VPL: Hastings Branch",
+    "operator": "Vancouver Public Library",
+    "website": "https://www.vpl.ca/location/hastings-branch"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.0500492,
+     49.2808437
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "VPL: Collingwood Branch",
+    "operator": "Vancouver Public Library",
+    "website": "https://www.vpl.ca/location/collingwood-branch"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.0426517,
+     49.2361975
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "VPL: Dunbar Branch",
+    "operator": "Vancouver Public Library",
+    "website": "https://www.vlp.ca/location/dunbar-branch"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.1852057,
+     49.2458361
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "VPL: Oakridge Branch",
+    "operator": "Vancouver Public Library",
+    "website": "https://www.vpl.ca/location/oakridge-branch"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.1177734,
+     49.2292039
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Vancouver Public Library Kerrisdale Branch",
+    "operator": "Vancouver Public Library",
+    "website": "https://www.vpl.ca/location/kerrisdale-branch"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.1558488,
+     49.2332092
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "VPL: Fraserview Branch",
+    "operator": "Vancouver Public Library",
+    "website": "https://www.vpl.ca/location/fraser-branch"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.066844,
+     49.2196414
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "VPL: Mount Pleasant Branch",
+    "operator": "Vancouver Public Library",
+    "website": "https://www.vpl.ca/branches/mount-pleasant"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.100343,
+     49.2642773
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "VPL: Kitsilano Branch",
+    "operator": "Vancouver Public Library",
+    "website": "https://www.vpl.ca/location/kitsilano-branch"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.168715,
+     49.2647206
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "VPL: Firehall Branch",
+    "operator": "Vancouver Public Library",
+    "website": "https://www.vpl.ca/location/firehall-branch"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.137505,
+     49.2628124
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "VPL: South Hill Branch",
+    "operator": "Vancouver Public Library",
+    "website": "https://www.vpl.ca/locations/south-hill-branch"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.090399,
+     49.2294991
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "VPL: Terry Salman Branch",
+    "operator": "Vancouver Public Library",
+    "website": "https://www.vpl.ca/location/terry-salman-branch"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.108171,
+     49.2440111
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "VPL: Britannia Branch",
+    "operator": "Vancouver Public Library",
+    "website": "https://www.vpl.ca/location/britannia-branch"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.0707081,
+     49.2749646
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "VPL: Kensington Branch",
+    "operator": "Vancouver Public Library",
+    "website": "https://www.vpl.ca/location/kensington-branch"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.075655,
+     49.2491218
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "VPL: Joe Fortes Branch",
+    "operator": "Vancouver Public Library",
+    "website": "https://www.vpl.ca/branches/details/joe_fortes_branch"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.13656,
+     49.2905053
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "VPL: Champlain Heights Branch",
+    "operator": "Vancouver Public Library",
+    "website": "https://www.vpl.ca/location/champlain-heights-branch"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.039568,
+     49.2189889
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "VPL: Marpole Branch",
+    "operator": "Vancouver Public Library",
+    "website": "https://www.vpl.ca/location/marpole-branch"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.1402111,
+     49.2103246
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "VPL: nə́c̓aʔmat ct Strathcona Branch",
+    "operator": "Vancouver Public Library",
+    "website": "https://www.vpl.ca/location/nə́c̓aʔmat-ct-strathcona-branch"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.088858,
+     49.2809809
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "VPL: Carnegie Branch",
+    "operator": "Vancouver Public Library",
+    "website": "https://www.vpl.ca/location/carnegie-branch"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.100006,
+     49.281056
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Samuel and Frances Belzberg Library",
+    "operator": "Simon Fraser University",
+    "website": "https://www.sfu.ca/vancouver/campus-services/belzberg-library.html"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.111908,
+     49.284238
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Emily Carr University Library",
+    "operator": "Emily Carr University of Art and Design",
+    "website": "https://www.ecuad.ca/library"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.0922382,
+     49.2673904
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "VPL: West Point Grey Branch",
+    "operator": "Vancouver Public Library",
+    "website": "https://www.vpl.ca/location/west-point-grey-branch"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.2110662,
+     49.2637379
+    ]
+   }
+  }
+ ]
+}
