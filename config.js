@@ -71,12 +71,12 @@ var config = {
         { id: "vancouver_count_bar",
             type: "fill",
             data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/barscount.geojson",
-            paint: { 'circle-color': ['step',['get', 'NUMPOINTS'], '#ffffcc', 
+            paint: { 'fill-color': ['step',['get', 'NUMPOINTS'], '#ffffcc', 
 
                                       5, '#c2e699',
                                       10, '#78c679',
                                        15, '#31a354',
-                                       20, '#006837'], 'circle-opacity':.6},
+                                       20, '#006837'], 'fill-opacity':.6},
             // The fields to show in a popup when the mouse is over an area
            // popup: ["name"],
             // A black outline around the area under the mouse
@@ -115,7 +115,7 @@ var config = {
     alignment: "left",
     title: "test map of vancouver bars",
     description: "My text.",
-    location: { center: [-102.212103, 46.092745], zoom: 3, pitch: 0, bearing: 0 },
+    location: { center: [-123.133008,49.250170], zoom: 11, pitch: 0, bearing: 0 },
     show: ["vancouver_count_bar"],
                    exploreAllowed: true,
 },
