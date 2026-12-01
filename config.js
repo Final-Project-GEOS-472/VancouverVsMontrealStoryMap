@@ -68,6 +68,20 @@ var config = {
             // A black outline around the area under the mouse
            // outline: true
         },
+        { id: "vancouver_count_bar",
+            type: "fill",
+            data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/barscount.geojson",
+            paint: { 'circle-color': ['step',['get', 'NUMPOINTS'], '#ffffcc', 
+
+                                      5, #c2e699',
+                                      10, '#78c679',
+                                       15, '#31a354',
+                                       20, '#006837'], 'circle-opacity':.6},
+            // The fields to show in a popup when the mouse is over an area
+           // popup: ["name"],
+            // A black outline around the area under the mouse
+           // outline: true
+        },
     ],
 
     // The chapters, in the order a reader scrolls through them
@@ -97,6 +111,14 @@ var config = {
             exploreAllowed: true,
             // The reader can move and zoom the map in this chapter
         },
+              {
+    alignment: "left",
+    title: "test map of vancouver bars",
+    description: "My text.",
+    location: { center: [-102.212103, 46.092745], zoom: 3, pitch: 0, bearing: 0 },
+    show: ["vancouver_count_bar"],
+                   exploreAllowed: true,
+},
         {
             alignment: "center",
             title: "Toward the water, from above",
