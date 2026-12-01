@@ -73,7 +73,7 @@ var config = {
             data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/barscount.geojson",
             paint: { 'circle-color': ['step',['get', 'NUMPOINTS'], '#ffffcc', 
 
-                                      5, #c2e699',
+                                      5, '#c2e699',
                                       10, '#78c679',
                                        15, '#31a354',
                                        20, '#006837'], 'circle-opacity':.6},
