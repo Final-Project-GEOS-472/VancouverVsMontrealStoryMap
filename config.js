@@ -76,7 +76,7 @@ var config = {
                                       5, '#c2e699',
                                       10, '#78c679',
                                        15, '#31a354',
-                                       20, '#006837'], 'fill-opacity':.6},
+                                       20, '#006837'], 'fill-opacity':.6, 'fill-outline-color': '#000000'},
             // The fields to show in a popup when the mouse is over an area
            // popup: ["name"],
             // A black outline around the area under the mouse
