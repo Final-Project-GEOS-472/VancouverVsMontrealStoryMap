@@ -68,6 +68,34 @@ var config = {
             // A black outline around the area under the mouse
            // outline: true
         },
+        { id: "montreal_bars_pubs",
+            type: "circle",
+            data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/montreal_bars_pubs.geojson",
+            paint: { 'circle-color':'#097969','circle-opacity': 0.6},
+            // The fields to show in a popup when the mouse is over an area
+           // popup: ["NAME", "LANDUSE", "OTHER"],
+            // A black outline around the area under the mouse
+           // outline: true
+        },
+         { id: "montreal_cafes",
+            type: "circle",
+            data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/montreal_cafes.geojson",
+            paint: { 'circle-color':'#7A4BB3','circle-opacity': 0.8},
+            // The fields to show in a popup when the mouse is over an area
+           // popup: ["NAME", "LANDUSE", "OTHER"],
+            // A black outline around the area under the mouse
+           // outline: true
+        },
+        { id: "montreal_libraries",
+            type: "circle",
+            data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/montreal_libraries.geojson",
+            paint: { 'circle-color':'#6699CC','circle-opacity': 0.6},
+            // The fields to show in a popup when the mouse is over an area
+           // popup: ["name"],
+            // A black outline around the area under the mouse
+           // outline: true
+        },
+        
         { id: "vancouver_count_bar",
             type: "fill",
             data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/barscount.geojson",
@@ -108,6 +136,25 @@ var config = {
       ],
             // The layer landuse, at opacity 0.6. (show: ["landuse"] would show it fully.)
             show: [ "vancouver_bars", "vancouver_cafes", "vancouver_libraries"],
+            exploreAllowed: true,
+            // The reader can move and zoom the map in this chapter
+        },
+
+         {
+            alignment: "left",
+            title: "Montreal Amenities",
+            description: "write something here",
+            location: { center: [-73.57, 45.50], zoom: 11, pitch: 0, bearing: 0 },
+            // The legend: the colours of the landuse layer's paint, with their meaning
+            legend: [
+             { color: "#7A4BB3", label: "Cafes" },
+               { color: "#097969", label: "Bars and Pubs" },
+                { color: "#6699CC", label: "Libraries" }
+         //       { color: "#7570b3", label: "2050" },
+         //       { color: "#e7298a", label: "Future 2050+" }
+      ],
+            // The layer landuse, at opacity 0.6. (show: ["landuse"] would show it fully.)
+            show: [ "montreal_bars_pubs", "montreal_cafes", "montreal_libraries"],
             exploreAllowed: true,
             // The reader can move and zoom the map in this chapter
         },
