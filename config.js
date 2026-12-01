@@ -26,7 +26,7 @@ var config = {
 
     title: "Livability of Canadian Cities: Montreal vs. Vancouver",
     subtitle: "",
-    byline: "Lillian Cadwell, Eden McClellan Bodkins, and Jocelyn",
+    byline: "Lillian Cadwell, Eden McClellan Bodkins, and Jocelyn Lenarcic",
     footer: "Data: <a href='https://github.com/UBCGeodata/ubc-geospatial-opendata' target='_blank'>UBC Geodata</a>. Imagery: EOxCloudless <a href='https://cloudless.eox.at' target='_blank'>https://cloudless.eox.at</a> by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2024). Elevation (chapter four): Terrain Tiles, accessed on 29 October 2026 from <a href='https://registry.opendata.aws/terrain-tiles' target='_blank'>https://registry.opendata.aws/terrain-tiles</a>. Videos: Musqueam Indian Band (chapter five) and Metro Vancouver (chapter six), on Vimeo. Basemap: <a href='https://openfreemap.org/' target='_blank'>OpenFreeMap</a>, <a href='https://openmaptiles.org/' target='_blank'>OpenMapTiles</a>, © <a href='https://www.openstreetmap.org/copyright' target='_blank'>OpenStreetMap contributors</a>. Created using the <a href='https://github.com/opengeos/maplibre-gl-storymaps' target='_blank'>MapLibre Storytelling</a> template, inspired by <a href='https://github.com/mapbox/storytelling' target='_blank'>Mapbox Storytelling</a>.",
 
     // The layers your story can show. Each layer starts invisible.
@@ -68,6 +68,15 @@ var config = {
             // A black outline around the area under the mouse
            // outline: true
         },
+        { id: "vancouver_community_centers",
+            type: "circle",
+            data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/vancouver_community_centers.geojson",
+            paint: { 'circle-color':'#DB7093','circle-opacity': 0.6},
+            // The fields to show in a popup when the mouse is over an area
+           // popup: ["name"],
+            // A black outline around the area under the mouse
+           // outline: true
+        },
         { id: "montreal_bars_pubs",
             type: "circle",
             data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/montreal_bars_pubs.geojson",
@@ -90,6 +99,15 @@ var config = {
             type: "circle",
             data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/montreal_libraries.geojson",
             paint: { 'circle-color':'#6699CC','circle-opacity': 0.6},
+            // The fields to show in a popup when the mouse is over an area
+           // popup: ["name"],
+            // A black outline around the area under the mouse
+           // outline: true
+        },
+        { id: "montreal_community_centers",
+            type: "circle",
+            data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/montreal_community_centers.geojson",
+            paint: { 'circle-color':'#DB7093','circle-opacity': 0.6},
             // The fields to show in a popup when the mouse is over an area
            // popup: ["name"],
             // A black outline around the area under the mouse
@@ -130,12 +148,13 @@ var config = {
             legend: [
              { color: "#7A4BB3", label: "Cafes" },
                { color: "#097969", label: "Bars and Pubs" },
-                { color: "#6699CC", label: "Libraries" }
+                { color: "#6699CC", label: "Libraries" },
+                 { color: "#DB7093", label: "Community Center" }
          //       { color: "#7570b3", label: "2050" },
          //       { color: "#e7298a", label: "Future 2050+" }
       ],
             // The layer landuse, at opacity 0.6. (show: ["landuse"] would show it fully.)
-            show: [ "vancouver_bars", "vancouver_cafes", "vancouver_libraries"],
+            show: [ "vancouver_bars", "vancouver_cafes", "vancouver_libraries", "vancouver_community_centers"],
             exploreAllowed: true,
             // The reader can move and zoom the map in this chapter
         },
@@ -149,12 +168,13 @@ var config = {
             legend: [
              { color: "#7A4BB3", label: "Cafes" },
                { color: "#097969", label: "Bars and Pubs" },
-                { color: "#6699CC", label: "Libraries" }
+                { color: "#6699CC", label: "Libraries" },
+                  { color: "#DB7093", label: "Community Center" }
          //       { color: "#7570b3", label: "2050" },
          //       { color: "#e7298a", label: "Future 2050+" }
       ],
             // The layer landuse, at opacity 0.6. (show: ["landuse"] would show it fully.)
-            show: [ "montreal_bars_pubs", "montreal_cafes", "montreal_libraries"],
+            show: [ "montreal_bars_pubs", "montreal_cafes", "montreal_libraries", "montreal_community_centers"],
             exploreAllowed: true,
             // The reader can move and zoom the map in this chapter
         },
