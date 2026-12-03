@@ -41,13 +41,29 @@ var config = {
         { id: "vancouver_bars",
             type: "circle",
             data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/vancouver_bars_pubs.geojson",
-            paint: {'circle-radius': 3,'circle-color': '#097969','circle-opacity': 0.6},
+            paint: {'circle-radius': [
+        'interpolate',
+        ['linear'],
+        ['zoom'],
+        9, 2.5,
+        11, 4,
+        13, 6,
+        15, 8
+    ],'circle-color': '#097969','circle-opacity': 0.6},
           
         },
         { id: "vancouver_cafes",
             type: "circle",
             data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/vancouver_cafes.geojson",
-            paint: { 'circle-radius': 3,'circle-color':'#7A4BB3','circle-opacity': 0.6},
+            paint: {'circle-radius': [
+        'interpolate',
+        ['linear'],
+        ['zoom'],
+        9, 2.5,
+        11, 4,
+        13, 6,
+        15, 8
+    ],'circle-color':'#7A4BB3','circle-opacity': 0.6},
       
         },
          { id: "vancouver_libraries",
