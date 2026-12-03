@@ -41,13 +41,13 @@ var config = {
         { id: "vancouver_bars",
             type: "circle",
             data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/vancouver_bars_pubs.geojson",
-            paint: {'circle-radius': 3,'circle-color': '#097969','circle-opacity': 0.4,'circle-stroke-width': 0.8,'circle-stroke-color': '#097969','circle-stroke-opacity': 0.8},
+            paint: {'circle-radius': 3,'circle-color': '#097969','circle-opacity': 0.6},
           
         },
         { id: "vancouver_cafes",
             type: "circle",
             data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/vancouver_cafes.geojson",
-            paint: { 'circle-radius': 3,'circle-color':'#7A4BB3','circle-opacity': 0.8},
+            paint: { 'circle-radius': 3,'circle-color':'#7A4BB3','circle-opacity': 0.6},
       
         },
          { id: "vancouver_libraries",
@@ -62,6 +62,18 @@ var config = {
             paint: { 'circle-radius': 3,'circle-color':'#DB7093','circle-opacity': 0.6},
       
         },
+          { id: "vancouver_parks",
+            type: "circle",
+            data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/vancouver_parks.geojson",
+            paint: { 'circle-radius': 3,'circle-color':'#4F7942','circle-opacity': 0.6},
+      
+        },
+        { id: "vancouver_restaurants",
+            type: "circle",
+            data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/vancouver_restaurants.geojson",
+            paint: { 'circle-radius': 3,'circle-color':'#ED7B00','circle-opacity': 0.6},
+      
+        },
         { id: "montreal_bars_pubs",
             type: "circle",
             data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/montreal_bars_pubs.geojson",
@@ -71,7 +83,7 @@ var config = {
          { id: "montreal_cafes",
             type: "circle",
             data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/montreal_cafes.geojson",
-            paint: { 'circle-radius': 3,'circle-color':'#7A4BB3','circle-opacity': 0.8},
+            paint: { 'circle-radius': 3,'circle-color':'#7A4BB3','circle-opacity': 0.6},
            
         },
         { id: "montreal_libraries",
@@ -86,7 +98,18 @@ var config = {
             paint: { 'circle-radius': 3,'circle-color':'#DB7093','circle-opacity': 0.6},
           
         },
-        
+         { id: "montreal_parks",
+            type: "circle",
+            data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/montreal.geojson",
+            paint: { 'circle-radius': 3,'circle-color':'#4F7942','circle-opacity': 0.6},
+          
+        },
+        { id: "montreal_restaurants",
+            type: "circle",
+            data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/montreal_restaurants.geojson",
+            paint: { 'circle-radius': 3,'circle-color':'#ED7B00','circle-opacity': 0.6},
+      
+        },
         { id: "vancouver_count_bar",
             type: "fill",
             data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/barscount.geojson",
@@ -119,12 +142,14 @@ var config = {
              { color: "#7A4BB3", label: "Cafes" },
                { color: "#097969", label: "Bars and Pubs" },
                 { color: "#6699CC", label: "Libraries" },
-                 { color: "#DB7093", label: "Community Center" }
+                 { color: "#DB7093", label: "Community Center" },
+                 { color: "#ED7B00", label: "Restaurants" },
+                  { color: "#4F7942", label: "Parks" },
          //       { color: "#7570b3", label: "2050" },
          //       { color: "#e7298a", label: "Future 2050+" }
       ],
             // The layer landuse, at opacity 0.6. (show: ["landuse"] would show it fully.)
-            show: [ "vancouver_bars", "vancouver_cafes", "vancouver_libraries", "vancouver_community_centers"],
+            show: [ "vancouver_bars", "vancouver_cafes", "vancouver_libraries", "vancouver_community_centers", "vancouver_parks", "vancouver_restaurants"],
             exploreAllowed: true,
             // The reader can move and zoom the map in this chapter
         },
@@ -139,12 +164,14 @@ var config = {
              { color: "#7A4BB3", label: "Cafes" },
                { color: "#097969", label: "Bars and Pubs" },
                 { color: "#6699CC", label: "Libraries" },
-                  { color: "#DB7093", label: "Community Center" }
+                  { color: "#DB7093", label: "Community Center" },
+                 { color: "#ED7B00", label: "Restaurants" },
+                  { color: "#4F7942", label: "Parks" },
          //       { color: "#7570b3", label: "2050" },
          //       { color: "#e7298a", label: "Future 2050+" }
       ],
             // The layer landuse, at opacity 0.6. (show: ["landuse"] would show it fully.)
-            show: [ "montreal_bars_pubs", "montreal_cafes", "montreal_libraries", "montreal_community_centers"],
+            show: [ "montreal_bars_pubs", "montreal_cafes", "montreal_libraries", "montreal_community_centers", "montreal_restaurants", "montreal_parks"],
             exploreAllowed: true,
             // The reader can move and zoom the map in this chapter
         },
