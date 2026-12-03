@@ -1,0 +1,5729 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-12-03T22:22:12Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "relation/2330465",
+      "properties": {
+        "@id": "relation/2330465",
+        "leisure": "park",
+        "name": "Hadden Park",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1480902,
+          49.2779929
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "relation/9212988",
+      "properties": {
+        "@id": "relation/9212988",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "2125",
+        "addr:street": "Victoria Drive",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "McSpadden Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "type": "multipolygon",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=54",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.066728,
+          49.2662265
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "relation/10674936",
+      "properties": {
+        "@id": "relation/10674936",
+        "leisure": "park",
+        "name": "Almond Park",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1848045,
+          49.2607211
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "relation/11670778",
+      "properties": {
+        "@id": "relation/11670778",
+        "leisure": "park",
+        "name": "Sutcliffe Park",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1350888,
+          49.2689704
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "relation/11683817",
+      "properties": {
+        "@id": "relation/11683817",
+        "boundary": "protected_area",
+        "leisure": "park",
+        "name": "Pacific Spirit Regional Park",
+        "note": "Please stay on trails. Non trail areas are preserves.",
+        "old_name": "UBC Endowment Lands Ecologial Reserve",
+        "protection_title": "Regional Park",
+        "type": "multipolygon",
+        "website": "https://metrovancouver.org/services/regional-parks/park/pacific-spirit-regional-park",
+        "wikidata": "Q7122701",
+        "wikipedia": "en:Pacific Spirit Regional Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.229599,
+          49.2574687
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "relation/14639346",
+      "properties": {
+        "@id": "relation/14639346",
+        "leisure": "park",
+        "name": "MacInnis Park",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0689919,
+          49.2580037
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "relation/16484990",
+      "properties": {
+        "@id": "relation/16484990",
+        "leisure": "park",
+        "name": "Fraser River Park",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1511151,
+          49.2083569
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "relation/17511676",
+      "properties": {
+        "@id": "relation/17511676",
+        "leisure": "park",
+        "name": "Vanier Park",
+        "name:en": "Vanier Park",
+        "name:etymology:wikidata": "Q974089",
+        "name:hur": "sən̓aʔqʷ",
+        "official_name": "Vanier Park",
+        "official_name:en": "Vanier Park",
+        "type": "multipolygon",
+        "wikidata": "Q7914902",
+        "wikipedia": "en:Vanier Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1423476,
+          49.276457
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "relation/18554869",
+      "properties": {
+        "@id": "relation/18554869",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "3434",
+        "addr:street": "Falaise Avenue",
+        "dog": "leashed",
+        "dog:conditional": "unleashed @ (05:00-10:00; 17:00-22:00)",
+        "leisure": "park",
+        "name": "Falaise Park",
+        "opening_hours": "sunrise-sunset",
+        "operator": "Vancouver Park Board",
+        "smoking": "no",
+        "type": "multipolygon",
+        "website": "https://covapp.vancouver.ca/ParkFinder/ParkDetail.aspx?InParkId=153",
+        "wikidata": "Q5431623",
+        "wikipedia": "en:Falaise Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0291082,
+          49.2550397
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "relation/18782641",
+      "properties": {
+        "@id": "relation/18782641",
+        "addr:city": "Vancouver",
+        "addr:province": "BC",
+        "leisure": "park",
+        "name": "Andy Livingstone Park",
+        "opening_hours": "06:00-22:00",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1044706,
+          49.2785445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "relation/18981298",
+      "properties": {
+        "@id": "relation/18981298",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "1600",
+        "addr:street": "Rupert Street",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Rupert Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "type": "multipolygon",
+        "wikidata": "Q106472497",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0307979,
+          49.271832
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "relation/19135307",
+      "properties": {
+        "@id": "relation/19135307",
+        "leisure": "park",
+        "name": "Habitat Island Park",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.110848,
+          49.2720122
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "relation/19153549",
+      "properties": {
+        "@id": "relation/19153549",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "857",
+        "addr:street": "Malkin Avenue",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Strathcona Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "type": "multipolygon",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=181",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0860354,
+          49.2750079
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "relation/19385136",
+      "properties": {
+        "@id": "relation/19385136",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "3000",
+        "addr:street": "East Pender Street",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Hastings Community Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "type": "multipolygon",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=73",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0401239,
+          49.2803692
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/22824179",
+      "properties": {
+        "@id": "way/22824179",
+        "leisure": "park",
+        "name": "Riley Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1043045,
+          49.2423238
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/23102299",
+      "properties": {
+        "@id": "way/23102299",
+        "leisure": "park",
+        "name": "Fraserview Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0672675,
+          49.2153735
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/23198534",
+      "properties": {
+        "@id": "way/23198534",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "2995",
+        "addr:province": "BC",
+        "addr:street": "West 19th Avenue",
+        "leisure": "park",
+        "name": "Carnarvon Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1715947,
+          49.2565738
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/23198539",
+      "properties": {
+        "@id": "way/23198539",
+        "leisure": "park",
+        "name": "Connaught Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1601136,
+          49.2620601
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/23393985",
+      "properties": {
+        "@id": "way/23393985",
+        "leisure": "park",
+        "name": "Queen Elizabeth Park",
+        "name:etymology:wikidata": "Q10633",
+        "website": "https://vancouver.ca/parks-recreation-culture/queen-elizabeth-park.aspx",
+        "wikidata": "Q1479020",
+        "wikipedia": "en:Queen Elizabeth Park, British Columbia",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1118125,
+          49.2410856
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/24885829",
+      "properties": {
+        "@id": "way/24885829",
+        "landuse": "recreation_ground",
+        "leisure": "park",
+        "name": "Memorial South Park",
+        "website": "https://vancouver.ca/parks-recreation-culture/memorial-south-park.aspx",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0852567,
+          49.2309401
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/26378677",
+      "properties": {
+        "@id": "way/26378677",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "488",
+        "addr:street": "Powell Street",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Oppenheimer Park",
+        "name:etymology:wikidata": "Q1175974",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=180",
+        "wikidata": "Q7098551",
+        "wikipedia": "en:Oppenheimer Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0943608,
+          49.2826436
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/28841984",
+      "properties": {
+        "@id": "way/28841984",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "1255",
+        "addr:street": "Commercial Drive",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Grandview Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=52",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0705413,
+          49.2735062
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/29161221",
+      "properties": {
+        "@id": "way/29161221",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "4747",
+        "addr:province": "BC",
+        "addr:street": "Dunbar Street",
+        "leisure": "park",
+        "name": "Memorial West Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1881025,
+          49.2433378
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/30612723",
+      "properties": {
+        "@id": "way/30612723",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "6001",
+        "addr:province": "BC",
+        "addr:street": "Balaclava Street",
+        "leisure": "park",
+        "name": "Malkin Park",
+        "operator": "Vancouver Parks Board",
+        "website": "https://covapp.vancouver.ca/parkfinder/ParkDetail.aspx?inparkid=95",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1769367,
+          49.2319631
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/30623927",
+      "properties": {
+        "@id": "way/30623927",
+        "leisure": "park",
+        "name": "Balaclava Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1754794,
+          49.2451644
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/30637354",
+      "properties": {
+        "@id": "way/30637354",
+        "addr:housenumber": "200",
+        "addr:street": "West Hastings Street",
+        "heritage:website": "https://www.historicplaces.ca/en/rep-reg/place-lieu.aspx?id=11191",
+        "leisure": "park",
+        "name": "Victory Square",
+        "name:en": "Victory Square",
+        "name:ko": "빅토리 스퀘어",
+        "start_date": "1924",
+        "website": "https://covapp.vancouver.ca/parkfinder/ParkDetail.aspx?inparkid=31",
+        "wikidata": "Q10901377",
+        "wikipedia": "en:Victory Square, Vancouver",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1102564,
+          49.2821893
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/30880343",
+      "properties": {
+        "@id": "way/30880343",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "4150",
+        "addr:street": "Knight Street",
+        "dog": "leashed",
+        "dog:conditional": "unleashed @ (05:00-10:00; 17:00-22:00)",
+        "leisure": "park",
+        "name": "Kingcrest Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=88",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0747373,
+          49.2476425
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/30881186",
+      "properties": {
+        "@id": "way/30881186",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "4175",
+        "addr:street": "Victoria Drive",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Brewers Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=79",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0664723,
+          49.2476762
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/30881363",
+      "properties": {
+        "@id": "way/30881363",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "5350",
+        "addr:street": "Commercial Street",
+        "dog": "leashed",
+        "dog:conditional": "unleashed @ (05:00-10:00; 17:00-22:00)",
+        "leisure": "park",
+        "name": "Jones Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=86",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.067081,
+          49.2359643
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/30882792",
+      "properties": {
+        "@id": "way/30882792",
+        "leisure": "park",
+        "name": "Nanaimo Park",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=196",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0575812,
+          49.2276879
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/30909891",
+      "properties": {
+        "@id": "way/30909891",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "3900",
+        "addr:street": "Renfrew Street",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Renfrew Ravine Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=160",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.04406,
+          49.2474072
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/30909911",
+      "properties": {
+        "@id": "way/30909911",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "2750",
+        "addr:street": "East 29th Avenue",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Slocan Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=161",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0475488,
+          49.2436853
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/30909983",
+      "properties": {
+        "@id": "way/30909983",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "2929",
+        "addr:street": "East 22nd Avenue",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Renfrew Community Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=159",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0429732,
+          49.2520168
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/30984384",
+      "properties": {
+        "@id": "way/30984384",
+        "leisure": "park",
+        "name": "Bobolink Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0573173,
+          49.2149338
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/31046052",
+      "properties": {
+        "@id": "way/31046052",
+        "leisure": "park",
+        "name": "Killarney Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0443537,
+          49.2270336
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/31128830",
+      "properties": {
+        "@id": "way/31128830",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "3215",
+        "addr:street": "Slocan Street",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Beaconsfield Park",
+        "opening_hours": "06:00-22:00",
+        "operator": "Vancouver Board of Parks and Recreation",
+        "operator:type": "government",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/ParkDetail.aspx?inparkid=148",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0512947,
+          49.255405
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/31132276",
+      "properties": {
+        "@id": "way/31132276",
+        "leisure": "park",
+        "name": "Tatlow Park",
+        "source": "Yahoo",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1691993,
+          49.2701736
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/31235598",
+      "properties": {
+        "@id": "way/31235598",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "3300",
+        "addr:street": "Victoria Drive",
+        "alt_name": "Trout Lake Park",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "John Hendry Park",
+        "name:etymology:wikidata": "Q16244034",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=85",
+        "wikidata": "Q6238659",
+        "wikipedia": "en:John Hendry Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.062168,
+          49.2556368
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/31239202",
+      "properties": {
+        "@id": "way/31239202",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "2301",
+        "addr:street": "Brock Street",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "General Brock Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=82",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.058608,
+          49.2446759
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/31258482",
+      "properties": {
+        "@id": "way/31258482",
+        "leisure": "park",
+        "name": "Ross Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0823812,
+          49.2173025
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/31258649",
+      "properties": {
+        "@id": "way/31258649",
+        "leisure": "park",
+        "name": "Moberly Park",
+        "name:en": "Moberly Park",
+        "name:fa": "پارک موبرلی",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0855436,
+          49.2155925
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/31416448",
+      "properties": {
+        "@id": "way/31416448",
+        "leisure": "park",
+        "name": "Prince of Wales Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1569034,
+          49.2440951
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/32603954",
+      "properties": {
+        "@id": "way/32603954",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "1166",
+        "addr:street": "Main Street",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Thornton Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://cfapp.vancouver.ca/parkfinder_wa/index.cfm?fuseaction=FAC.ParkDetails&park_id=183",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0992401,
+          49.2739455
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/32758329",
+      "properties": {
+        "@id": "way/32758329",
+        "leisure": "park",
+        "name": "George Park",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=184",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0943015,
+          49.2126699
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/33899832",
+      "properties": {
+        "@id": "way/33899832",
+        "alt_name": "Trimble Park",
+        "leisure": "park",
+        "name": "West Point Grey Park",
+        "website": "https://covapp.vancouver.ca/parkfinder/ParkDetail.aspx?inparkid=221",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.2037652,
+          49.2663655
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/36540899",
+      "properties": {
+        "@id": "way/36540899",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "1425",
+        "addr:street": "Victoria Drive",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Victoria Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=62",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0666979,
+          49.2716964
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/36767246",
+      "properties": {
+        "@id": "way/36767246",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "700",
+        "addr:street": "Templeton Drive",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Templeton Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=60",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0588372,
+          49.2782923
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/36767247",
+      "properties": {
+        "@id": "way/36767247",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "2690",
+        "addr:street": "Grant Street",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Clinton Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=70",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.050752,
+          49.2704746
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/36767248",
+      "properties": {
+        "@id": "way/36767248",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "1775",
+        "addr:street": "Woodland Drive",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Alice Townley Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=49",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0740384,
+          49.268968
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/36767249",
+      "properties": {
+        "@id": "way/36767249",
+        "leisure": "park",
+        "name": "China Creek Park North",
+        "website": "https://covapp.vancouver.ca/ParkFinder/parkdetail.aspx?inparkid=133",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0833512,
+          49.2650995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/36767250",
+      "properties": {
+        "@id": "way/36767250",
+        "addr:housenumber": "1255",
+        "addr:street": "East 10th Avenue",
+        "leisure": "park",
+        "name": "China Creek Park South",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0790683,
+          49.261449
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/36809269",
+      "properties": {
+        "@id": "way/36809269",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "3201",
+        "addr:street": "New Brighton Road",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "New Brighton Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=75",
+        "wikidata": "Q17110641",
+        "wikipedia": "en:New Brighton Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.037965,
+          49.2905188
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/36893905",
+      "properties": {
+        "@id": "way/36893905",
+        "leisure": "park",
+        "name": "Devonshire Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1337332,
+          49.2450046
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/36893906",
+      "properties": {
+        "@id": "way/36893906",
+        "leisure": "park",
+        "name": "Braemar Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1235946,
+          49.2476332
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/36893911",
+      "properties": {
+        "@id": "way/36893911",
+        "leisure": "park",
+        "name": "Montgomery Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1305096,
+          49.2312486
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/36893912",
+      "properties": {
+        "@id": "way/36893912",
+        "leisure": "park",
+        "name": "Tisdall Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1198601,
+          49.2276166
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/36893913",
+      "properties": {
+        "@id": "way/36893913",
+        "leisure": "park",
+        "name": "Columbia Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1121316,
+          49.2314806
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/36893914",
+      "properties": {
+        "@id": "way/36893914",
+        "landuse": "grass",
+        "leisure": "park",
+        "name": "Winona Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1140562,
+          49.2154915
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/36893915",
+      "properties": {
+        "@id": "way/36893915",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "900",
+        "addr:province": "BC",
+        "addr:street": "West 59th Avenue",
+        "leisure": "park",
+        "name": "Oak Park",
+        "operator": "Vancouver Park Board",
+        "operator:type": "government",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1285994,
+          49.215452
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/36893916",
+      "properties": {
+        "@id": "way/36893916",
+        "leisure": "park",
+        "name": "Shannon Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1425107,
+          49.2154465
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/36893917",
+      "properties": {
+        "@id": "way/36893917",
+        "leisure": "park",
+        "name": "Riverview Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1472226,
+          49.2123502
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/36893919",
+      "properties": {
+        "@id": "way/36893919",
+        "leisure": "park",
+        "name": "Eburne Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1291897,
+          49.206255
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/36895702",
+      "properties": {
+        "@id": "way/36895702",
+        "leisure": "park",
+        "name": "McBride Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1807434,
+          49.2681151
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/36895703",
+      "properties": {
+        "@id": "way/36895703",
+        "leisure": "park",
+        "name": "Granville Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1439848,
+          49.258521
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/36895706",
+      "properties": {
+        "@id": "way/36895706",
+        "alt_name": "Dude Chilling Park",
+        "leisure": "park",
+        "name": "Guelph Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0959773,
+          49.2640078
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/36895712",
+      "properties": {
+        "@id": "way/36895712",
+        "leisure": "park",
+        "name": "Robson Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0920799,
+          49.2581064
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/36895719",
+      "properties": {
+        "@id": "way/36895719",
+        "leisure": "park",
+        "name": "Prince Edward Park",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=166",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.097641,
+          49.251513
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/36895720",
+      "properties": {
+        "@id": "way/36895720",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "3999",
+        "addr:street": "Glen Drive",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Glen Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=83",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.082909,
+          49.2495383
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/36895721",
+      "properties": {
+        "@id": "way/36895721",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "1100",
+        "addr:street": "East 17th Avenue",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Sunnyside Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=89",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0808009,
+          49.2549406
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/36895722",
+      "properties": {
+        "@id": "way/36895722",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "1500",
+        "addr:street": "East 14th Avenue",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Clark Park",
+        "name:en": "Clark Park",
+        "name:fa": "پارک کلارک",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=81",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0724388,
+          49.2570755
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/36902777",
+      "properties": {
+        "@id": "way/36902777",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "2650",
+        "addr:street": "Clark Drive",
+        "check_date:opening_hours": "2026-11-25",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Cedar Cottage Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=80",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0765158,
+          49.2607536
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/36902778",
+      "properties": {
+        "@id": "way/36902778",
+        "addr:housenumber": "1500",
+        "addr:street": "East 8th Avenue",
+        "check_date:opening_hours": "2026-11-25",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "W.C. Shelley Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/ParkDetail.aspx?inparkid=63",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.072925,
+          49.2630518
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/36902780",
+      "properties": {
+        "@id": "way/36902780",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "1475",
+        "addr:street": "Charles Street",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Mosaic Creek Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=55",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0741681,
+          49.2733133
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/36903158",
+      "properties": {
+        "@id": "way/36903158",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "1806",
+        "addr:street": "Adanac Street",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Salsbury Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=58",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0680152,
+          49.2773088
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/36903164",
+      "properties": {
+        "@id": "way/36903164",
+        "addr:housenumber": "2050",
+        "addr:street": "Wall Street",
+        "leisure": "park",
+        "name": "Oxford Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0620729,
+          49.2855503
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/36903165",
+      "properties": {
+        "@id": "way/36903165",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "2099",
+        "addr:street": "Wall Street",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Cambridge Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=50",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0621955,
+          49.2862821
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/36903167",
+      "properties": {
+        "@id": "way/36903167",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "2305",
+        "addr:street": "McGill Street",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "McGill Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=53",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0572064,
+          49.2886611
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/36903172",
+      "properties": {
+        "@id": "way/36903172",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "650",
+        "addr:street": "North Penticton Street",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Burrard View Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=67",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0506328,
+          49.2911758
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/36903177",
+      "properties": {
+        "@id": "way/36903177",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "2799",
+        "addr:street": "Wall Street",
+        "dog": "leashed",
+        "dog:conditional": "unleashed @ (05:00-10:00; 17:00-22:00)",
+        "leisure": "park",
+        "name": "Dusty Greenwell Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=71",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0476473,
+          49.2921092
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/36903180",
+      "properties": {
+        "@id": "way/36903180",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "2875",
+        "addr:street": "Oxford Street",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Callister Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=68",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0454084,
+          49.2861999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/36903185",
+      "properties": {
+        "@id": "way/36903185",
+        "leisure": "park",
+        "name": "The Sanctuary",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0395781,
+          49.2823771
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/36903187",
+      "properties": {
+        "@id": "way/36903187",
+        "leisure": "park",
+        "name": "Empire Fields",
+        "note": "Open July 2015",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0333618,
+          49.2826776
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/36903188",
+      "properties": {
+        "@id": "way/36903188",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "669",
+        "addr:street": "Fellowes Street",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Bates Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=66",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0247825,
+          49.2921496
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/36915421",
+      "properties": {
+        "@id": "way/36915421",
+        "leisure": "park",
+        "name": "Sahalli Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0886688,
+          49.2638765
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/36916134",
+      "properties": {
+        "@id": "way/36916134",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "787",
+        "addr:street": "Prior Street",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Strathcona Linear Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=182",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0875915,
+          49.2772419
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/36916136",
+      "properties": {
+        "@id": "way/36916136",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "710",
+        "addr:street": "Keefer Street",
+        "alt_name": "McLean Park",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "MacLean Park",
+        "opening_hours": "dawn-dusk",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=179",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.08855,
+          49.2788923
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/36916223",
+      "properties": {
+        "@id": "way/36916223",
+        "leisure": "park",
+        "name": "Shaughnessy Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1351263,
+          49.2556594
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/36916224",
+      "properties": {
+        "@id": "way/36916224",
+        "leisure": "park",
+        "name": "Angus Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1435901,
+          49.2536035
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/36918222",
+      "properties": {
+        "@id": "way/36918222",
+        "alt_name": "Triangle Park",
+        "leisure": "park",
+        "name": "Park Site on Trafalgar Street",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=9",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1650039,
+          49.2444674
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/36918224",
+      "properties": {
+        "@id": "way/36918224",
+        "leisure": "park",
+        "name": "Ravine Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1562694,
+          49.2407164
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37046018",
+      "properties": {
+        "@id": "way/37046018",
+        "leisure": "park",
+        "name": "Arbutus Village Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1565904,
+          49.2498539
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37047788",
+      "properties": {
+        "@id": "way/37047788",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "4175",
+        "addr:province": "BC",
+        "addr:street": "Wallace Street",
+        "leisure": "park",
+        "name": "Chaldecott Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1922214,
+          49.2490454
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37047789",
+      "properties": {
+        "@id": "way/37047789",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "3210",
+        "addr:province": "BC",
+        "addr:street": "West 22nd Avenue",
+        "leisure": "park",
+        "name": "Valdez Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1764189,
+          49.2523563
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37054338",
+      "properties": {
+        "@id": "way/37054338",
+        "leisure": "park",
+        "name": "Locarno Beach Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.2087107,
+          49.2743956
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37054340",
+      "properties": {
+        "@id": "way/37054340",
+        "leisure": "park",
+        "name": "Jericho Beach Park",
+        "website": "https://vancouver.ca/parks-recreation-culture/jericho-beach.aspx",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.196321,
+          49.2726138
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37054341",
+      "properties": {
+        "@id": "way/37054341",
+        "leisure": "park",
+        "name": "Hastings Mill Park",
+        "wikidata": "Q29561261",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1866322,
+          49.2727813
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37054342",
+      "properties": {
+        "@id": "way/37054342",
+        "leisure": "park",
+        "name": "Jean Beaty Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.179473,
+          49.2719245
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37054343",
+      "properties": {
+        "@id": "way/37054343",
+        "alt_name": "Point Grey Park Site at Trutch Street",
+        "leisure": "park",
+        "name": "Point Grey Road Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1761919,
+          49.2716369
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37054345",
+      "properties": {
+        "@id": "way/37054345",
+        "leisure": "park",
+        "name": "Volunteer Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1692455,
+          49.2716237
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37054346",
+      "properties": {
+        "@id": "way/37054346",
+        "leisure": "park",
+        "name": "Margaret Pigott Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1674617,
+          49.2721174
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37054347",
+      "properties": {
+        "@id": "way/37054347",
+        "addr:housenumber": "2699",
+        "addr:street": "Point Grey Road",
+        "leisure": "park",
+        "name": "Point Grey Park Site at Stephens Street",
+        "operator": "Vancouver Park Board",
+        "operator:type": "government",
+        "website": "https://app.vancouver.ca/ParkFinder/parks/116?redirect",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1661472,
+          49.2726219
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37054349",
+      "properties": {
+        "@id": "way/37054349",
+        "leisure": "park",
+        "name": "Point Grey Park Site at Trafalgar Street",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1645896,
+          49.273431
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37054848",
+      "properties": {
+        "@id": "way/37054848",
+        "leisure": "park",
+        "name": "Seaforth Peace Park",
+        "wikidata": "Q28232775",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.145934,
+          49.2715556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37054857",
+      "properties": {
+        "@id": "way/37054857",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "2091",
+        "addr:postcode": "V6J 1R9",
+        "addr:province": "BC",
+        "addr:street": "West 7th Avenue",
+        "leisure": "park",
+        "name": "Delamont Park",
+        "opening_hours": "Mo-Su 06:00-22:00",
+        "website": "https://covapp.vancouver.ca/ParkFinder/parkdetail.aspx?inparkid=109",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1520053,
+          49.2659862
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37054858",
+      "properties": {
+        "@id": "way/37054858",
+        "leisure": "park",
+        "name": "Rosemary Brown Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1574111,
+          49.2617896
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37055182",
+      "properties": {
+        "@id": "way/37055182",
+        "leisure": "park",
+        "name": "Granville Loop Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1372412,
+          49.2672938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37055184",
+      "properties": {
+        "@id": "way/37055184",
+        "leisure": "park",
+        "name": "Choklit Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1289325,
+          49.2654246
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37055588",
+      "properties": {
+        "@id": "way/37055588",
+        "addr:housenumber": "802",
+        "addr:street": "West 7th Avenue",
+        "leisure": "park",
+        "name": "Willow Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.12205,
+          49.2648535
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37055592",
+      "properties": {
+        "@id": "way/37055592",
+        "leisure": "park",
+        "name": "Charleson Park",
+        "wikidata": "Q5084067",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.124116,
+          49.267429
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37055593",
+      "properties": {
+        "@id": "way/37055593",
+        "leisure": "park",
+        "name": "George Wainborn Park",
+        "wikidata": "Q5545799",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1293484,
+          49.2725139
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37055742",
+      "properties": {
+        "@id": "way/37055742",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "1300",
+        "addr:street": "Pacific Boulevard",
+        "leisure": "park",
+        "name": "David Lam Park",
+        "name:etymology:wikidata": "Q465073",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1245,
+          49.2719689
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37055744",
+      "properties": {
+        "@id": "way/37055744",
+        "leisure": "park",
+        "name": "May & Lorne Brown Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1320779,
+          49.2752097
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37055818",
+      "properties": {
+        "@id": "way/37055818",
+        "check_date:opening_hours": "2025-09-29",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Emery Barnes Park",
+        "note": "No Skateboarding or Rollerblading",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.124147,
+          49.2766663
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37055844",
+      "properties": {
+        "@id": "way/37055844",
+        "leisure": "park",
+        "name": "Helmcken Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1197659,
+          49.2749606
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37055939",
+      "properties": {
+        "@id": "way/37055939",
+        "leisure": "park",
+        "name": "Yaletown Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1189636,
+          49.2770424
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37056022",
+      "properties": {
+        "@id": "way/37056022",
+        "addr:housenumber": "566",
+        "addr:street": "Richards Street",
+        "leisure": "park",
+        "name": "Cathedral Square",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=12",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1137178,
+          49.2824922
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37056023",
+      "properties": {
+        "@id": "way/37056023",
+        "leisure": "park",
+        "name": "Art Phillips Park",
+        "note": "Renamed from Discovery Square in 2013 in honor of Art Phillips (former Vancouver mayor)",
+        "old_name": "Discovery Square",
+        "website": "https://covapp.vancouver.ca/ParkFinder/parkdetail.aspx?inparkid=19",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1203634,
+          49.2856308
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37056025",
+      "properties": {
+        "@id": "way/37056025",
+        "leisure": "park",
+        "name": "Nelson Park",
+        "wikidata": "Q28232802",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1296539,
+          49.2828438
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37056114",
+      "properties": {
+        "@id": "way/37056114",
+        "addr:housenumber": "1433",
+        "addr:street": "Barclay Street",
+        "leisure": "park",
+        "name": "Barclay Heritage Square",
+        "operator": "Vancouver Board of Parks and Recreation",
+        "operator:type": "government",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=200",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.132111,
+          49.2872562
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37056115",
+      "properties": {
+        "@id": "way/37056115",
+        "leisure": "park",
+        "name": "Devonian Harbour Park",
+        "wikidata": "Q22626664",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1344563,
+          49.2940423
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37057429",
+      "properties": {
+        "@id": "way/37057429",
+        "addr:city": "Vancouver",
+        "addr:province": "BC",
+        "leisure": "park",
+        "name": "Portal Park",
+        "website": "https://covapp.vancouver.ca/ParkFinder/parkdetail.aspx?inparkid=27",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1192066,
+          49.2880341
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37057434",
+      "properties": {
+        "@id": "way/37057434",
+        "leisure": "park",
+        "name": "Harbour Green Park",
+        "wikidata": "Q22596778",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1212781,
+          49.2901916
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37057448",
+      "properties": {
+        "@id": "way/37057448",
+        "leisure": "park",
+        "name": "Marina Square",
+        "wikidata": "Q22698064",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1312255,
+          49.292515
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37057449",
+      "properties": {
+        "@id": "way/37057449",
+        "leisure": "park",
+        "name": "Cardero Park",
+        "wikidata": "Q22435259",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1279085,
+          49.2923579
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37057478",
+      "properties": {
+        "@id": "way/37057478",
+        "leisure": "park",
+        "name": "CRAB Park at Portside",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1014963,
+          49.2854136
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37057499",
+      "properties": {
+        "@id": "way/37057499",
+        "leisure": "park",
+        "name": "Wendy Poole Park",
+        "wikidata": "Q7982758",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.09964,
+          49.2843065
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37057834",
+      "properties": {
+        "@id": "way/37057834",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "578",
+        "addr:street": "Carrall Street",
+        "leisure": "park",
+        "name": "Doctor Sun Yat-Sen Park",
+        "name:en": "Doctor Sun Yat-Sen Park",
+        "name:etymology:wikidata": "Q8573",
+        "name:ko": "쑨얏센 공원(중산 공원)",
+        "operator": "Vancouver Board of Parks and Recreation",
+        "operator:type": "government",
+        "phone": "+1-604-662-3207",
+        "short_name": "Dr. Sun Yat-Sen Park",
+        "wheelchair": "yes",
+        "wikidata": "Q107042967",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1031124,
+          49.2795855
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37058199",
+      "properties": {
+        "@id": "way/37058199",
+        "leisure": "park",
+        "name": "Creekside Park",
+        "name:en": "Creekside Park",
+        "name:ko": "크릭사이드 공원",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1029277,
+          49.2743773
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37058200",
+      "properties": {
+        "@id": "way/37058200",
+        "addr:housenumber": "1020",
+        "addr:street": "Marinaside Crescent",
+        "leisure": "park",
+        "name": "Coopers' Park",
+        "website": "https://covapp.vancouver.ca/ParkFinder/ParkDetail.aspx?InParkId=14",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1143938,
+          49.2733331
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37058223",
+      "properties": {
+        "@id": "way/37058223",
+        "leisure": "park",
+        "name": "Jonathan Rogers Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1081253,
+          49.2642946
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37058235",
+      "properties": {
+        "@id": "way/37058235",
+        "leisure": "park",
+        "name": "Major Matthews Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1072002,
+          49.2615799
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37058239",
+      "properties": {
+        "@id": "way/37058239",
+        "leisure": "park",
+        "name": "Mount Pleasant Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1062124,
+          49.2571063
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37058243",
+      "properties": {
+        "@id": "way/37058243",
+        "leisure": "park",
+        "name": "Tea Swamp Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0988334,
+          49.2570082
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37058254",
+      "properties": {
+        "@id": "way/37058254",
+        "leisure": "park",
+        "name": "Grimmett Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1019461,
+          49.253967
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37058282",
+      "properties": {
+        "@id": "way/37058282",
+        "addr:city": "Vancouver",
+        "addr:province": "BC",
+        "leisure": "park",
+        "name": "Hillcrest Park",
+        "wikidata": "Q840357",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1083521,
+          49.244737
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37058285",
+      "properties": {
+        "@id": "way/37058285",
+        "leisure": "park",
+        "name": "Nat Bailey Stadium Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1071081,
+          49.2425803
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37058354",
+      "properties": {
+        "@id": "way/37058354",
+        "leisure": "park",
+        "name": "Cartier Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0974896,
+          49.2376177
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37058388",
+      "properties": {
+        "@id": "way/37058388",
+        "leisure": "park",
+        "name": "Oak Meadows Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1258062,
+          49.2384271
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37058408",
+      "properties": {
+        "@id": "way/37058408",
+        "leisure": "park",
+        "name": "Cambie Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1178966,
+          49.2213767
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37058447",
+      "properties": {
+        "@id": "way/37058447",
+        "leisure": "park",
+        "name": "Ash Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1194573,
+          49.2102373
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37058506",
+      "properties": {
+        "@id": "way/37058506",
+        "leisure": "park",
+        "name": "Ebisu Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.132581,
+          49.2053659
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37058507",
+      "properties": {
+        "@id": "way/37058507",
+        "leisure": "park",
+        "name": "Marpole Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1385447,
+          49.205451
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37058527",
+      "properties": {
+        "@id": "way/37058527",
+        "leisure": "park",
+        "name": "Park Site on Shaughnessy Street",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=213",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1249372,
+          49.20222
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37058533",
+      "properties": {
+        "@id": "way/37058533",
+        "addr:housenumber": "1592",
+        "addr:street": "West 71st Avenue",
+        "leisure": "park",
+        "name": "William Mackie Park",
+        "website": "https://covapp.vancouver.ca/ParkFinder/parkdetail.aspx?inparkid=130",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1428911,
+          49.2067889
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37060336",
+      "properties": {
+        "@id": "way/37060336",
+        "addr:housenumber": "3530",
+        "addr:street": "Deering Island Place",
+        "leisure": "park",
+        "name": "Deering Island Park",
+        "website": "https://covapp.vancouver.ca/parkfinder/ParkDetail.aspx?inparkid=38",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1852497,
+          49.2182383
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37060373",
+      "properties": {
+        "@id": "way/37060373",
+        "leisure": "park",
+        "name": "Maple Grove Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1602448,
+          49.2236371
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37060376",
+      "properties": {
+        "@id": "way/37060376",
+        "leisure": "park",
+        "name": "Arbutus Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1553234,
+          49.2164364
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37060396",
+      "properties": {
+        "@id": "way/37060396",
+        "leisure": "park",
+        "name": "McCleery Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1644511,
+          49.2267845
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37060423",
+      "properties": {
+        "@id": "way/37060423",
+        "leisure": "park",
+        "name": "Elm Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1634856,
+          49.2337454
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37060489",
+      "properties": {
+        "@id": "way/37060489",
+        "leisure": "park",
+        "name": "Kerrisdale Centennial Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1570999,
+          49.2331821
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37060510",
+      "properties": {
+        "@id": "way/37060510",
+        "addr:housenumber": "404",
+        "addr:street": "East 51st Avenue",
+        "leisure": "park",
+        "name": "Sunset Park",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=189",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0987462,
+          49.2228123
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37060556",
+      "properties": {
+        "@id": "way/37060556",
+        "leisure": "park",
+        "name": "MacDonald Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0984243,
+          49.2297705
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37060602",
+      "properties": {
+        "@id": "way/37060602",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "4850",
+        "addr:street": "Saint Catherines Street",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Grays Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=84",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0850527,
+          49.2409806
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37060637",
+      "properties": {
+        "@id": "way/37060637",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "5175",
+        "addr:street": "Dumfries Street",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Kensington Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=87",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0754411,
+          49.2385079
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37060767",
+      "properties": {
+        "@id": "way/37060767",
+        "leisure": "park",
+        "name": "Norquay Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0510155,
+          49.2373252
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37060776",
+      "properties": {
+        "@id": "way/37060776",
+        "leisure": "park",
+        "name": "Earles Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0476906,
+          49.2334422
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37062027",
+      "properties": {
+        "@id": "way/37062027",
+        "addr:housenumber": "2500",
+        "addr:street": "East Kent Street South",
+        "leisure": "park",
+        "name": "Gladstone-Riverside Park",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=193",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0596381,
+          49.2058012
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37062029",
+      "properties": {
+        "@id": "way/37062029",
+        "leisure": "park",
+        "name": "Riverfront Park",
+        "opening_hours": "Mo-Su 06:00-22:00",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0495915,
+          49.2057656
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37062091",
+      "properties": {
+        "@id": "way/37062091",
+        "disused:landuse": "landfill",
+        "leisure": "park",
+        "name": "Everett Crowley Park",
+        "old_name": "Kerr Road Dump",
+        "website": "https://vancouver.ca/parks-recreation-culture/everett-crowley-trails.aspx",
+        "wikidata": "Q24191490",
+        "wikipedia": "en:Everett Crowley Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0363302,
+          49.2107731
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37062094",
+      "properties": {
+        "@id": "way/37062094",
+        "leisure": "park",
+        "name": "Captain Cook Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0340969,
+          49.2183108
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37062139",
+      "properties": {
+        "@id": "way/37062139",
+        "leisure": "park",
+        "name": "Champlain Heights Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0323182,
+          49.2159547
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37062250",
+      "properties": {
+        "@id": "way/37062250",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "5275",
+        "addr:street": "McKinnon Street",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Collingwood Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=151",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0368777,
+          49.2370504
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37062257",
+      "properties": {
+        "@id": "way/37062257",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "3470",
+        "addr:street": "Crowley Drive",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Gaston Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=155",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.03112,
+          49.2361105
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37062271",
+      "properties": {
+        "@id": "way/37062271",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "3530",
+        "addr:street": "Vanness Avenue",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Melbourne Park",
+        "name:en": "Melbourne Park",
+        "name:fa": "پارک ملبورن",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=156",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0290204,
+          49.236418
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37062397",
+      "properties": {
+        "@id": "way/37062397",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "5501",
+        "addr:street": "Aberdeen Street",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Foster Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=154",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0287303,
+          49.23405
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37062400",
+      "properties": {
+        "@id": "way/37062400",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "3525",
+        "addr:street": "Foster Avenue",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Aberdeen Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=234",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0272683,
+          49.2347424
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37062402",
+      "properties": {
+        "@id": "way/37062402",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "3650",
+        "addr:street": "Price Street",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Price Park",
+        "name:en": "Price Park",
+        "name:fa": "پارک پرایس",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=158",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0244358,
+          49.2400703
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37062447",
+      "properties": {
+        "@id": "way/37062447",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "3450",
+        "addr:street": "Price Street",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Carleton Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=150",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0304084,
+          49.2419768
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37062458",
+      "properties": {
+        "@id": "way/37062458",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "3450",
+        "addr:street": "East 29th Avenue",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Cariboo Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=149",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0288688,
+          49.2440579
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37062542",
+      "properties": {
+        "@id": "way/37062542",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "1950",
+        "addr:street": "Windermere Street",
+        "dog": "leashed",
+        "dog:conditional": "unleashed @ (05:00-10:00; 17:00-22:00)",
+        "leisure": "park",
+        "name": "Sunrise Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=77",
+        "wikidata": "Q7641112",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0351435,
+          49.2666175
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37062564",
+      "properties": {
+        "@id": "way/37062564",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "2851",
+        "addr:street": "East 7th Avenue",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Kaslo Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=74",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0459123,
+          49.2641137
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37062594",
+      "properties": {
+        "@id": "way/37062594",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "1851",
+        "addr:street": "Garden Drive",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Garden Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=51",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0590165,
+          49.2681578
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37062704",
+      "properties": {
+        "@id": "way/37062704",
+        "addr:housenumber": "1025",
+        "addr:street": "Boundary Road",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Adanac Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=65",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0254924,
+          49.276358
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37062742",
+      "properties": {
+        "@id": "way/37062742",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "3400",
+        "addr:street": "Charles Street",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Charles Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=69",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0276849,
+          49.2734036
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37062895",
+      "properties": {
+        "@id": "way/37062895",
+        "leisure": "park",
+        "name": "Westmount Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.2141927,
+          49.2719643
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37063023",
+      "properties": {
+        "@id": "way/37063023",
+        "boundary": "protected_area",
+        "check_date": "2026-08-08",
+        "check_date:opening_hours": "2026-08-08",
+        "leisure": "park",
+        "name": "Stanley Park",
+        "name:be": "Стэнлі Парк",
+        "name:en": "Stanley Park",
+        "name:etymology:wikidata": "Q222458",
+        "name:ko": "스탠리 공원",
+        "name:ru": "Стэнли-парк",
+        "official_name": "Stanley Park National Historic Site",
+        "opening_hours": "Mo-Su 06:00-22:00",
+        "protect_class": "22",
+        "protected_area:website": "https://www.pc.gc.ca/apps/dfhd/page_nhs_eng.aspx?id=84",
+        "website": "https://vancouver.ca/parks-recreation-culture/stanley-park.aspx",
+        "wheelchair": "limited",
+        "wikidata": "Q1126258",
+        "wikipedia": "en:Stanley Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1376205,
+          49.3020269
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37063024",
+      "properties": {
+        "@id": "way/37063024",
+        "leisure": "park",
+        "name": "English Bay Beach Park",
+        "name:en": "English Bay Beach Park",
+        "name:ko": "잉글리시 베이 비치 파크",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1418463,
+          49.2845128
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37063035",
+      "properties": {
+        "@id": "way/37063035",
+        "leisure": "park",
+        "name": "Sunset Beach Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1364824,
+          49.2776829
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37114399",
+      "properties": {
+        "@id": "way/37114399",
+        "addr:housenumber": "399",
+        "addr:street": "Carrall Street",
+        "leisure": "park",
+        "name": "Pigeon Park (Pioneer Place)",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1046008,
+          49.2817643
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37264998",
+      "properties": {
+        "@id": "way/37264998",
+        "leisure": "park",
+        "name": "Quilchena Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1496549,
+          49.2438289
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/39452458",
+      "properties": {
+        "@id": "way/39452458",
+        "leisure": "park",
+        "name": "Camosun Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.2014496,
+          49.2573761
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/54750657",
+      "properties": {
+        "@id": "way/54750657",
+        "leisure": "park",
+        "name": "Trafalgar Park",
+        "surface": "grass",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1626252,
+          49.2506296
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/60007798",
+      "properties": {
+        "@id": "way/60007798",
+        "leisure": "park",
+        "name": "Musqueam Park",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=40",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1919657,
+          49.2306282
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/117240645",
+      "properties": {
+        "@id": "way/117240645",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "1755",
+        "addr:street": "Beach Avenue",
+        "leisure": "park",
+        "name": "Alexandra Park",
+        "website": "https://covapp.vancouver.ca/ParkFinder/parkdetail.aspx?inparkid=199",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1420768,
+          49.2854312
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/120629480",
+      "properties": {
+        "@id": "way/120629480",
+        "leisure": "park",
+        "name": "Coal Harbour Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1248734,
+          49.2899994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/121647262",
+      "properties": {
+        "@id": "way/121647262",
+        "leisure": "park",
+        "name": "Pocket Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1077609,
+          49.2705173
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/124048908",
+      "properties": {
+        "@id": "way/124048908",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "2325",
+        "addr:street": "Franklin Street",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Pandora Park",
+        "name:en": "Pandora Park",
+        "name:fa": "پارک پاندورا",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "surface": "grass",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=57",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0581769,
+          49.2825377
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/135369793",
+      "properties": {
+        "@id": "way/135369793",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1341973,
+          49.2701689
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/135369794",
+      "properties": {
+        "@id": "way/135369794",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1331725,
+          49.2698642
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/135497921",
+      "properties": {
+        "@id": "way/135497921",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1204048,
+          49.2625955
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/136052336",
+      "properties": {
+        "@id": "way/136052336",
+        "leisure": "park",
+        "name": "Fifth and Pine Pop-up Park (Pollinator Project)",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.142937,
+          49.2668409
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/137615842",
+      "properties": {
+        "@id": "way/137615842",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "600",
+        "addr:street": "National Avenue",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Trillium Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=245",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0935564,
+          49.2746805
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/163539443",
+      "properties": {
+        "@id": "way/163539443",
+        "addr:housenumber": "215",
+        "addr:street": "West 1st Avenue",
+        "leisure": "park",
+        "name": "Hinge Park",
+        "operator": "Vancouver Park Board",
+        "website": "https://covapp.vancouver.ca/ParkFinder/parkdetail.aspx?inparkid=240",
+        "wikidata": "Q29467127",
+        "wikipedia": "en:Hinge Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.110345,
+          49.2712161
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/221409624",
+      "properties": {
+        "@id": "way/221409624",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "3485",
+        "addr:street": "East 2nd Avenue",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Thunderbird Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0285467,
+          49.2688296
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/256490516",
+      "properties": {
+        "@id": "way/256490516",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.2054253,
+          49.2303207
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/256780254",
+      "properties": {
+        "@id": "way/256780254",
+        "leisure": "park",
+        "name": "McAuley Park",
+        "wikidata": "Q6800006",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.090106,
+          49.2570304
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/283016025",
+      "properties": {
+        "@id": "way/283016025",
+        "leisure": "park",
+        "name": "Tecumseh Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0699247,
+          49.2297505
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/301323869",
+      "properties": {
+        "@id": "way/301323869",
+        "leisure": "park",
+        "note": "Miniature park with giant chessboard",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1048545,
+          49.2544814
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/301853061",
+      "properties": {
+        "@id": "way/301853061",
+        "leisure": "park",
+        "lit": "yes",
+        "name": "BC Hydro Plaza",
+        "surface": "paving_stones",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1127107,
+          49.2815492
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/321088759",
+      "properties": {
+        "@id": "way/321088759",
+        "leisure": "park",
+        "name": "MacInnis Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0689989,
+          49.256575
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/324102368",
+      "properties": {
+        "@id": "way/324102368",
+        "landuse": "grass",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1209153,
+          49.2620537
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/326974545",
+      "properties": {
+        "@id": "way/326974545",
+        "leisure": "park",
+        "name": "6th & Fir",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1415253,
+          49.2665147
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/329765813",
+      "properties": {
+        "@id": "way/329765813",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "705",
+        "addr:street": "Woodland Drive",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Woodland Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=64",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0734573,
+          49.2785209
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/338705614",
+      "properties": {
+        "@id": "way/338705614",
+        "leisure": "park",
+        "name": "Kitsilano Beach Park",
+        "source": "http://vanmapp.vancouver.ca",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1571469,
+          49.2752254
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/341695404",
+      "properties": {
+        "@id": "way/341695404",
+        "leisure": "park",
+        "name": "Spanish Banks Beach Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.2194858,
+          49.2770375
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/355986583",
+      "properties": {
+        "@id": "way/355986583",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "2303",
+        "addr:street": "Wall Street",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Park Site at Trinity St",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0594607,
+          49.2895556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/355986773",
+      "properties": {
+        "@id": "way/355986773",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0564969,
+          49.2909554
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/355986774",
+      "properties": {
+        "@id": "way/355986774",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0545483,
+          49.2914169
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/355988680",
+      "properties": {
+        "@id": "way/355988680",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0519287,
+          49.2919411
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/355988682",
+      "properties": {
+        "@id": "way/355988682",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0493055,
+          49.2923913
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/359441760",
+      "properties": {
+        "@id": "way/359441760",
+        "leisure": "park",
+        "name": "Pleatau Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0344379,
+          49.2825936
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/361089198",
+      "properties": {
+        "@id": "way/361089198",
+        "addr:city": "Vancouver",
+        "dog": "leashed",
+        "leisure": "park",
+        "name": "Hastings Park",
+        "opening_hours": "06:00-22:00",
+        "smoking": "no",
+        "wikidata": "Q5680423",
+        "wikipedia": "en:Hastings Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0378833,
+          49.2849382
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/361307167",
+      "properties": {
+        "@id": "way/361307167",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0388499,
+          49.2194884
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/361307168",
+      "properties": {
+        "@id": "way/361307168",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0380586,
+          49.2191933
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/362291266",
+      "properties": {
+        "@id": "way/362291266",
+        "leisure": "park",
+        "name": "Morton Park",
+        "name:en": "Morton Park",
+        "name:ko": "모튼 파크",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.141932,
+          49.2877398
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/363059124",
+      "properties": {
+        "@id": "way/363059124",
+        "leisure": "park",
+        "name": "Creekside Park",
+        "name:en": "Creekside Park",
+        "name:ko": "크릭사이드 공원",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.103314,
+          49.2725226
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/363907229",
+      "properties": {
+        "@id": "way/363907229",
+        "leisure": "park",
+        "name": "Morton Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1421376,
+          49.2872711
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/367312372",
+      "properties": {
+        "@id": "way/367312372",
+        "leisure": "park",
+        "name": "Lilian To Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1124111,
+          49.2560628
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/369788356",
+      "properties": {
+        "@id": "way/369788356",
+        "access": "yes",
+        "addr:housenumber": "872",
+        "addr:street": "Richards Street",
+        "leisure": "park",
+        "name": "Rainbow Park (sθәqәlxenәm ts'exwts'áxwi7)",
+        "name:en": "Rainbow Park",
+        "name:hur": "sθәqәlxenәm",
+        "name:squ": "ts'exwts'áxwi7",
+        "official_name": "sθәqәlxenәm ts'exwts'áxwi7",
+        "opening_hours": "Mo-Su 06:00-22:00",
+        "operator": "Vancouver Park Board",
+        "parking": "surface",
+        "website": "https://vancouver.ca/parks-recreation-culture/rainbow-park.aspx",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.118708,
+          49.2791994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/369935512",
+      "properties": {
+        "@id": "way/369935512",
+        "leisure": "park",
+        "name": "Creekway Park",
+        "wikidata": "Q16952628",
+        "wikipedia": "en:Creekway Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0363801,
+          49.2885551
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/409158890",
+      "properties": {
+        "@id": "way/409158890",
+        "leisure": "park",
+        "name": "Sparwood Park",
+        "name:en": "Sparwood Park",
+        "name:fa": "پارک اسپاروود",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0293058,
+          49.2204759
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/469554075",
+      "properties": {
+        "@id": "way/469554075",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1232297,
+          49.2739342
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/471683919",
+      "properties": {
+        "@id": "way/471683919",
+        "leisure": "park",
+        "name": "Kerrisdale Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.153459,
+          49.2356985
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/484643013",
+      "properties": {
+        "@id": "way/484643013",
+        "leisure": "park",
+        "name": "Quadra West Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1806324,
+          49.2571179
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/484646374",
+      "properties": {
+        "@id": "way/484646374",
+        "leisure": "park",
+        "name": "Kinross Ravine Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0361221,
+          49.2076363
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/484646738",
+      "properties": {
+        "@id": "way/484646738",
+        "leisure": "park",
+        "name": "Rosemont Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0381911,
+          49.2160632
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/484648418",
+      "properties": {
+        "@id": "way/484648418",
+        "leisure": "park",
+        "name": "Langara Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1116775,
+          49.22491
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/484649283",
+      "properties": {
+        "@id": "way/484649283",
+        "leisure": "park",
+        "name": "Humm Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0633311,
+          49.2187242
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/485432926",
+      "properties": {
+        "@id": "way/485432926",
+        "leisure": "park",
+        "operator_type": "private",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0954729,
+          49.2671072
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/492703442",
+      "properties": {
+        "@id": "way/492703442",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "1551",
+        "addr:province": "BC",
+        "addr:street": "West 57th Avenue",
+        "leisure": "park",
+        "name": "Shannon Mews Park",
+        "operator": "City of Vancouver",
+        "operator:type": "government",
+        "website": "https://vancouver.ca/parks-recreation-culture/shannon-mews-park.aspx",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1416336,
+          49.2197205
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/498134220",
+      "properties": {
+        "@id": "way/498134220",
+        "leisure": "park",
+        "name": "Saint Julien Square",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1110902,
+          49.2791292
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/516300799",
+      "properties": {
+        "@id": "way/516300799",
+        "addr:housenumber": "1218",
+        "addr:street": "Cartwright Street",
+        "leisure": "park",
+        "name": "Ron Basford Park",
+        "name:etymology:wikidata": "Q2165566",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1319763,
+          49.2687933
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/526675645",
+      "properties": {
+        "@id": "way/526675645",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1066713,
+          49.2764583
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/528730723",
+      "properties": {
+        "@id": "way/528730723",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1248389,
+          49.2467469
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/544256134",
+      "properties": {
+        "@id": "way/544256134",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1378239,
+          49.2919837
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/544341109",
+      "properties": {
+        "@id": "way/544341109",
+        "leisure": "park",
+        "name": "Ring Gear",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1173357,
+          49.2743036
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/551500206",
+      "properties": {
+        "@id": "way/551500206",
+        "leisure": "park",
+        "name": "Barbara Howard Plaza",
+        "old_name": "Cambie Street Plaza",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1153255,
+          49.2661503
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/558628324",
+      "properties": {
+        "@id": "way/558628324",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0440493,
+          49.2911894
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/601851234",
+      "properties": {
+        "@id": "way/601851234",
+        "leisure": "park",
+        "name": "Robson Square",
+        "surface": "concrete",
+        "wikidata": "Q9293120",
+        "wikipedia": "en:Robson Square",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1207543,
+          49.282684
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/609671197",
+      "properties": {
+        "@id": "way/609671197",
+        "leisure": "park",
+        "name": "Laurel Landbridge Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1243104,
+          49.2655188
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/650841093",
+      "properties": {
+        "@id": "way/650841093",
+        "leisure": "park",
+        "surface": "grass",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1070074,
+          49.2173111
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/678424591",
+      "properties": {
+        "@id": "way/678424591",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1250834,
+          49.2864912
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/684260463",
+      "properties": {
+        "@id": "way/684260463",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0987958,
+          49.2751905
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/693346039",
+      "properties": {
+        "@id": "way/693346039",
+        "access": "permissive",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1403346,
+          49.2721199
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/732785163",
+      "properties": {
+        "@id": "way/732785163",
+        "leisure": "park",
+        "name": "Concord Pacific Pop Up Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1035836,
+          49.276316
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/738684544",
+      "properties": {
+        "@id": "way/738684544",
+        "leisure": "park",
+        "name": "Carolina Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0908774,
+          49.266436
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/740017035",
+      "properties": {
+        "@id": "way/740017035",
+        "leisure": "park",
+        "name": "Sun Hop Park",
+        "operator": "City of Vancouver",
+        "operator:type": "government",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1013597,
+          49.2551581
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/743123275",
+      "properties": {
+        "@id": "way/743123275",
+        "leisure": "park",
+        "name": "Gordon Park",
+        "name:en": "Gordon Park",
+        "name:fa": "پارک گوردون",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0704789,
+          49.2233852
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/743156778",
+      "properties": {
+        "@id": "way/743156778",
+        "leisure": "park",
+        "name": "Heather Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.121151,
+          49.2547836
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/743156779",
+      "properties": {
+        "@id": "way/743156779",
+        "leisure": "park",
+        "name": "Douglas Park",
+        "object:addr": "W 22ND AV",
+        "ref": "015490866",
+        "wikidata": "Q22589906",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1224244,
+          49.2525471
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/746752025",
+      "properties": {
+        "@id": "way/746752025",
+        "leisure": "park",
+        "name": "West end mini park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1368557,
+          49.286445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/746752026",
+      "properties": {
+        "@id": "way/746752026",
+        "leisure": "park",
+        "name": "Arbutus Greenway Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1557648,
+          49.2619895
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/746813719",
+      "properties": {
+        "@id": "way/746813719",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1423528,
+          49.2907636
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/755330606",
+      "properties": {
+        "@id": "way/755330606",
+        "leisure": "park",
+        "name": "Locarno Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.2056774,
+          49.2730538
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/802309875",
+      "properties": {
+        "@id": "way/802309875",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1208953,
+          49.2608542
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/833620011",
+      "properties": {
+        "@id": "way/833620011",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0520304,
+          49.2465165
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/912623682",
+      "properties": {
+        "@id": "way/912623682",
+        "area": "yes",
+        "description": "Pop-up parklet with tables and chairs. Also al-fresco dining area for Stable House Bistro. Refer to linked Google Map street image.",
+        "highway": "pedestrian",
+        "image": "https://www.google.ca/maps/@49.2598401,-123.1386589,3a,75y,278.85h,90.88t,1.92r/data=!3m6!1e1!3m4!1stmacrDjrdfhL1YY99GpZgw!2e0!7i16384!8i8192",
+        "leisure": "park",
+        "name": "13th @ Granville Parklet",
+        "opening_hours": "24/7",
+        "operator": "City of Vancouver / Stable House Bistro",
+        "surface": "asphalt",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1391243,
+          49.2598462
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/935519597",
+      "properties": {
+        "@id": "way/935519597",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1140286,
+          49.2129343
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/940826744",
+      "properties": {
+        "@id": "way/940826744",
+        "leisure": "park",
+        "name": "East Park",
+        "operator": "City of Vancouver",
+        "website": "https://vancouver.ca/parks-recreation-culture/east-park-and-creekside-park-south.aspx",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1040992,
+          49.2709014
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/950252941",
+      "properties": {
+        "@id": "way/950252941",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "1595",
+        "addr:street": "West 10th Avenue",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.140481,
+          49.2629253
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/951595661",
+      "properties": {
+        "@id": "way/951595661",
+        "leisure": "park",
+        "name": "McBride Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1786705,
+          49.2680825
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/966266232",
+      "properties": {
+        "@id": "way/966266232",
+        "leisure": "park",
+        "name": "Discovery Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0856752,
+          49.2666346
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1008753519",
+      "properties": {
+        "@id": "way/1008753519",
+        "addr:city": "Vancouver",
+        "addr:street": "Kinross Street",
+        "leisure": "park",
+        "name": "Kinross North Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0369795,
+          49.2065627
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1009405480",
+      "properties": {
+        "@id": "way/1009405480",
+        "check_date:opening_hours": "2026-10-01",
+        "leisure": "park",
+        "opening_hours": "Mo-Su 06:00-22:00",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1908925,
+          49.2632797
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1019593755",
+      "properties": {
+        "@id": "way/1019593755",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0251834,
+          49.2210832
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1019593756",
+      "properties": {
+        "@id": "way/1019593756",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0262741,
+          49.2205935
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1035578953",
+      "properties": {
+        "@id": "way/1035578953",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1215824,
+          49.2732269
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1056544018",
+      "properties": {
+        "@id": "way/1056544018",
+        "addr:city": "Vancouver",
+        "addr:province": "BC",
+        "leisure": "park",
+        "name": "Lost Lagoon Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.136648,
+          49.2925104
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1083396244",
+      "properties": {
+        "@id": "way/1083396244",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "3601",
+        "addr:postcode": "V5S 4R7",
+        "addr:street": "Marine Way",
+        "leisure": "park",
+        "name": "Promontory Park",
+        "operator": "Vancouver Board of Parks and Recreation",
+        "operator:type": "public/government",
+        "website": "https://vancouver.ca/parks-recreation-culture/new-park-in-east-fraser-lands.aspx",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0262458,
+          49.2063665
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1083396317",
+      "properties": {
+        "@id": "way/1083396317",
+        "leisure": "park",
+        "name": "Kinross Middle Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0370884,
+          49.205697
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1083398339",
+      "properties": {
+        "@id": "way/1083398339",
+        "fixme": "Approximate size and shape.",
+        "leisure": "park",
+        "name": "Kinross South Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0372713,
+          49.2049149
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1083398340",
+      "properties": {
+        "@id": "way/1083398340",
+        "leisure": "park",
+        "name": "East Fraserlands Neighbourhood Park- North",
+        "operator": "Vancouver Board of Parks and Recreation",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0395103,
+          49.2069254
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1083398341",
+      "properties": {
+        "@id": "way/1083398341",
+        "leisure": "park",
+        "name": "East Fraserlands Neighbourhood Park- South",
+        "operator": "Vancouver Board of Parks and Recreation",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0399138,
+          49.2055392
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1160270037",
+      "properties": {
+        "@id": "way/1160270037",
+        "leisure": "park",
+        "name": "Lord Byng Pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1927778,
+          49.2595026
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1215856518",
+      "properties": {
+        "@id": "way/1215856518",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0889502,
+          49.2663359
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1255852993",
+      "properties": {
+        "@id": "way/1255852993",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1214149,
+          49.2597971
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1298873262",
+      "properties": {
+        "@id": "way/1298873262",
+        "leisure": "park",
+        "ownership": "private",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1405649,
+          49.2643872
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1316682520",
+      "properties": {
+        "@id": "way/1316682520",
+        "leisure": "park",
+        "name": "Gibby's Field",
+        "operator": "City of Vancouver",
+        "operator:type": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.074038,
+          49.2541278
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1347665888",
+      "properties": {
+        "@id": "way/1347665888",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.099241,
+          49.2637997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1364329716",
+      "properties": {
+        "@id": "way/1364329716",
+        "leisure": "park",
+        "name": "Triangle Park",
+        "operator": "Park Board",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.108063,
+          49.2720025
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1364594934",
+      "properties": {
+        "@id": "way/1364594934",
+        "leisure": "park",
+        "noname": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1033614,
+          49.2798408
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1378181937",
+      "properties": {
+        "@id": "way/1378181937",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "3500",
+        "addr:province": "BC",
+        "addr:street": "Quadra Street",
+        "leisure": "park",
+        "name": "Park Site on Blenheim",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=35",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1788964,
+          49.2555548
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1378182442",
+      "properties": {
+        "@id": "way/1378182442",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "4309",
+        "addr:province": "BC",
+        "addr:street": "Puget Drive",
+        "leisure": "park",
+        "name": "Park Site on Puget Drive",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=4",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1681809,
+          49.247747
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1378182551",
+      "properties": {
+        "@id": "way/1378182551",
+        "addr:city": "Vancouver",
+        "addr:housenumber": "4301",
+        "addr:province": "BC",
+        "addr:street": "Quesnel Drive",
+        "leisure": "park",
+        "name": "Park Site on Quesnel Drive",
+        "website": "https://covapp.vancouver.ca/parkfinder/parkdetail.aspx?inparkid=5",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1698934,
+          49.2476985
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1378392698",
+      "properties": {
+        "@id": "way/1378392698",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1394791,
+          49.2847074
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1378392700",
+      "properties": {
+        "@id": "way/1378392700",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1367035,
+          49.2849923
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1378392704",
+      "properties": {
+        "@id": "way/1378392704",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1333943,
+          49.2856326
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1378392707",
+      "properties": {
+        "@id": "way/1378392707",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1362778,
+          49.2819289
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1378453985",
+      "properties": {
+        "@id": "way/1378453985",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1383553,
+          49.291617
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1380105823",
+      "properties": {
+        "@id": "way/1380105823",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1421522,
+          49.2872764
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1427560125",
+      "properties": {
+        "@id": "way/1427560125",
+        "leisure": "park",
+        "noname": "yes",
+        "note": "Not a formal park, but maintained by the city in a park-life fashion",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0633926,
+          49.206974
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1430045979",
+      "properties": {
+        "@id": "way/1430045979",
+        "leisure": "park",
+        "name": "Milton Wong Plaza",
+        "name:etymology:wikidata": "Q6861527",
+        "place": "square",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1063557,
+          49.2712299
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1458383937",
+      "properties": {
+        "@id": "way/1458383937",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1203541,
+          49.2593084
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1528504027",
+      "properties": {
+        "@id": "way/1528504027",
+        "addr:housenumber": "2299",
+        "addr:street": "Main Street",
+        "leisure": "park",
+        "name": "Main and 7th Park",
+        "source:addr": "City of Vancouver - Property addresses 2026-03-11",
+        "website": "https://vancouver.ca/parks-recreation-culture/main-7th-park.aspx",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1013893,
+          49.2648266
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1562031051",
+      "properties": {
+        "@id": "way/1562031051",
+        "leisure": "park",
+        "name": "Wedge Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1047682,
+          49.239018
+        ]
+      }
+    }
+  ]
+}
