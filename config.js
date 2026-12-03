@@ -36,82 +36,55 @@ var config = {
             type: "circle",
             data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/van_montreal.geojson",
             paint: { 'circle-color':'#F28C28','circle-opacity': 0.6},
-            // The fields to show in a popup when the mouse is over an area
-           // popup: ["NAME", "LANDUSE", "OTHER"],
-            // A black outline around the area under the mouse
-           // outline: true
+    
         },
         { id: "vancouver_bars",
             type: "circle",
             data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/vancouver_bars_pubs.geojson",
-            paint: {'circle-radius': 0.3, 'circle-color':'#097969','circle-opacity': 0.4},
-            // The fields to show in a popup when the mouse is over an area
-           // popup: ["NAME", "LANDUSE", "OTHER"],
-            // A black outline around the area under the mouse
-           // outline: true
+            paint: {'circle-radius': 2,'circle-color': '#097969','circle-opacity': 0.3,'circle-stroke-width': 0.8,'circle-stroke-color': '#097969','circle-stroke-opacity': 0.8}
+          
         },
         { id: "vancouver_cafes",
             type: "circle",
             data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/vancouver_cafes.geojson",
             paint: { 'circle-color':'#7A4BB3','circle-opacity': 0.8},
-            // The fields to show in a popup when the mouse is over an area
-           // popup: ["NAME", "LANDUSE", "OTHER"],
-            // A black outline around the area under the mouse
-           // outline: true
+      
         },
          { id: "vancouver_libraries",
             type: "circle",
             data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/vancouver_libraries.geojson",
             paint: { 'circle-color':'#6699CC','circle-opacity': 0.6},
-            // The fields to show in a popup when the mouse is over an area
-           // popup: ["name"],
-            // A black outline around the area under the mouse
-           // outline: true
+         
         },
         { id: "vancouver_community_centers",
             type: "circle",
             data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/vancouver_community_centers.geojson",
             paint: { 'circle-color':'#DB7093','circle-opacity': 0.6},
-            // The fields to show in a popup when the mouse is over an area
-           // popup: ["name"],
-            // A black outline around the area under the mouse
-           // outline: true
+      
         },
         { id: "montreal_bars_pubs",
             type: "circle",
             data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/montreal_bars_pubs.geojson",
             paint: { 'circle-color':'#097969','circle-opacity': 0.6},
-            // The fields to show in a popup when the mouse is over an area
-           // popup: ["NAME", "LANDUSE", "OTHER"],
-            // A black outline around the area under the mouse
-           // outline: true
+          
         },
          { id: "montreal_cafes",
             type: "circle",
             data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/montreal_cafes.geojson",
             paint: { 'circle-color':'#7A4BB3','circle-opacity': 0.8},
-            // The fields to show in a popup when the mouse is over an area
-           // popup: ["NAME", "LANDUSE", "OTHER"],
-            // A black outline around the area under the mouse
-           // outline: true
+           
         },
         { id: "montreal_libraries",
             type: "circle",
             data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/montreal_libraries.geojson",
             paint: { 'circle-color':'#6699CC','circle-opacity': 0.6},
-            // The fields to show in a popup when the mouse is over an area
-           // popup: ["name"],
-            // A black outline around the area under the mouse
-           // outline: true
+            
         },
         { id: "montreal_community_centers",
             type: "circle",
             data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/montreal_community_centers.geojson",
             paint: { 'circle-color':'#DB7093','circle-opacity': 0.6},
-            // The fields to show in a popup when the mouse is over an area
-           // popup: ["name"],
-            // A black outline around the area under the mouse
-           // outline: true
+          
         },
         
         { id: "vancouver_count_bar",
@@ -123,10 +96,7 @@ var config = {
                                       10, '#78c679',
                                        15, '#31a354',
                                        20, '#006837'], 'fill-opacity':.6, 'fill-outline-color': '#000000'},
-            // The fields to show in a popup when the mouse is over an area
-           // popup: ["name"],
-            // A black outline around the area under the mouse
-           // outline: true
+         
         },
     ],
 
