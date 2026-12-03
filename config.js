@@ -41,7 +41,7 @@ var config = {
         { id: "vancouver_bars",
             type: "circle",
             data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/vancouver_bars_pubs.geojson",
-            paint: {'circle-radius': 2,'circle-color': '#097969','circle-opacity': 0.3,'circle-stroke-width': 0.8,'circle-stroke-color': '#097969','circle-stroke-opacity': 0.8}
+            paint: {'circle-radius': 2,'circle-color': '#097969','circle-opacity': 0.4,'circle-stroke-width': 0.8,'circle-stroke-color': '#097969','circle-stroke-opacity': 0.8},
           
         },
         { id: "vancouver_cafes",
