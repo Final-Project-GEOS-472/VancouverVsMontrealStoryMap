@@ -35,7 +35,7 @@ var config = {
             { id: "cities",
             type: "circle",
             data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/van_montreal.geojson",
-            paint: { 'circle-radius': 0.3, 'circle-color':'#F28C28','circle-opacity': 0.6},
+            paint: { 'circle-color':'#F28C28','circle-opacity': 0.6},
             // The fields to show in a popup when the mouse is over an area
            // popup: ["NAME", "LANDUSE", "OTHER"],
             // A black outline around the area under the mouse
@@ -44,7 +44,7 @@ var config = {
         { id: "vancouver_bars",
             type: "circle",
             data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/vancouver_bars_pubs.geojson",
-            paint: { 'circle-color':'#097969','circle-opacity': 0.6},
+            paint: {'circle-radius': 0.3, 'circle-color':'#097969','circle-opacity': 0.4},
             // The fields to show in a popup when the mouse is over an area
            // popup: ["NAME", "LANDUSE", "OTHER"],
             // A black outline around the area under the mouse
