@@ -1,6 +1,6 @@
 var config = {
     // The basemap style. OpenFreeMap's styles need no account and no key.
-    style: "https://tiles.openfreemap.org/styles/positron",
+    style: "https://tiles.openfreemap.org/styles/fiord",
 
     // A marker at the centre of each chapter's view
      //showMarkers: true,
