@@ -934,17 +934,82 @@
                 console.error(error);   // other map errors, for example a tile that did not load
             }
         });
+           map.on('load', async function () {
+    adjustBasemap();
 
-        map.on('load', function () {
-            adjustBasemap();
-            config.layers.forEach(function (item) {
-                try {
-                    addStoryLayer(item);
-                } catch (error) {
-                    showProblem('The layer "' + item.id + '" could not be added: ' + error.message);
-                }
-            });
+    const tractsURL = "./census_tracts_wgs84.geojson";
+    const amenityURLs = [
+    "./vancouver_bars_pubs.geojson",
+    "./restaurants.geojson",
+    "./vancouver_parks.geojson",
+    "./vancouver_libraries.geojson",
+    "./vancouver_cafes.geojson",
+    "./vancouver_community_centers.geojson"
+];
 
+   const amenityTypes = [
+    "bars_pubs",
+    "restaurants",
+    "parks",
+    "libraries",
+    "cafes",
+    "community_centers"
+];
+
+const [tracts, ...amenityFiles] = await Promise.all([
+    fetch(tractsURL).then(r => r.json()),
+    ...amenityURLs.map(url => fetch(url).then(r => r.json()))
+]);
+
+// Assign a category to every amenity point
+amenityFiles.forEach((file, index) => {
+    file.features.forEach(feature => {
+        feature.properties.amenity_type = amenityTypes[index];
+    });
+});
+
+// Combine all amenity files
+const amenities = {
+    type: "FeatureCollection",
+    features: amenityFiles.flatMap(file => file.features)
+};
+
+// Calculate the number of different amenity types in each tract
+tracts.features.forEach(tract => {
+    const foundTypes = new Set();
+
+    amenities.features.forEach(point => {
+        if (turf.booleanPointInPolygon(point, tract)) {
+            foundTypes.add(point.properties.amenity_type);
+        }
+    });
+
+    tract.properties.amenity_score = foundTypes.size;
+});
+               // Add the census tracts to the map
+map.addSource('amenity-tracts', {
+    type: 'geojson',
+    data: tracts
+});
+
+// Display only tracts with 5 or 6 amenity types
+map.addLayer({
+    id: 'amenity-tracts-fill',
+    type: 'fill',
+    source: 'amenity-tracts',
+    filter: ['>=', ['get', 'amenity_score'], 5],
+    paint: {
+        'fill-color': [
+            'match',
+            ['get', 'amenity_score'],
+            5, '#fdae61',
+            6, '#d7191c',
+            '#ffffff'
+        ],
+        'fill-opacity': 0.65,
+        'fill-outline-color': '#555555'
+    }
+});
             // Show the first chapter's style and layers at once, before the reader scrolls
             useChapterStyle(config.chapters[0], function () {
                 showChapterLayers(config.chapters[0]);
