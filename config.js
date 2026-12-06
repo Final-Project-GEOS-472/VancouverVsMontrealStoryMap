@@ -7,13 +7,13 @@ var config = {
    // markerColor: "#3FB1CE",
 
     // A small overview map in one corner
-    inset: true,
-    insetStyle: "https://tiles.openfreemap.org/styles/positron",
-    insetPosition: "bottom-right", // "top-left", "top-right", "bottom-left" or "bottom-right"
-    insetZoom: 3,
-    insetOptions: {
-        markerColor: "orange"
-    },
+  //  inset: true,
+//    insetStyle: "https://tiles.openfreemap.org/styles/positron",
+  //  insetPosition: "bottom-right", // "top-left", "top-right", "bottom-left" or "bottom-right"
+  //  insetZoom: 3,
+  //  insetOptions: {
+ //       markerColor: "orange"
+//    },
 
     // The colour of the story panels: "light" or "dark"
     theme: "light",
@@ -24,7 +24,7 @@ var config = {
     // Move through the chapters by itself (off here)
     auto: false,
 
-    title: "Livability of Canadian Cities: Montreal vs. Vancouver",
+    title: "Vibrancy of Canadian Cities: Montreal vs. Vancouver",
     subtitle: "",
     byline: "Lillian Cadwell, Eden McClellan Bodkins, and Jocelyn Lenarcic",
     footer: "Data: <a href='https://github.com/UBCGeodata/ubc-geospatial-opendata' target='_blank'>UBC Geodata</a>. Imagery: EOxCloudless <a href='https://cloudless.eox.at' target='_blank'>https://cloudless.eox.at</a> by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2024). Elevation (chapter four): Terrain Tiles, accessed on 29 October 2026 from <a href='https://registry.opendata.aws/terrain-tiles' target='_blank'>https://registry.opendata.aws/terrain-tiles</a>. Videos: Musqueam Indian Band (chapter five) and Metro Vancouver (chapter six), on Vimeo. Basemap: <a href='https://openfreemap.org/' target='_blank'>OpenFreeMap</a>, <a href='https://openmaptiles.org/' target='_blank'>OpenMapTiles</a>, © <a href='https://www.openstreetmap.org/copyright' target='_blank'>OpenStreetMap contributors</a>. Created using the <a href='https://github.com/opengeos/maplibre-gl-storymaps' target='_blank'>MapLibre Storytelling</a> template, inspired by <a href='https://github.com/mapbox/storytelling' target='_blank'>Mapbox Storytelling</a>.",
@@ -45,10 +45,10 @@ var config = {
         'interpolate',
         ['linear'],
         ['zoom'],
-        9, 2.5,
-        11, 4,
-        13, 6,
-        15, 8
+       9, 1,
+      11, 2,
+      13, 3,
+      15, 4
     ],'circle-color': '#097969','circle-opacity': 0.3},
           
         },
@@ -59,10 +59,10 @@ var config = {
         'interpolate',
         ['linear'],
         ['zoom'],
-        9, 2.5,
-        11, 4,
-        13, 6,
-        15, 8
+       9, 1,
+      11, 2,
+      13, 3,
+      15, 4
     ],'circle-color':'#7A4BB3','circle-opacity': 0.3},
       
         },
