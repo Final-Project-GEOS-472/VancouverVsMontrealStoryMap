@@ -160,6 +160,7 @@ var config = {
             alignment: "left",
             title: "Montreal Amenities",
             description: "write something here",
+            image: "./images/montreal.jpg",
             location: { center: [-73.57, 45.50], zoom: 11, pitch: 0, bearing: 0 },
             // The legend: the colours of the landuse layer's paint, with their meaning
             legend: [
