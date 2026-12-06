@@ -24,8 +24,8 @@ var config = {
     // Move through the chapters by itself (off here)
     auto: false,
 
-    title: "Vibrancy of Canadian Cities: Montreal vs. Vancouver",
-    subtitle: "",
+    title: "Vitality of Canadian Cities: Montreal vs. Vancouver",
+    subtitle: "A Comparison of  Density and Amenity Diversity",
     byline: "Lillian Cadwell, Eden McClellan Bodkins, and Jocelyn Lenarcic",
     footer: "Data: <a href='https://github.com/UBCGeodata/ubc-geospatial-opendata' target='_blank'>UBC Geodata</a>. Imagery: EOxCloudless <a href='https://cloudless.eox.at' target='_blank'>https://cloudless.eox.at</a> by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2024). Elevation (chapter four): Terrain Tiles, accessed on 29 October 2026 from <a href='https://registry.opendata.aws/terrain-tiles' target='_blank'>https://registry.opendata.aws/terrain-tiles</a>. Videos: Musqueam Indian Band (chapter five) and Metro Vancouver (chapter six), on Vimeo. Basemap: <a href='https://openfreemap.org/' target='_blank'>OpenFreeMap</a>, <a href='https://openmaptiles.org/' target='_blank'>OpenMapTiles</a>, © <a href='https://www.openstreetmap.org/copyright' target='_blank'>OpenStreetMap contributors</a>. Created using the <a href='https://github.com/opengeos/maplibre-gl-storymaps' target='_blank'>MapLibre Storytelling</a> template, inspired by <a href='https://github.com/mapbox/storytelling' target='_blank'>Mapbox Storytelling</a>.",
 
@@ -127,8 +127,9 @@ var config = {
     chapters: [
         {
     alignment: "left",
-    title: "Montreal and Vancouver",
-    description: "My text.",
+    title: "",
+    description: "Around 50% of the world's population lives within urban areas, and this share is expected to increase to almost 70% by 2050 (United Nations, 2018). Understanding what makes a safe and happy urban environment is critical to the development of successful cities (Mouratidis & Delclòs-Alió, 2026). Urban vitality, or the liveliness of a city, has often been considered a key factor in urban development. The concept was most famously examined in Jane Jacobs’ The Death and Life of Great American Cities. According to Jacobs, city vitality is defined by the presence and magnitude of human activity, the diversity of activities, and the stability of activities over time (Dogan & Lee, 2024). Further studies have found population density, proximity to the city center, and access to amenities positively correlated with urban vitality (Mouratidis & Delclòs-Alió, 2026). The physical design of a city and the presence, or lack thereof, of these activities can greatly impact urban vitality.While research has previously theorized the causes and effects of urban vitality, little has been explored within a Canadian context. By understanding how Canadian cities are designed, physical improvements can be made to improve the liveliness of these urban spaces. This analysis aims to compare the physical design and diversity of two Canadian cities: Montreal and Vancouver. The urban fabric of these cities is substantially different, and a higher percentage of Montreal residents report a high life satisfaction. 41.4% of Vancouverites report a high life satisfaction compared to 49.6% of those in Montreal (Government of Canada, n.d.). While life satisfaction does not directly correlate with urban vitality, it points to significant differences between the two cities."
+,
     location: { center: [-102.212103, 46.092745], zoom: 3, pitch: 0, bearing: 0 },
     show: ["cities"]
 },
