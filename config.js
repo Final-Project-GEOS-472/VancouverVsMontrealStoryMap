@@ -41,29 +41,13 @@ var config = {
         { id: "vancouver_bars",
             type: "circle",
             data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/vancouver_bars_pubs.geojson",
-            paint: {'circle-radius': [
-        'interpolate',
-        ['linear'],
-        ['zoom'],
-       9, 1,
-      11, 2,
-      13, 3,
-      15, 4
-    ],'circle-color': '#097969','circle-opacity': 0.3},
+            paint: {'circle-radius': 3,'circle-color': '#097969','circle-opacity': 0.3},
           
         },
         { id: "vancouver_cafes",
             type: "circle",
             data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/vancouver_cafes.geojson",
-            paint: {'circle-radius': [
-        'interpolate',
-        ['linear'],
-        ['zoom'],
-       9, 1,
-      11, 2,
-      13, 3,
-      15, 4
-    ],'circle-color':'#7A4BB3','circle-opacity': 0.3},
+            paint: {'circle-radius': 3,'circle-color':'#7A4BB3','circle-opacity': 0.3},
       
         },
          { id: "vancouver_libraries",
@@ -165,7 +149,7 @@ var config = {
          //       { color: "#e7298a", label: "Future 2050+" }
       ],
             // The layer landuse, at opacity 0.6. (show: ["landuse"] would show it fully.)
-            show: {"vancouver_bars": .6 , "vancouver_cafes":.6 , "vancouver_libraries":.6 , "vancouver_community_centers": .6, "vancouver_parks": .6, "vancouver_restaurants":.6},
+            show: {"vancouver_restaurants":.6, "vancouver_bars": .6 , "vancouver_cafes":.6 , "vancouver_libraries":.6 , "vancouver_community_centers": .6, "vancouver_parks": .6},
             exploreAllowed: true,
             // The reader can move and zoom the map in this chapter
         },
