@@ -136,8 +136,6 @@ var config = {
         },
             { id: "montreal_rating",
             type: "fill",
-            data: "    { id: "vancouver_rating",
-            type: "fill",
             data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/montreal_rating.geojson",
             paint: { 'fill-color': ['step',['get', 'count'], '#480700', 
 
