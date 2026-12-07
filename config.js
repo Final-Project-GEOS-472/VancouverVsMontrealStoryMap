@@ -216,7 +216,7 @@ var config = {
     alignment: "left",
     title: "test map of montreal",
     description: "My text.",
-    location: { center: [-73.57, 45.50]], zoom: 11, pitch: 0, bearing: 0 },
+    location: { center: [-73.57, 45.5], zoom: 11, pitch: 0, bearing: 0 },
     show: {"montreal_rating": .8},
                    exploreAllowed: true,
 },
