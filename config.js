@@ -126,7 +126,7 @@ var config = {
             data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/vancouver_rating.geojson",
             paint: { 'fill-color': ['step',['get', 'count'], '#480700', 
 
-                                      1, '#e14d23',
+                                      1, '#6a0600',
                                        2, '#cf6639',
                                        3, '#d4b258',
                                    4, '#e7ed74', 
