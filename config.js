@@ -134,6 +134,21 @@ var config = {
                                    6, '#09570d'], 'fill-opacity':.6, 'fill-outline-color': '#000000'},
          
         },
+            { id: "montreal_rating",
+            type: "fill",
+            data: "    { id: "vancouver_rating",
+            type: "fill",
+            data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/montreal_rating.geojson",
+            paint: { 'fill-color': ['step',['get', 'count'], '#480700', 
+
+                                      1, '#6a0600',
+                                       2, '#cf6639',
+                                       3, '#d4b258',
+                                   4, '#e7ed74', 
+                                   5, '#75a776', 
+                                   6, '#09570d'], 'fill-opacity':.6, 'fill-outline-color': '#000000'},
+         
+        },
     ],
 
     // The chapters, in the order a reader scrolls through them
@@ -197,6 +212,14 @@ var config = {
     description: "My text.",
     location: { center: [-123.133008,49.250170], zoom: 11, pitch: 0, bearing: 0 },
     show: {"vancouver_rating": .8},
+                   exploreAllowed: true,
+},
+                    {
+    alignment: "left",
+    title: "test map of montreal",
+    description: "My text.",
+    location: { center: [-123.133008,49.250170], zoom: 11, pitch: 0, bearing: 0 },
+    show: {"montreal_rating": .8},
                    exploreAllowed: true,
 },
         {
