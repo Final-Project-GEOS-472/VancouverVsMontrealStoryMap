@@ -16,7 +16,7 @@ var config = {
 //    },
 
     // The colour of the story panels: "light" or "dark"
-    theme: "dark",
+    theme: "light",
 
     // 3D terrain (off here)
     use3dTerrain: false,
