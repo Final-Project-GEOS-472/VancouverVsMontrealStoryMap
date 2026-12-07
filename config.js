@@ -196,7 +196,7 @@ var config = {
     title: "test map of vancouver bars",
     description: "My text.",
     location: { center: [-123.133008,49.250170], zoom: 11, pitch: 0, bearing: 0 },
-    show: {"vancouver_rating": .6},
+    show: {"vancouver_rating": .8},
                    exploreAllowed: true,
 },
         {
