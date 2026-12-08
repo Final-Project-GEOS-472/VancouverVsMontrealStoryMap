@@ -119,7 +119,7 @@ var config = {
                                       5000, '#FC9272',
                                       10000, '#DE2D26',
                                       20000, '#800000', ], 'fill-opacity':.6, 'fill-outline-color': '#808080'},
-   
+        },
         { id: "montreal_population_density",
             type: "fill",
             data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/Montreal_Population_Density_Clipped.geojson",
