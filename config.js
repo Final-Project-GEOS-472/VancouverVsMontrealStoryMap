@@ -186,11 +186,7 @@ var config = {
     alignment: "left",
     title: "Vancouver Population Density",
     description: "description.",
-    location: {
-        center: [-123.133008, 49.250170],
-        zoom: 11,
-        pitch: 0,
-        bearing: 0
+    location: {center: [-123.133008, 49.250170], zoom: 11, pitch: 0, bearing: 0
     },
     legend: [
         { color: "#FEE5D9", label: "Under 2,500" },
@@ -206,11 +202,7 @@ var config = {
     alignment: "left",
     title: "Montreal Population Density",
     description: "Write your Montreal population density analysis here.",
-    location: {
-        center: [-73.57, 45.50],
-        zoom: 11,
-        pitch: 0,
-        bearing: 0
+    location: {center: [-73.57, 45.50], zoom: 11, pitch: 0, bearing: 0 
     },
     legend: [
         { color: "#FEE5D9", label: "Under 2,500" },
