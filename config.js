@@ -110,26 +110,15 @@ var config = {
             paint: { 'circle-radius': 3,'circle-color':'#ED7B00','circle-opacity': 0.3},
       
         },
-        { id: "montreal_population_density",
-            type: "fill",
-            data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/Montreal_Population_Density.geojson",
-            paint: { 'fill-color': ['step',['get', 'DENSITY'], '#FEE5D9', 
-
-                                      1, '#FCBBA1',
-                                       2, '#FC9272',
-                                       3, '#DE2D26',
-                                   4, '#800000', ], 'fill-opacity':.6, 'fill-outline-color': '#808080'},
-      
-        },
         { id: "vancouver_population_density",
             type: "fill",
             data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/Vancouver_Popu_FeaturesToJSO.geojson",
             paint: { 'fill-color': ['step',['get', 'DENSITY'], '#FEE5D9', 
 
-                                      1, '#FCBBA1',
-                                       2, '#FC9272',
-                                       3, '#DE2D26',
-                                   4, '#800000', ], 'fill-opacity':.6, 'fill-outline-color': '#808080'},
+                                      2000, '#FCBBA1',
+                                      5000, '#FC9272',
+                                      10000, '#DE2D26',
+                                      20000, '#800000', ], 'fill-opacity':.6, 'fill-outline-color': '#808080'},
       
         },
 
@@ -182,6 +171,26 @@ var config = {
 , 
     location: { center: [-112.448677, 55.062662], zoom: 3, pitch: 0, bearing: 0 },
     show: ["cities"]
+},
+{
+    alignment: "left",
+    title: "Vancouver Population Density",
+    description: "description.",
+    location: {
+        center: [-123.133008, 49.250170],
+        zoom: 11,
+        pitch: 0,
+        bearing: 0
+    },
+    legend: [
+        { color: "#FEE5D9", label: "Under 2,500" },
+        { color: "#FCBBA1", label: "2,500–4,999" },
+        { color: "#FC9272", label: "5,000–9,999" },
+        { color: "#DE2D26", label: "10,000–19,999" },
+        { color: "#800000", label: "20,000 and above" }
+    ],
+    show: {"vancouver_population_density": 0.6},
+    exploreAllowed: true,
 },
         {
             alignment: "left",
