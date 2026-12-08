@@ -112,6 +112,8 @@ var config = {
         },
         { id: "vancouver_population_density",
             type: "fill",
+            popup: ["CTUID", "Density_2021"],
+            outline: true,
             data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/Vancouver_Population_Density_Clipped.geojson",
             paint: { 'fill-color': ['step',['get', 'Density_2021'], '#FEE5D9', 
 
@@ -122,6 +124,8 @@ var config = {
         },
         { id: "montreal_population_density",
             type: "fill",
+            popup: ["Montreal_Population_Density_Final_CTUID", "Montreal_Population_Density_Final_Density_2021"],
+            outline: true,
             data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/Montreal_Population_Density_Clipped.geojson",
             paint: { 'fill-color': ['step',['get', 'Montreal_Population_Density_Final_Density_2021'], '#FEE5D9', 
 
