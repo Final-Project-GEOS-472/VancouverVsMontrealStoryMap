@@ -119,6 +119,16 @@ var config = {
                                       5000, '#FC9272',
                                       10000, '#DE2D26',
                                       20000, '#800000', ], 'fill-opacity':.6, 'fill-outline-color': '#808080'},
+   
+        { id: "montreal_population_density",
+            type: "fill",
+            data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/Montreal_Population_Density_Clipped.geojson",
+            paint: { 'fill-color': ['step',['get', 'Density_2021'], '#FEE5D9', 
+
+                                      2000, '#FCBBA1',
+                                      5000, '#FC9272',
+                                      10000, '#DE2D26',
+                                      20000, '#800000', ], 'fill-opacity':.6, 'fill-outline-color': '#808080'},
       
         },
 
@@ -190,6 +200,26 @@ var config = {
         { color: "#800000", label: "20,000 and above" }
     ],
     show: {"vancouver_population_density": 0.6},
+    exploreAllowed: true,
+},
+{
+    alignment: "left",
+    title: "Montreal Population Density",
+    description: "Write your Montreal population density analysis here.",
+    location: {
+        center: [-73.57, 45.50],
+        zoom: 11,
+        pitch: 0,
+        bearing: 0
+    },
+    legend: [
+        { color: "#FEE5D9", label: "Under 2,500" },
+        { color: "#FCBBA1", label: "2,500–4,999" },
+        { color: "#FC9272", label: "5,000–9,999" },
+        { color: "#DE2D26", label: "10,000–19,999" },
+        { color: "#800000", label: "20,000 and above" }
+    ],
+    show: {"montreal_population_density": 0.6},
     exploreAllowed: true,
 },
         {
