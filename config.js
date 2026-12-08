@@ -113,26 +113,25 @@ var config = {
         { id: "montreal_population_density",
             type: "fill",
             data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/Montreal_Population_Density.geojson",
-            paint: { 'fill-color': ['step',['get', 'DENSITY'], '#DENSITY', 
+            paint: { 'fill-color': ['step',['get', 'DENSITY'], '#FEE5D9', 
 
-                                      1, '#800000',
-                                       2, '#FF2400',
-                                       3, '#DC143C',
-                                   4, '#FF0000', ], 'fill-opacity':.6, 'fill-outline-color': '#808080'},
+                                      1, '#FCBBA1',
+                                       2, '#FC9272',
+                                       3, '#DE2D26',
+                                   4, '#800000', ], 'fill-opacity':.6, 'fill-outline-color': '#808080'},
       
         },
         { id: "vancouver_population_density",
             type: "fill",
-            data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/Montreal_Population_Density.geojson",
-            paint: { 'fill-color': ['step',['get', 'DENSITY'], '#DENSITY', 
+            data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/Vancouver_Popu_FeaturesToJSO.geojson",
+            paint: { 'fill-color': ['step',['get', 'DENSITY'], '#FEE5D9', 
 
-                                      1, '#800000',
-                                       2, '#FF2400',
-                                       3, '#DC143C',
-                                   4, '#FF0000', ], 'fill-opacity':.6, 'fill-outline-color': '#000000'},
+                                      1, '#FCBBA1',
+                                       2, '#FC9272',
+                                       3, '#DE2D26',
+                                   4, '#800000', ], 'fill-opacity':.6, 'fill-outline-color': '#808080'},
       
         },
-
 
         
       //  { id: "vancouver_count_bar",
