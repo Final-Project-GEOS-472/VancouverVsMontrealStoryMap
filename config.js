@@ -113,7 +113,7 @@ var config = {
         { id: "vancouver_population_density",
             type: "fill",
             data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/Vancouver_Popu_FeaturesToJSO.geojson",
-            paint: { 'fill-color': ['step',['get', 'DENSITY'], '#FEE5D9', 
+            paint: { 'fill-color': ['step',['get', 'Density_2021'], '#FEE5D9', 
 
                                       2000, '#FCBBA1',
                                       5000, '#FC9272',
