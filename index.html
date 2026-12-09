@@ -8,6 +8,8 @@
     <link rel="icon" type="image/svg+xml" href="https://maplibre.org/favicon.ico">
     <link href='https://cdn.jsdelivr.net/npm/maplibre-gl@6.15.0/dist/maplibre-gl.css' rel='stylesheet' />
     <script src="https://unpkg.com/scrollama@3.2.0"></script>
+    <link  rel="stylesheet" href="https://cdn.jsdelivr.net/gh/maplibre/maplibre-gl-compare@main/dist/maplibre-gl-compare.css"
+/>
     <style>
         body {
             margin: 0;
@@ -270,6 +272,17 @@
     <script type="module">
         import * as maplibregl from 'https://cdn.jsdelivr.net/npm/maplibre-gl@6.15.0/dist/maplibre-gl.mjs';
 
+        // Make MapLibre available to the comparison plugin
+window.maplibregl = { ...maplibregl };
+
+// Load the comparison plugin
+const comparePluginReady = new Promise((resolve, reject) => {
+    const script = document.createElement("script");
+    script.src = "https://cdn.jsdelivr.net/gh/maplibre/maplibre-gl-compare@main/dist/maplibre-gl-compare.js";
+    script.onload = resolve;
+    script.onerror = reject;
+    document.head.appendChild(script);
+});
         // You do not need to edit this file.
         // Your settings, your layers (data and colours), your chapters and your own functions are all in config.js.
 
