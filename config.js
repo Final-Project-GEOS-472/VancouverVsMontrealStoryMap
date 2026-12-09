@@ -230,7 +230,7 @@ var config = {
     alignment: "left",
     title: "Vancouver Ammenity Density Score",
     description: "Each census tract is colored by how many of the six amenity types it contains. A score of 6 means the tract has at least one of each.",
-    location: { center: [-123.133008,49.250170], zoom: 11, pitch: 0, bearing: 0 },
+    location: { center: [-123.195351, 49.259477], zoom: 11, pitch: 0, bearing: 0 },
      legend: [
         { color: "#6a0600", label: "1 of 6 amenity types" },
         { color: "#cf6639", label: "2 of 6" },
@@ -248,7 +248,7 @@ var config = {
             title: "Montreal Amenities",
             description: "We mapped the same six amenities in Montreal to compare how they are distributed across the city. Amenities like these make a place more attractive and livable for residents, workers and visitors (Taecharungroj & Ntounis, 2025), but how they are distributed significantly affects urban vitality. Cities with amenities concentrated in several central locations, rather than a single core, are often more vibrant. ",
             image: "./images/montreal.jpg",
-            location: { center: [-73.57, 45.50], zoom: 10, pitch: 0, bearing: 0 },
+            location: { center: [-73.548115, 45.554977], zoom: 10, pitch: 0, bearing: 0 },
             // The legend: the colours of the landuse layer's paint, with their meaning
             legend: [
              { color: "#7A4BB3", label: "Cafes" },
