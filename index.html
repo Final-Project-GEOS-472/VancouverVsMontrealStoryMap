@@ -8,8 +8,6 @@
     <link rel="icon" type="image/svg+xml" href="https://maplibre.org/favicon.ico">
     <link href='https://cdn.jsdelivr.net/npm/maplibre-gl@6.15.0/dist/maplibre-gl.css' rel='stylesheet' />
     <script src="https://unpkg.com/scrollama@3.2.0"></script>
-    <link  rel="stylesheet" href="https://cdn.jsdelivr.net/gh/maplibre/maplibre-gl-compare@main/dist/maplibre-gl-compare.css"
-/>
     <style>
         body {
             margin: 0;
@@ -28,24 +26,8 @@
             height: 100vh;
             width: 100vw;
             position: fixed;
-            z-index: 0;
         }
-        #map1, 
-        #map2 {
-            position: absolute;
-            top: 0;
-            width: 100%;
-            height:100%;
-        }
-        
-        #comparison {
-            top: 0;
-            height: 100vh;
-            width: 100vw;
-            position: fixed;
-            z-index: 0;
-        }
-            
+
         #header {
             margin: auto;
             width: 100%;
@@ -274,11 +256,8 @@
 <body>
 
     <div id="map"></div>
-<div id = "comparison"  style = "display:none;">
-<div id =  "map1"></div>
-<div id = "map2"></div>    
-    </div>  
-  <div id = "story"></div>     
+    <div id="story"></div>
+
     <script>
         // Remember a typing error in config.js, so that the page can show it
         window.addEventListener('error', function (event) {
@@ -291,17 +270,6 @@
     <script type="module">
         import * as maplibregl from 'https://cdn.jsdelivr.net/npm/maplibre-gl@6.15.0/dist/maplibre-gl.mjs';
 
-        // Make MapLibre available to the comparison plugin
-window.maplibregl = { ...maplibregl };
-
-// Load the comparison plugin
-const comparePluginReady = new Promise((resolve, reject) => {
-    const script = document.createElement("script");
-    script.src = "https://cdn.jsdelivr.net/gh/maplibre/maplibre-gl-compare@main/dist/maplibre-gl-compare.js";
-    script.onload = resolve;
-    script.onerror = reject;
-    document.head.appendChild(script);
-});
         // You do not need to edit this file.
         // Your settings, your layers (data and colours), your chapters and your own functions are all in config.js.
 
@@ -532,29 +500,7 @@ const comparePluginReady = new Promise((resolve, reject) => {
                 'CooperativeGesturesHandler.MobileHelpText': 'Use two fingers to move the map'
             }
         });
-        await comparePluginReady;
-        var Map1 = new maplibregl.Map({
-container: "map1",
-style: config.style,
-center: config.chapters[0].location1.center,
-zoom: config.chapters[0].location1.zoom,
-});
 
-var Map2 = new maplibregl.Map({
-container: "map2",
-style: config.style,
-center: config.chapters[0].location2.center,
-zoom: config.chapters[0].location2.zoom,
-});
-
-// A selector or reference to HTML element
-var container = '#comparison';
-
-var compare = new maplibregl.Compare(Map1, Map2, container, {
-  mousemove: false, // Optional. Set to true to enable swiping during cursor movement.
-orientation: 'vertical' // Optional. Sets the orientation of swiper to horizontal or vertical, defaults to vertical
-});
-        
         // The reader can move and zoom the map only in a chapter with exploreAllowed: true.
         // The mouse wheel, the arrow keys and the scroll bar always scroll the story.
         ['scrollZoom', 'boxZoom', 'dragRotate', 'dragPan', 'keyboard', 'doubleClickZoom', 'touchZoomRotate', 'touchPitch'].forEach(function (name) {
@@ -883,15 +829,7 @@ orientation: 'vertical' // Optional. Sets the orientation of swiper to horizonta
         function onChapterEnter(response) {
             var index = response.index;
             var chapter = config.chapters[index];
-            var comparison = chapter.comparison === true;
 
-    document.getElementById('map').style.display = comparison ? 'none' : 'block';
-    document.getElementById('comparison').style.display = comparison ? 'block' : 'none';
-
-    if (comparison) {
-        Map1.resize();
-        Map2.resize();
-    }
             // scrollama can report the same chapter again when its panel changes size.
             // The reader has not left the chapter. The map stays where the reader put it.
             if (index === currentChapter) {
@@ -913,12 +851,7 @@ orientation: 'vertical' // Optional. Sets the orientation of swiper to horizonta
                 showProblem('Chapter ' + (index + 1) + ' ("' + (chapter.title || '') + '") has no location.');
             } else {
                 map[move](Object.assign({ pitch: 0, bearing: 0 }, chapter.location));
-                 }
-                if (comparison) {
-    Map1[move](Object.assign({ pitch: 0, bearing: 0 }, chapter.location1));
-    Map2[move](Object.assign({ pitch: 0, bearing: 0 }, chapter.location2));
-}
-           
+            }
 
             if (marker && chapter.location) {
                 marker.setLngLat(chapter.location.center);
