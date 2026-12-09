@@ -204,7 +204,7 @@ var config = {
 {
     alignment: "left",
     title: "Montreal Population Density",
-    description: "Write your Montreal population density analysis here.",
+    description: "description",
     location: {center: [-73.57, 45.50], zoom: 11, pitch: 0, bearing: 0 
     },
     legend: [
@@ -220,7 +220,7 @@ var config = {
         {
             alignment: "left",
             title: "Vancouver Amenities",
-            description: "write something here",
+            description: "This map shows the locations of various amenities across Vancouver. We selected these amenities because they are everyday places where people gather. Together, they represent a variety of ways that people socialize and draw people in at different times of day. A diverse mix of these types of amenities in close proximity is a core driver of urban vitality (Liu et al., 2025).",
              image: "./images/vancouver.webp",
             location: { center: [-123.133008,49.250170], zoom: 11, pitch: 0, bearing: 0 },
             // The legend: the colours of the landuse layer's paint, with their meaning
@@ -243,7 +243,7 @@ var config = {
          {
             alignment: "left",
             title: "Montreal Amenities",
-            description: "write something here",
+            description: "We mapped the same six amenities in Montreal to compare how they are distributed across the city. Amenities like these make a place more attractive and livable for residents, workers and visitors (Taecharungroj & Ntounis, 2025), but how they are distributed significantly affects urban vitality. Cities with amenities concentrated in several central locations, rather than a single core, are often more vibrant. ",
             image: "./images/montreal.jpg",
             location: { center: [-73.57, 45.50], zoom: 11, pitch: 0, bearing: 0 },
             // The legend: the colours of the landuse layer's paint, with their meaning
