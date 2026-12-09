@@ -177,7 +177,7 @@ var config = {
     alignment: "left",
     title: "Vancouver Population Density",
     description: "description.",
-    location: {center: [-123.133008, 49.250170], zoom: 11, pitch: 0, bearing: 0
+    location: {center: [-123.195351, 49.259477], zoom: 11, pitch: 0, bearing: 0
     },
     legend: [
         { color: "#FEE5D9", label: "Under 2,500" },
@@ -193,7 +193,7 @@ var config = {
     alignment: "right",
     title: "Montreal Population Density",
     description: "description",
-    location: {center: [-73.57, 45.50], zoom: 10, pitch: 0, bearing: 0 
+    location: {center: [-73.548115, 45.554977], zoom: 10, pitch: 0, bearing: 0 
     },
     legend: [
         { color: "#FEE5D9", label: "Under 2,500" },
@@ -210,7 +210,7 @@ var config = {
             title: "Vancouver Amenities",
             description: "This map shows the locations of various amenities across Vancouver. We selected these amenities because they are everyday places where people gather. Together, they represent a variety of ways that people socialize and draw people in at different times of day. A diverse mix of these types of amenities in close proximity is a core driver of urban vitality (Liu et al., 2025).",
              image: "./images/vancouver.webp",
-            location: { center: [-123.133008,49.250170], zoom: 11, pitch: 0, bearing: 0 },
+            location: { center: [-123.195351, 49.259477], zoom: 11, pitch: 0, bearing: 0 },
             // The legend: the colours of the landuse layer's paint, with their meaning
             legend: [
              { color: "#7A4BB3", label: "Cafes" },
@@ -269,7 +269,7 @@ var config = {
     alignment: "right",
     title: "Montreal Ammenity Density Score",
     description: "Each census tract is colored by how many of the six amenity types it contains. A score of 6 means the tract has at least one of each",
-    location: { center: [-73.57, 45.5], zoom: 10, pitch: 0, bearing: 0 },
+    location: { center: [-73.548115, 45.554977], zoom: 10, pitch: 0, bearing: 0 },
       legend: [
         { color: "#6a0600", label: "1 of 6 amenity types" },
         { color: "#cf6639", label: "2 of 6" },
