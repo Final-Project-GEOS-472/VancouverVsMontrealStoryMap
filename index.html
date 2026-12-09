@@ -536,15 +536,15 @@ const comparePluginReady = new Promise((resolve, reject) => {
         var Map1 = new maplibregl.Map({
 container: "map1",
 style: config.style,
-center: config.chapters[0].location.center,
-zoom: config.chapters[0].location.zoom,
+center: config.chapters[0].location1.center,
+zoom: config.chapters[0].location1.zoom,
 });
 
 var Map2 = new maplibregl.Map({
 container: "map2",
 style: config.style,
-center: config.chapters[0].location.center,
-zoom: config.chapters[0].location.zoom,
+center: config.chapters[0].location2.center,
+zoom: config.chapters[0].location2.zoom,
 });
 
 // A selector or reference to HTML element
@@ -915,8 +915,8 @@ orientation: 'vertical' // Optional. Sets the orientation of swiper to horizonta
                 map[move](Object.assign({ pitch: 0, bearing: 0 }, chapter.location));
                  }
                 if (comparison) {
-    Map1[move](Object.assign({ pitch: 0, bearing: 0 }, chapter.location));
-    Map2[move](Object.assign({ pitch: 0, bearing: 0 }, chapter.location));
+    Map1[move](Object.assign({ pitch: 0, bearing: 0 }, chapter.location1));
+    Map2[move](Object.assign({ pitch: 0, bearing: 0 }, chapter.location2));
 }
            
 
