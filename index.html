@@ -884,6 +884,14 @@ orientation: 'vertical' // Optional. Sets the orientation of swiper to horizonta
         function onChapterEnter(response) {
             var index = response.index;
             var chapter = config.chapters[index];
+            var comparison = chapter.comparison === true;
+
+    document.getElementById('map').style.display = comparison ? 'none' : 'block';
+    document.getElementById('comparison').style.display = comparison ? 'block' : 'none';
+
+    if (comparison) {
+        Map1.resize();
+        Map2.resize();
 
             // scrollama can report the same chapter again when its panel changes size.
             // The reader has not left the chapter. The map stays where the reader put it.
@@ -906,7 +914,12 @@ orientation: 'vertical' // Optional. Sets the orientation of swiper to horizonta
                 showProblem('Chapter ' + (index + 1) + ' ("' + (chapter.title || '') + '") has no location.');
             } else {
                 map[move](Object.assign({ pitch: 0, bearing: 0 }, chapter.location));
-            }
+                 }
+                if (comparison) {
+    Map1[move](Object.assign({ pitch: 0, bearing: 0 }, chapter.location));
+    Map2[move](Object.assign({ pitch: 0, bearing: 0 }, chapter.location));
+}
+           
 
             if (marker && chapter.location) {
                 marker.setLngLat(chapter.location.center);
