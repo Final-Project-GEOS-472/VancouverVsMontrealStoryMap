@@ -30,15 +30,22 @@
             position: fixed;
             z-index: 0;
         }
-#map1, 
+        #map1, 
         #map2 {
             position: absolute;
-            top; 0 }
-        # comparison {
+            top: 0;
+            width: 100%;
+            height:100%;
+        }
+        
+        #comparison {
             top: 0;
             height: 100vh;
             width: 100vw;
             position: fixed;
+            z-index: 0;
+        }
+            
         #header {
             margin: auto;
             width: 100%;
@@ -267,12 +274,11 @@
 <body>
 
     <div id="map"></div>
-    <div id="story"></div>
 <div id = "comparison"  style = "display:none;">
-<div id "map1"></div>
-<div id "map2"></div>    
+<div id =  "map1"></div>
+<div id = "map2"></div>    
     </div>  
-  <div id "story"></div>     
+  <div id = "story"></div>     
     <script>
         // Remember a typing error in config.js, so that the page can show it
         window.addEventListener('error', function (event) {
@@ -526,7 +532,30 @@ const comparePluginReady = new Promise((resolve, reject) => {
                 'CooperativeGesturesHandler.MobileHelpText': 'Use two fingers to move the map'
             }
         });
+        await comparePluginReady;
+        var Map1 = new maplibregl.Map({
+container: "map1",
+style: "https://demotiles.maplibre.org/style.json",
+center: [7.221275, 50.326111],
+zoom: 5,
+});
 
+var Map2 = new maplibregl.Map({
+container: "map2",
+style:
+    "https://vectortiles.geo.admin.ch/styles/ch.swisstopo.leichte-basiskarte.vt/style.json",
+center: [7.221275, 50.326111],
+zoom: 5,
+});
+
+// A selector or reference to HTML element
+var container = '#comparison';
+
+var compare = new maplibregl.Compare(Map1, Map2, container, {
+  mousemove: true, // Optional. Set to true to enable swiping during cursor movement.
+orientation: 'vertical' // Optional. Sets the orientation of swiper to horizontal or vertical, defaults to vertical
+});
+        
         // The reader can move and zoom the map only in a chapter with exploreAllowed: true.
         // The mouse wheel, the arrow keys and the scroll bar always scroll the story.
         ['scrollZoom', 'boxZoom', 'dragRotate', 'dragPan', 'keyboard', 'doubleClickZoom', 'touchZoomRotate', 'touchPitch'].forEach(function (name) {
