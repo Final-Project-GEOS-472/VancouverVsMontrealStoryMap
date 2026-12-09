@@ -265,11 +265,19 @@ var config = {
         },
               {
     alignment: "left",
-    title: "test map of vancouver bars",
-    description: "My text.",
+    title: "Vancouver Ammenity Density Score",
+    description: "Each census tract is colored by how many of the six amenity types it contains. A score of 6 means the tract has at least one of each.",
     location: { center: [-123.133008,49.250170], zoom: 11, pitch: 0, bearing: 0 },
+     legend: [
+        { color: "#6a0600", label: "1 of 6 amenity types" },
+        { color: "#cf6639", label: "2 of 6" },
+        { color: "#d4b258", label: "3 of 6" },
+        { color: "#e7ed74", label: "4 of 6" },
+        { color: "#75a776", label: "5 of 6" },
+        { color: "#09570d", label: "6 of 6 (all types)" }
+    ],
     show: {"vancouver_rating": .8},
-                   exploreAllowed: true,
+    exploreAllowed: true,
 },
                     {
     alignment: "left",
