@@ -535,17 +535,16 @@ const comparePluginReady = new Promise((resolve, reject) => {
         await comparePluginReady;
         var Map1 = new maplibregl.Map({
 container: "map1",
-style: "https://demotiles.maplibre.org/style.json",
-center: [7.221275, 50.326111],
-zoom: 5,
+style: config.style,
+center: config.chapters[0].location.center,
+zoom: config.chapters[0].location.zoom,
 });
 
 var Map2 = new maplibregl.Map({
 container: "map2",
-style:
-    "https://vectortiles.geo.admin.ch/styles/ch.swisstopo.leichte-basiskarte.vt/style.json",
-center: [7.221275, 50.326111],
-zoom: 5,
+style: config.style,
+center: config.chapters[0].location.center,
+zoom: config.chapters[0].location.zoom,
 });
 
 // A selector or reference to HTML element
