@@ -193,7 +193,7 @@ var config = {
     alignment: "right",
     title: "Montreal Population Density",
     description: "description",
-    location: {center: [-73.57, 45.50], zoom: 11, pitch: 0, bearing: 0 
+    location: {center: [-73.57, 45.50], zoom: 10, pitch: 0, bearing: 0 
     },
     legend: [
         { color: "#FEE5D9", label: "Under 2,500" },
@@ -248,7 +248,7 @@ var config = {
             title: "Montreal Amenities",
             description: "We mapped the same six amenities in Montreal to compare how they are distributed across the city. Amenities like these make a place more attractive and livable for residents, workers and visitors (Taecharungroj & Ntounis, 2025), but how they are distributed significantly affects urban vitality. Cities with amenities concentrated in several central locations, rather than a single core, are often more vibrant. ",
             image: "./images/montreal.jpg",
-            location: { center: [-73.57, 45.50], zoom: 11, pitch: 0, bearing: 0 },
+            location: { center: [-73.57, 45.50], zoom: 10, pitch: 0, bearing: 0 },
             // The legend: the colours of the landuse layer's paint, with their meaning
             legend: [
              { color: "#7A4BB3", label: "Cafes" },
@@ -269,7 +269,7 @@ var config = {
     alignment: "right",
     title: "Montreal Ammenity Density Score",
     description: "Each census tract is colored by how many of the six amenity types it contains. A score of 6 means the tract has at least one of each",
-    location: { center: [-73.57, 45.5], zoom: 11, pitch: 0, bearing: 0 },
+    location: { center: [-73.57, 45.5], zoom: 10, pitch: 0, bearing: 0 },
       legend: [
         { color: "#6a0600", label: "1 of 6 amenity types" },
         { color: "#cf6639", label: "2 of 6" },
@@ -281,51 +281,7 @@ var config = {
     show: {"montreal_rating": .8},
                    exploreAllowed: true,
 },
-        {
-            alignment: "center",
-            title: "Toward the water, from above",
-            description: "Chapter three. The map changes to a second style: satellite imagery with place names on top. If you scroll back up, the map changes back to the first style. The imagery is made from many satellite pictures from 2024.",
-            location: { center: [-123.2639, 49.2670], zoom: 14, pitch: 30, bearing: 40 },
-            // This chapter's own style, in place of the style at the top
-            style: "./satellite-style.json"
-        },
-        {
-            alignment: "left",
-            title: "Elevation and the colours of the imagery",
-            description: "Chapter four. This chapter uses the same satellite style as chapter three. The chart below is calculated from the map's view. Each row of the chart is a range of elevation. The colours in a row are the most common colours of the imagery at that elevation. Each colour in a row is clearly different from the others.",
-            location: { center: [-123.2580, 49.2690], zoom: 14.5, pitch: 0, bearing: 0 },
-            style: "./satellite-style.json",
-            exploreAllowed: true,
-            showMarker: false,
-            // Another web page, shown in the panel
-            embed: "./elevation-colours.html",
-            embedHeight: 150,
-            descriptionAfter: "Move the mouse over the elevation of a row. The map turns almost white outside that range of elevation. Move the mouse over a colour. Only the pixels close to that colour, at that elevation, keep their colour. The chart then shows the hex code of that colour, for example #4a5d3b. On a touch screen, tap an elevation or a colour. Drag the slider to change the saturation of the imagery on the map and in the chart. Saturation is how strong the colours are. The slider starts at +60 %, so the colours are stronger than in chapters three, five and six. In this chapter, you can also drag the map and zoom with the + and − buttons. The chart then changes."
-        },
-        {
-            alignment: "left",
-            title: "The Musqueam Declaration",
-            description: "Chapter five. In 1976, Musqueam Elders and leaders signed the Musqueam Declaration. In it, the Musqueam people declare that they “hold aboriginal title to our land”. On 10 June 2026, Musqueam marked the Declaration's 50th anniversary. The map's view includes the lands and waters that the Declaration describes, from Howe Sound to the south bank of the Fraser River and out to the centre of Georgia Strait.",
-            location: { center: [-123.1996, 49.2303], zoom: 9.3, pitch: 0, bearing: 0 },
-            style: "./satellite-style.json",
-            showMarker: false,
-            showInset: false,
-            // A video from Vimeo, shown in the panel
-            embed: "https://player.vimeo.com/video/1200153323?dnt=1",
-            embedHeight: 215,
-            descriptionAfter: "Video: Musqueam Indian Band, <i>Celebrating The 50th Anniversary Of The Musqueam Declaration</i> (2026). Read more on Musqueam's page about <a href='https://www.musqueam.bc.ca/celebrating-the-50th-anniversary-of-the-musqueam-declaration/' target='_blank'>the 50th anniversary</a>, or read <a href='https://www.musqueam.bc.ca/wp-content/uploads/2018/06/musqueam_declaration.pdf' target='_blank'>the Declaration</a> (PDF)."
-        },
-        {
-            alignment: "right",
-            title: "Pacific Spirit Regional Park",
-            description: "Chapter six. Pacific Spirit Regional Park lies between the campus and the City of Vancouver. Its forests, bog, creeks and beaches are habitat for many plants and animals.",
-            location: { center: [-123.2295, 49.2575], zoom: 12.6, pitch: 0, bearing: 0 },
-            style: "./satellite-style.json",
-            showMarker: false,
-            embed: "https://player.vimeo.com/video/490043811?h=45151a6105",
-            embedHeight: 215,
-            descriptionAfter: "Video: Metro Vancouver, <i>Pacific Spirit Regional Park Profile</i> (2020)."
-        }
+      
     ]
 };
 
