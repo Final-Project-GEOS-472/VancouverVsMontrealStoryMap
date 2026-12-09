@@ -136,18 +136,6 @@ var config = {
       
         },
 
-        
-      //  { id: "vancouver_count_bar",
-     //       type: "fill",
-     //       data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/barscount.geojson",
-      //      paint: { 'fill-color': ['step',['get', 'NUMPOINTS'], '#ffffcc', 
-
-     //                                 5, '#c2e699',
-      //                                10, '#78c679',
-      //                                 15, '#31a354',
-      //                                 20, '#006837'], 'fill-opacity':.6, 'fill-outline-color': '#000000'},
-         
-   //     },
          { id: "vancouver_rating",
             type: "fill",
             data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/vancouver_rating.geojson",
@@ -202,7 +190,7 @@ var config = {
     exploreAllowed: true,
 },
 {
-    alignment: "left",
+    alignment: "right",
     title: "Montreal Population Density",
     description: "description",
     location: {center: [-73.57, 45.50], zoom: 11, pitch: 0, bearing: 0 
@@ -231,17 +219,32 @@ var config = {
                  { color: "#DB7093", label: "Community Center" },
                  { color: "#ED7B00", label: "Restaurants" },
                   { color: "#4F7942", label: "Parks" },
-         //       { color: "#7570b3", label: "2050" },
-         //       { color: "#e7298a", label: "Future 2050+" }
+       
       ],
             // The layer landuse, at opacity 0.6. (show: ["landuse"] would show it fully.)
             show: {"vancouver_restaurants":.6, "vancouver_bars": .6 , "vancouver_cafes":.6 , "vancouver_libraries":.6 , "vancouver_community_centers": .6, "vancouver_parks": .6},
             exploreAllowed: true,
             // The reader can move and zoom the map in this chapter
         },
-
+              {
+    alignment: "left",
+    title: "Vancouver Ammenity Density Score",
+    description: "Each census tract is colored by how many of the six amenity types it contains. A score of 6 means the tract has at least one of each.",
+    location: { center: [-123.133008,49.250170], zoom: 11, pitch: 0, bearing: 0 },
+     legend: [
+        { color: "#6a0600", label: "1 of 6 amenity types" },
+        { color: "#cf6639", label: "2 of 6" },
+        { color: "#d4b258", label: "3 of 6" },
+        { color: "#e7ed74", label: "4 of 6" },
+        { color: "#75a776", label: "5 of 6" },
+        { color: "#09570d", label: "6 of 6 (all types)" }
+    ],
+    show: {"vancouver_rating": .8},
+    exploreAllowed: true,
+},
+                    
          {
-            alignment: "left",
+            alignment: "right",
             title: "Montreal Amenities",
             description: "We mapped the same six amenities in Montreal to compare how they are distributed across the city. Amenities like these make a place more attractive and livable for residents, workers and visitors (Taecharungroj & Ntounis, 2025), but how they are distributed significantly affects urban vitality. Cities with amenities concentrated in several central locations, rather than a single core, are often more vibrant. ",
             image: "./images/montreal.jpg",
@@ -262,24 +265,8 @@ var config = {
             exploreAllowed: true,
             // The reader can move and zoom the map in this chapter
         },
-              {
-    alignment: "left",
-    title: "Vancouver Ammenity Density Score",
-    description: "Each census tract is colored by how many of the six amenity types it contains. A score of 6 means the tract has at least one of each.",
-    location: { center: [-123.133008,49.250170], zoom: 11, pitch: 0, bearing: 0 },
-     legend: [
-        { color: "#6a0600", label: "1 of 6 amenity types" },
-        { color: "#cf6639", label: "2 of 6" },
-        { color: "#d4b258", label: "3 of 6" },
-        { color: "#e7ed74", label: "4 of 6" },
-        { color: "#75a776", label: "5 of 6" },
-        { color: "#09570d", label: "6 of 6 (all types)" }
-    ],
-    show: {"vancouver_rating": .8},
-    exploreAllowed: true,
-},
-                    {
-    alignment: "left",
+{
+    alignment: "right",
     title: "Montreal Ammenity Density Score",
     description: "Each census tract is colored by how many of the six amenity types it contains. A score of 6 means the tract has at least one of each",
     location: { center: [-73.57, 45.5], zoom: 11, pitch: 0, bearing: 0 },
