@@ -28,8 +28,17 @@
             height: 100vh;
             width: 100vw;
             position: fixed;
+            z-index: 0;
         }
-
+#map1, 
+        #map2 {
+            position: absolute;
+            top; 0 }
+        # comparison {
+            top: 0;
+            height: 100vh;
+            width: 100vw;
+            position: fixed;
         #header {
             margin: auto;
             width: 100%;
@@ -259,7 +268,11 @@
 
     <div id="map"></div>
     <div id="story"></div>
-
+<div id = "comparison"  style = "display:none;">
+<div id "map1"></div>
+<div id "map2"></div>    
+    </div>  
+  <div id "story"></div>     
     <script>
         // Remember a typing error in config.js, so that the page can show it
         window.addEventListener('error', function (event) {
