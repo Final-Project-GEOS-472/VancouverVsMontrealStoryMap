@@ -309,10 +309,9 @@ var config = {
     location: { center: [-112.448677, 55.062662], zoom: 3, pitch: 0, bearing: 0 },
     show: ["cities"],
     exploreAllowed: true,
+
 },
 
     ]
 };
-,
-
 // Your own functions go below this line (see "Run your own code at a chapter" in README.md).
