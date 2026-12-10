@@ -8,7 +8,6 @@
     <link rel="icon" type="image/svg+xml" href="https://maplibre.org/favicon.ico">
     <link href='https://cdn.jsdelivr.net/npm/maplibre-gl@6.15.0/dist/maplibre-gl.css' rel='stylesheet' />
     <script src="https://unpkg.com/scrollama@3.2.0"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@turf/turf@7.4.0/turf.min.js"></script>
     <style>
         body {
             margin: 0;
@@ -270,7 +269,7 @@
     <script src="./config.js"></script>
     <script type="module">
         import * as maplibregl from 'https://cdn.jsdelivr.net/npm/maplibre-gl@6.15.0/dist/maplibre-gl.mjs';
-        import { addAmenityBuffer } from './amenity-buffer.js';
+
         // You do not need to edit this file.
         // Your settings, your layers (data and colours), your chapters and your own functions are all in config.js.
 
@@ -826,7 +825,7 @@
         }
 
         var currentChapter = null;   // the chapter the reader is in
-        var setAmenityBufferActive = null;
+
         function onChapterEnter(response) {
             var index = response.index;
             var chapter = config.chapters[index];
@@ -837,13 +836,9 @@
                 return;
             }
             currentChapter = index;
-             if (setAmenityBufferActive) {
-    setAmenityBufferActive(chapter.showAmenityBuffer === true);
-}
             document.querySelectorAll('.step.active').forEach(function (step) {
                 step.classList.remove('active');
             });
-           
             response.element.classList.add('active');
             setExplore(chapter.exploreAllowed === true);
 
@@ -948,9 +943,7 @@
                     showProblem('The layer "' + item.id + '" could not be added: ' + error.message);
                 }
             });
-            
-           setAmenityBufferActive = addAmenityBuffer(map, config);
-            
+
             // Show the first chapter's style and layers at once, before the reader scrolls
             useChapterStyle(config.chapters[0], function () {
                 showChapterLayers(config.chapters[0]);
