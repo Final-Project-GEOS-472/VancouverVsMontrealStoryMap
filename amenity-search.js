@@ -1,8 +1,9 @@
 
 export async function setupAmenitySearch(map, config) {
 
-    // Load Vancouver data
-
+   //loads all of the data files for montreal and vancouver. this was compiled from what was learned in lab 2 and other inclass activities.
+    //however, instead of taking the data from the url that is in the same doc it takes it from the layers in the config document.
+    
     const response1 = await fetch(config.layers[1].data);
     const restaurants1 = await response1.json();
 
@@ -20,9 +21,6 @@ export async function setupAmenitySearch(map, config) {
 
     const response6 = await fetch(config.layers[6].data);
     const bars1 = await response6.json();
-
-
-    // Load Montreal data
 
     const response7 = await fetch(config.layers[7].data);
     const bars2 = await response7.json();
@@ -43,8 +41,8 @@ export async function setupAmenitySearch(map, config) {
     const restaurants2 = await response12.json();
 
 
-    // Combine the two cities into six categories
-
+    // this combines the layers into one so that way it doesnt have to search for 12 things to filter for and just has to look for 6
+    
     let restaurants = restaurants1.features.concat(restaurants2.features);
     let cafes = cafes1.features.concat(cafes2.features);
     let libraries = libraries1.features.concat(libraries2.features);
@@ -53,7 +51,7 @@ export async function setupAmenitySearch(map, config) {
     let bars = bars1.features.concat(bars2.features);
 
 
-    // Create buffer source
+   //this adds the buffer source for the seleted search location
 
     map.addSource("buffer", {
         type: "geojson",
@@ -63,6 +61,7 @@ export async function setupAmenitySearch(map, config) {
         }
     });
 
+//this adds the buffer layer info, which changes color based on the results 
     map.addLayer({
         id: "buffer",
         type: "fill",
@@ -84,13 +83,13 @@ export async function setupAmenitySearch(map, config) {
     });
 
 
-    // Search button
-
+    //  this adds the search buttons, as learned in class and expanded upon in lab 2
     document.getElementById("search-amenities").addEventListener("click", function() {
 
         const lat = Number(document.getElementById("latitude").value);
         const lon = Number(document.getElementById("longitude").value);
 
+        //we had to add this filter so that users would need to enter a valid lat and long
         if (document.getElementById("latitude").value === "" ||
             document.getElementById("longitude").value === "" ||
             lat < -90 || lat > 90 || lon < -180 || lon > 180) {
@@ -100,7 +99,7 @@ export async function setupAmenitySearch(map, config) {
         }
 
 
-        // Create 1 km buffer
+        // this constructs the 1 km buffer around the specified point
 
         const point = turf.point([lon, lat]);
         const buffer = turf.buffer(point, 1, { units: "kilometers" });
