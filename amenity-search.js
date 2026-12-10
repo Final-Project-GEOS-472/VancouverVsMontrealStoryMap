@@ -39,15 +39,25 @@ export async function setupAmenitySearch(map, config) {
         }
     });
 
-    map.addLayer({
-        id: "buffer",
-        type: "fill",
-        source: "buffer",
-        paint: {
-            "fill-color": "#3FB1CE",
-            "fill-opacity": 0.35
-        }
-    });
+  map.addLayer({
+    id: "buffer",
+    type: "fill",
+    source: "buffer",
+    paint: {
+        "fill-color": [
+            "match",
+            ["get", "count"],
+            1, "#6a0600",
+            2, "#cf6639",
+            3, "#d4b258",
+            4, "#e7ed74",
+            5, "#75a776",
+            6, "#09570d",
+            "#808080"
+        ],
+        "fill-opacity": 0.35
+    }
+});
 
     // Search button
     document.getElementById("search-amenities").onclick = function() {
