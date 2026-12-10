@@ -761,6 +761,7 @@
                 if (item.popup && map.getLayer(item.id) && isVisible(item.id)) {
                     var found = map.queryRenderedFeatures(point, { layers: [item.id] });
                     if (found.length > 0) {
+                        var properties = found[0].properties;
                        if (!properties[item.popup[0]]) {
     clearHover();
     return;
