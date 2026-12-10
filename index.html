@@ -7,7 +7,9 @@
     <meta name='viewport' content='initial-scale=1,maximum-scale=1,user-scalable=no' />
     <link rel="icon" type="image/svg+xml" href="https://maplibre.org/favicon.ico">
     <link href='https://cdn.jsdelivr.net/npm/maplibre-gl@6.15.0/dist/maplibre-gl.css' rel='stylesheet' />
+
     <script src="https://unpkg.com/scrollama@3.2.0"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@turf/turf@7/turf.min.js"></script>
     <style>
         body {
             margin: 0;
@@ -269,7 +271,7 @@
     <script src="./config.js"></script>
     <script type="module">
         import * as maplibregl from 'https://cdn.jsdelivr.net/npm/maplibre-gl@6.15.0/dist/maplibre-gl.mjs';
-
+        import { addAmenityBuffer } from './amenity-buffer.js';
         // You do not need to edit this file.
         // Your settings, your layers (data and colours), your chapters and your own functions are all in config.js.
 
@@ -824,8 +826,9 @@
             map.setStyle(wanted, { transformStyle: keepStoryLayers });
         }
 
-        var currentChapter = null;   // the chapter the reader is in
-
+      // the chapter the reader is in
+var currentChapter = null;
+var setAmenityBufferActive = function() {};
         function onChapterEnter(response) {
             var index = response.index;
             var chapter = config.chapters[index];
@@ -836,6 +839,7 @@
                 return;
             }
             currentChapter = index;
+            setAmenityBufferActive(chapter.showAmenityBuffer === true);
             document.querySelectorAll('.step.active').forEach(function (step) {
                 step.classList.remove('active');
             });
@@ -936,6 +940,7 @@
 
         map.on('load', function () {
             adjustBasemap();
+            setAmenityBufferActive = addAmenityBuffer(map, config);
             config.layers.forEach(function (item) {
                 try {
                     addStoryLayer(item);
