@@ -826,7 +826,7 @@
         }
 
         var currentChapter = null;   // the chapter the reader is in
-
+        var setAmenityBufferActive = null;
         function onChapterEnter(response) {
             var index = response.index;
             var chapter = config.chapters[index];
@@ -837,9 +837,13 @@
                 return;
             }
             currentChapter = index;
+             if (setAmenityBufferActive) {
+    setAmenityBufferActive(chapter.showAmenityBuffer === true);
+}
             document.querySelectorAll('.step.active').forEach(function (step) {
                 step.classList.remove('active');
             });
+           
             response.element.classList.add('active');
             setExplore(chapter.exploreAllowed === true);
 
@@ -945,7 +949,7 @@
                 }
             });
             
-            addAmenityBuffer(map, config);
+           setAmenityBufferActive = addAmenityBuffer(map, config);
             
             // Show the first chapter's style and layers at once, before the reader scrolls
             useChapterStyle(config.chapters[0], function () {
