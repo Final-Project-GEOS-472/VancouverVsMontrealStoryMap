@@ -865,6 +865,12 @@ var currentChapter = null;
            currentChapter = index;
 document.getElementById('amenity-search').style.display =
     chapter.showAmenitySearch === true ? 'block' : 'none';
+            if (chapter.showAmenitySearch !== true) {
+    map.getSource("buffer").setData({
+        type: "FeatureCollection",
+        features: []
+    });
+}
             document.querySelectorAll('.step.active').forEach(function (step) {
                 step.classList.remove('active');
             });
