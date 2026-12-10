@@ -226,6 +226,15 @@ var config = {
             exploreAllowed: true,
             // The reader can move and zoom the map in this chapter
         },
+                      {
+    alignment: "left",
+    title: "Understanding Your Own Neighborhoods Livliness",
+    description: "", 
+    location: { center: [-123.195351, 49.259477], zoom: 11, pitch: 0, bearing: 0 },
+     show: [ "vancouver_restaurants":.6, "vancouver_bars": .6 , "vancouver_cafes":.6 , "vancouver_libraries":.6 , "vancouver_community_centers": .6, "vancouver_parks": .6],
+   showAmenityBuffer: true,
+    exploreAllowed: true,
+},  
               {
     alignment: "left",
     title: "Vancouver Ammenity Density Score",
@@ -242,15 +251,7 @@ var config = {
     show: {"vancouver_rating": .8},
     exploreAllowed: true,
 },
-                 {
-    alignment: "left",
-    title: "Understanding Your Own Neighborhoods Livliness",
-    description: "", 
-    location: { center: [-73.548115, 45.554977], zoom: 13, pitch: 0, bearing: 0 },
-     show: [ "vancouver_restaurants":.6, "vancouver_bars": .6 , "vancouver_cafes":.6 , "vancouver_libraries":.6 , "vancouver_community_centers": .6, "vancouver_parks": .6],
-   showAmenityBuffer: true,
-    exploreAllowed: true,
-},  
+   
                     
          {
             alignment: "right",
