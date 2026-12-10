@@ -227,9 +227,9 @@ var config = {
             // The reader can move and zoom the map in this chapter
         },
                       {
-    alignment: "left",
-    title: "Understanding Your Own Neighborhoods Livliness",
-    description: "", 
+    alignment: "right",
+    title: "Selecting Your Own Neighborhood",
+    description: "Enter the latitude and longitude of a place of your choosing to display a 1 km buffer showing the diversity of your neighborhood", 
     location: { center: [-123.195351, 49.259477], zoom: 11, pitch: 0, bearing: 0 },
      show: {"vancouver_restaurants":.6, "vancouver_bars": .6 , "vancouver_cafes":.6 , "vancouver_libraries":.6 , "vancouver_community_centers": .6, "vancouver_parks": .6},
  showAmenitySearch: true,
