@@ -249,6 +249,7 @@ var config = {
         { color: "#09570d", label: "6 of 6 (all types)" }
     ],
     show: {"vancouver_rating": .8},
+    showAmenitySearch: false,
     exploreAllowed: true,
 },
    
@@ -273,6 +274,7 @@ var config = {
             // The layer landuse, at opacity 0.6. (show: ["landuse"] would show it fully.)
             show: [ "montreal_bars_pubs", "montreal_cafes", "montreal_libraries", "montreal_community_centers", "montreal_restaurants", "montreal_parks"],
             exploreAllowed: true,
+             showAmenitySearch: false,
             // The reader can move and zoom the map in this chapter
         },
 
@@ -290,6 +292,7 @@ var config = {
         { color: "#09570d", label: "6 of 6 (all types)" }
     ],
     show: {"montreal_rating": .8},
+    showAmenitySearch: false,
                    exploreAllowed: true,
 },
               {
@@ -299,6 +302,7 @@ var config = {
     location: { center: [-73.548115, 45.554977], zoom: 13, pitch: 0, bearing: 0 },
      show: [ "montreal_bars_pubs", "montreal_cafes", "montreal_libraries", "montreal_community_centers", "montreal_restaurants", "montreal_parks"],
  showAmenitySearch: true,
+                  showAmenitySearch: false,
     exploreAllowed: true,
 },  
     ]
