@@ -286,7 +286,7 @@ var config = {
     title: "Understanding Your Own Neighborhoods Livliness",
     description: "", 
     location: { center: [-73.548115, 45.554977], zoom: 10, pitch: 0, bearing: 0 },
-    showAmenityBuffers: true,
+   showAmenityBuffer: true,
     exploreAllowed: true,
 },  
     ]
