@@ -958,8 +958,7 @@ document.getElementById('amenity-search').style.display =
                 console.error(error);   // other map errors, for example a tile that did not load
             }
         });
-
-        map.on('load', function () {
+    map.on('load', async function () {
             adjustBasemap();
             config.layers.forEach(function (item) {
                 try {
