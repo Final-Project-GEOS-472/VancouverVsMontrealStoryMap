@@ -242,6 +242,15 @@ var config = {
     show: {"vancouver_rating": .8},
     exploreAllowed: true,
 },
+                 {
+    alignment: "left",
+    title: "Understanding Your Own Neighborhoods Livliness",
+    description: "", 
+    location: { center: [-73.548115, 45.554977], zoom: 13, pitch: 0, bearing: 0 },
+     show: [ "vancouver_restaurants":.6, "vancouver_bars": .6 , "vancouver_cafes":.6 , "vancouver_libraries":.6 , "vancouver_community_centers": .6, "vancouver_parks": .6],
+   showAmenityBuffer: true,
+    exploreAllowed: true,
+},  
                     
          {
             alignment: "right",
@@ -286,7 +295,7 @@ var config = {
     alignment: "left",
     title: "Understanding Your Own Neighborhoods Livliness",
     description: "", 
-    location: { center: [-73.548115, 45.554977], zoom: 15, pitch: 0, bearing: 0 },
+    location: { center: [-73.548115, 45.554977], zoom: 13, pitch: 0, bearing: 0 },
      show: [ "montreal_bars_pubs", "montreal_cafes", "montreal_libraries", "montreal_community_centers", "montreal_restaurants", "montreal_parks"],
    showAmenityBuffer: true,
     exploreAllowed: true,
