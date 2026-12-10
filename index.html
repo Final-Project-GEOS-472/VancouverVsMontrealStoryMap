@@ -761,8 +761,12 @@
                 if (item.popup && map.getLayer(item.id) && isVisible(item.id)) {
                     var found = map.queryRenderedFeatures(point, { layers: [item.id] });
                     if (found.length > 0) {
-                        var properties = found[0].properties;
-                        clearHover();
+                       if (!properties.name) 
+                       {clearHover();
+          return;
+}
+
+clearHover();
                         if (item.outline) {
                             map.setFilter(item.id + '-outline', outlineFilter(item, found[0]));
                         }
