@@ -244,16 +244,7 @@ var config = {
     showAmenitySearch: false,
     exploreAllowed: true,
 },
-                           {
-    alignment: "right",
-    title: "Selecting Your Own Neighborhood",
-    description: "Enter the latitude and longitude of a place of your choosing to display a 1 km buffer showing the diversity of your neighborhood. If you do not know the cooridinates, you can use this websit to find them: https://www.latlong.net/convert-address-to-lat-long.html", 
-    location: { center: [-123.195351, 49.259477], zoom: 11, pitch: 0, bearing: 0 },
-     show: {"vancouver_restaurants":.6, "vancouver_bars": .6 , "vancouver_cafes":.6 , "vancouver_libraries":.6 , "vancouver_community_centers": .6, "vancouver_parks": .6},
- showAmenitySearch: true,
-    exploreAllowed: true,
-},  
-   
+    
                     
          {
             alignment: "right",
@@ -306,6 +297,16 @@ var config = {
                   showAmenitySearch: false,
     exploreAllowed: true,
 },  
+                              {
+    alignment: "right",
+    title: "Exploring Your Own Neighborhood",
+    description: "While the census tract ratings, provide some understanding of the diveristy of amenities, they are limited by the census boundaries. This tool provides a different look at the range of amenities in an area. The 1 km buffer (which represents approximenly a 10 minute walk) shows how many of the amenity types are within that area. Enter the latitude and longitude, of either city, to display this buffer showing the diversity. If you do not know the cooridinates, you can use this websit to find them: https://www.latlong.net/convert-address-to-lat-long.html", 
+    location: { center: [-112.448677, 55.062662], zoom: 3, pitch: 0, bearing: 0 },
+     show: {"vancouver_restaurants":.6, "vancouver_bars": .6 , "vancouver_cafes":.6 , "vancouver_libraries":.6 , "vancouver_community_centers": .6, "vancouver_parks": .6},
+ showAmenitySearch: true,
+    exploreAllowed: true,
+},  
+   
     ]
 };
 
