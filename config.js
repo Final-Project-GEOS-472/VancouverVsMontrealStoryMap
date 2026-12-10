@@ -281,7 +281,14 @@ var config = {
     show: {"montreal_rating": .8},
                    exploreAllowed: true,
 },
-      
+      {
+    alignment: "left",
+    title: "Understanding Your Own Neighborhoods Livliness",
+    description: "", 
+    location: { center: [-73.548115, 45.554977], zoom: 10, pitch: 0, bearing: 0 },
+    showAmenityBuffers: true,
+    exploreAllowed: true,
+},  
     ]
 };
 
