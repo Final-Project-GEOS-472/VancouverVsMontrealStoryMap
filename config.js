@@ -231,7 +231,7 @@ var config = {
     title: "Understanding Your Own Neighborhoods Livliness",
     description: "", 
     location: { center: [-123.195351, 49.259477], zoom: 11, pitch: 0, bearing: 0 },
-     show: [ "vancouver_restaurants":.6, "vancouver_bars": .6 , "vancouver_cafes":.6 , "vancouver_libraries":.6 , "vancouver_community_centers": .6, "vancouver_parks": .6],
+     show: {"vancouver_restaurants":.6, "vancouver_bars": .6 , "vancouver_cafes":.6 , "vancouver_libraries":.6 , "vancouver_community_centers": .6, "vancouver_parks": .6},
    showAmenityBuffer: true,
     exploreAllowed: true,
 },  
