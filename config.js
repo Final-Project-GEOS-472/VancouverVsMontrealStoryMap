@@ -265,15 +265,7 @@ var config = {
             exploreAllowed: true,
             // The reader can move and zoom the map in this chapter
         },
-           {
-    alignment: "left",
-    title: "Understanding Your Own Neighborhoods Livliness",
-    description: "", 
-    location: { center: [-73.548115, 45.554977], zoom: 10, pitch: 0, bearing: 0 },
-     show: [ "montreal_bars_pubs", "montreal_cafes", "montreal_libraries", "montreal_community_centers", "montreal_restaurants", "montreal_parks"],
-   showAmenityBuffer: true,
-    exploreAllowed: true,
-},  
+
 {
     alignment: "right",
     title: "Montreal Ammenity Density Score",
@@ -290,7 +282,15 @@ var config = {
     show: {"montreal_rating": .8},
                    exploreAllowed: true,
 },
-   
+              {
+    alignment: "left",
+    title: "Understanding Your Own Neighborhoods Livliness",
+    description: "", 
+    location: { center: [-73.548115, 45.554977], zoom: 15, pitch: 0, bearing: 0 },
+     show: [ "montreal_bars_pubs", "montreal_cafes", "montreal_libraries", "montreal_community_centers", "montreal_restaurants", "montreal_parks"],
+   showAmenityBuffer: true,
+    exploreAllowed: true,
+},  
     ]
 };
 
