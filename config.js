@@ -311,7 +311,27 @@ var config = {
     exploreAllowed: true,
 
 },
+        
+{
+ alignment: "left",
+    title: "Conclusion",
+    image: "",
+    description: " ",
+    location: { center: [-112.448677, 55.062662], zoom: 3, pitch: 0, bearing: 0 },
+    show: ["cities"],
+    exploreAllowed: true,
+},
 
+{
+ alignment: "right",
+    title: "Sources",
+    image: "",
+    description: " ",
+    location: { center: [-112.448677, 55.062662], zoom: 3, pitch: 0, bearing: 0 },
+    show: ["cities"],
+    exploreAllowed: true,
+},
+        
     ]
 }
 
