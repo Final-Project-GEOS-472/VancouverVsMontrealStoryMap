@@ -300,12 +300,14 @@ var config = {
    
 {
     alignment: "center",
-    title: "Discussion: How Do the Cities Compare?",
+    title: "How Do the Cities Compare?",
     image: "./images/amenity_distribution.png",
-    description: "Because Montreal has far more census tracts than Vancouver (484 vs. 127), we compare the <em>share</em> of tracts at each score rather than raw counts.<br><br>" +
-        "Vancouver scores higher across the distribution. Its median tract contains 4 of the 6 amenity types, compared with 3 in Montreal, and 55.9% of Vancouver tracts have at least four types, compared with 28.3% in Montreal. Tracts with all six types are rare in both cities, so most of the difference lies in the middle of the distribution rather than at the top.<br><br>" +
-        "This suggests that, by this measure, a typical Vancouver tract offers a more varied mix of everyday amenities. Research suggests that a diverse mix of activities in close proximity supports urban vitality (Dogan & Lee, 2024), so this is one sign of vitality in Vancouver's neighborhoods. It does not mean Vancouver is the more vital city overall, since our score captures only one dimension of vitality.<br><br>" +
-        "<strong>Limitations</strong><br>The score records how many of the six amenity types a census tract contains. Tract size also varies, and smaller tracts have less room to hold every amenity type, even though some of the missing amenities may be located just outside the boundary and within easy walking distance. A tract can therefore score lower than the experience of living there would suggest. The neighborhood tool in the previous chapter reduces this problem by using a fixed 1 km buffer, so every location is measured over the same area.",
+    description: "Because Montreal has a greater population and thus far more census tracts than Vancouver (484 vs. 127), we decided to compare the <em>share</em> of tracts at each score rather than raw counts.<br><br>" +
+        "In general, Vancouver scored higher across the distribution. Its median tract contains 4 of the 6 amenity types, compared with 3 in Montreal. 55.9% of Vancouver tracts have at least four types, compared with 28.3% in Montreal. Tracts with all six types are rare in both cities, so most of the difference lies in the middle of the distribution rather than at the top.<br><br>" +
+        "This suggests that, by this measure, a typical Vancouver tract offers a more varied mix of everyday amenities. Research suggests that a diverse mix of activities in close proximity supports urban vitality (Dogan & Lee, 2024), so this is one sign of vitality in Vancouver's neighborhoods. However, this does not mean Vancouver is the more vital city overall, since our score captures only one dimension of vitality.<br><br>" +
+        "<strong>Limitations</strong><br>" +
+        "This score records how many of the six amenity types a census tract contains. However, tract size varies greatly, with smaller tracts having less room to hold every amenity type, even though some of the missing amenities may be located just outside the boundary and within easy walking distance. A tract can therefore score lower than the experience of living there would suggest. The neighborhood tool in the previous chapter reduces this problem by using a fixed 1 km buffer, so every location is measured over the same area.<br><br>" +
+        "Our project explores only what makes a city lively, not what makes it livable, as we did not account for other factors that shape livability, such as affordability or public transit.",
     location: { center: [-112.448677, 55.062662], zoom: 3, pitch: 0, bearing: 0 },
     show: ["cities"],
     exploreAllowed: true,
