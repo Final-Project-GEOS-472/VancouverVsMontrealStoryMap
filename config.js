@@ -226,15 +226,7 @@ var config = {
             exploreAllowed: true,
             // The reader can move and zoom the map in this chapter
         },
-                      {
-    alignment: "right",
-    title: "Selecting Your Own Neighborhood",
-    description: "Enter the latitude and longitude of a place of your choosing to display a 1 km buffer showing the diversity of your neighborhood. If you do not know the cooridinates, you can use this websit to find them: https://www.latlong.net/convert-address-to-lat-long.html", 
-    location: { center: [-123.195351, 49.259477], zoom: 11, pitch: 0, bearing: 0 },
-     show: {"vancouver_restaurants":.6, "vancouver_bars": .6 , "vancouver_cafes":.6 , "vancouver_libraries":.6 , "vancouver_community_centers": .6, "vancouver_parks": .6},
- showAmenitySearch: true,
-    exploreAllowed: true,
-},  
+   
               {
     alignment: "left",
     title: "Vancouver Ammenity Density Score",
@@ -252,6 +244,15 @@ var config = {
     showAmenitySearch: false,
     exploreAllowed: true,
 },
+                           {
+    alignment: "right",
+    title: "Selecting Your Own Neighborhood",
+    description: "Enter the latitude and longitude of a place of your choosing to display a 1 km buffer showing the diversity of your neighborhood. If you do not know the cooridinates, you can use this websit to find them: https://www.latlong.net/convert-address-to-lat-long.html", 
+    location: { center: [-123.195351, 49.259477], zoom: 11, pitch: 0, bearing: 0 },
+     show: {"vancouver_restaurants":.6, "vancouver_bars": .6 , "vancouver_cafes":.6 , "vancouver_libraries":.6 , "vancouver_community_centers": .6, "vancouver_parks": .6},
+ showAmenitySearch: true,
+    exploreAllowed: true,
+},  
    
                     
          {
@@ -299,7 +300,7 @@ var config = {
     alignment: "left",
     title: "Understanding Your Own Neighborhoods Livliness",
     description: "", 
-    location: { center: [-73.548115, 45.554977], zoom: 13, pitch: 0, bearing: 0 },
+    location: { center: [-73.548115, 45.554977], zoom: 10, pitch: 0, bearing: 0 },
      show: [ "montreal_bars_pubs", "montreal_cafes", "montreal_libraries", "montreal_community_centers", "montreal_restaurants", "montreal_parks"],
  showAmenitySearch: true,
                   showAmenitySearch: false,
