@@ -209,22 +209,22 @@ var config = {
     show: {"montreal_population_density": 0.6},
     exploreAllowed: true,
 },
-        {
-            alignment: "left",
-            title: "Vancouver Amenities",
-            description: "This map shows the locations of various amenities across Vancouver. We selected these amenities because they are everyday places where people gather. Together, they represent a variety of ways that people socialize and draw people in at different times of day. A diverse mix of these types of amenities in close proximity is a core driver of urban vitality (Liu et al., 2025).",
-             image: "./images/vancouver.webp",
-            location: { center: [-123.195351, 49.259477], zoom: 11, pitch: 0, bearing: 0 },
-            // The legend: the colours of the landuse layer's paint, with their meaning
-            legend: [
-             { color: "#7A4BB3", label: "Cafes" },
-               { color: "#097969", label: "Bars and Pubs" },
-                { color: "#6699CC", label: "Libraries" },
-                 { color: "#DB7093", label: "Community Center" },
-                 { color: "#ED7B00", label: "Restaurants" },
-                  { color: "#4F7942", label: "Parks" },
-       
-      ],
+       {
+    alignment: "left",
+    title: "Vancouver Amenities",
+    description: "This map shows the locations of various amenities across Vancouver. We selected these amenities because they are everyday places where people gather. Together, they represent a variety of ways that people socialize and draw people in at different times of day. A diverse mix of these types of amenities in close proximity is a core driver of urban vitality (Liu et al., 2025).<br><br>" +
+        "Data: <a href='https://www.openstreetmap.org/copyright'>OpenStreetMap</a>, retrieved via <a href='https://overpass-turbo.eu/'>Overpass Turbo</a>",
+    image: "./images/vancouver.webp",
+    location: { center: [-123.195351, 49.259477], zoom: 11, pitch: 0, bearing: 0 },
+    // The legend: the colours of the landuse layer's paint, with their meaning
+    legend: [
+        { color: "#7A4BB3", label: "Cafes" },
+        { color: "#097969", label: "Bars and Pubs" },
+        { color: "#6699CC", label: "Libraries" },
+        { color: "#DB7093", label: "Community Center" },
+        { color: "#ED7B00", label: "Restaurants" },
+        { color: "#4F7942", label: "Parks" },
+    ],
             // The layer landuse, at opacity 0.6. (show: ["landuse"] would show it fully.)
             show: {"vancouver_restaurants":.6, "vancouver_bars": .6 , "vancouver_cafes":.6 , "vancouver_libraries":.6 , "vancouver_community_centers": .6, "vancouver_parks": .6},
             exploreAllowed: true,
@@ -249,21 +249,21 @@ var config = {
     exploreAllowed: true,
 },
     
-                    
-         {
-            alignment: "right",
-            title: "Montreal Amenities",
-            description: "We mapped the same six amenities in Montreal to compare how they are distributed across the city. Amenities like these make a place more attractive and livable for residents, workers and visitors (Taecharungroj & Ntounis, 2025), but how they are distributed significantly affects urban vitality. Cities with amenities concentrated in several central locations, rather than a single core, are often more vibrant. ",
-            image: "./images/montreal.jpg",
-            location: { center: [-73.548115, 45.554977], zoom: 10, pitch: 0, bearing: 0 },
-            // The legend: the colours of the landuse layer's paint, with their meaning
-            legend: [
-             { color: "#7A4BB3", label: "Cafes" },
-               { color: "#097969", label: "Bars and Pubs" },
-                { color: "#6699CC", label: "Libraries" },
-                  { color: "#DB7093", label: "Community Center" },
-                 { color: "#ED7B00", label: "Restaurants" },
-                  { color: "#4F7942", label: "Parks" },
+       {
+    alignment: "right",
+    title: "Montreal Amenities",
+    description: "We mapped the same six amenities in Montreal to compare how they are distributed across the city. Amenities like these make a place more attractive and livable for residents, workers and visitors (Taecharungroj & Ntounis, 2025), but how they are distributed significantly affects urban vitality. Cities with amenities concentrated in several central locations, rather than a single core, are often more vibrant.<br><br>" +
+        "Data: <a href='https://www.openstreetmap.org/copyright'>OpenStreetMap</a>, retrieved via <a href='https://overpass-turbo.eu/'>Overpass Turbo</a>",
+    image: "./images/montreal.jpg",
+    location: { center: [-73.548115, 45.554977], zoom: 10, pitch: 0, bearing: 0 },
+    // The legend: the colours of the landuse layer's paint, with their meaning
+    legend: [
+        { color: "#7A4BB3", label: "Cafes" },
+        { color: "#097969", label: "Bars and Pubs" },
+        { color: "#6699CC", label: "Libraries" },
+        { color: "#DB7093", label: "Community Center" },
+        { color: "#ED7B00", label: "Restaurants" },
+        { color: "#4F7942", label: "Parks" },
          //       { color: "#7570b3", label: "2050" },
          //       { color: "#e7298a", label: "Future 2050+" }
       ],
