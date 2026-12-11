@@ -319,16 +319,16 @@ var config = {
 },
         
 {
- alignment: "left",
+    alignment: "left",
     title: "Conclusion",
     image: "",
-    description: "Our comparison suggests that Vancouver's neighborhoods offer a more varied mix of everyday amenities than Montreal’s as a greater percentage of Vancouver’s census tracts contain all six amenities than Montreal. Population density complicates this. In Vancouver, the most dense CT’s are concentrated downtown whereas in Montreal the high population density extends beyond its downtown core. This may allow Montreal residents to experience a lively urban environment more consistently across the city, while Vancouver residents have to travel downtown to find one (Arturo et al., 2025; Vever, 2012). However, population density also carries tradeoffs. It supports social interaction and access to services (Kopczewska et al., 2024; Martino et al., 2021) but has been linked to lower housing affordability in Vancouver. This may help explain why Montreal reports higher life satisfaction scores (49.6% vs. 41.4%) than Vancouver (Government of Canada, n.d.), despite its lower amenity diversity scores. <br> + 
-        "We made several assumptions in the creation of these maps. The census tracts determine scores and do not necessarily represent the actual spatial division of the cities, every amenity was weighted equally, and we recorded only whether an amenity type was present. The 1km buffer tool helps to reduce these limitations. Vitality also depends on the magnitude of human activity and its stability over time (Dogan & Lee, 2024), which our amenity score does not capture. Rather than identifying one city as more vibrant, these maps depict how measuring different variables will give you different results. ",
+    description: "Our comparison suggests that Vancouver’s neighborhoods offer a more varied mix of everyday amenities than Montreal’s as a greater percentage of Vancouver’s census tracts contain all six amenities than Montreal. Population density complicates this. In Vancouver, the most dense CTs are concentrated downtown whereas in Montreal the high population density extends beyond its downtown core. This may allow Montreal residents to experience a lively urban environment more consistently across the city, while Vancouver residents have to travel downtown to find one (Arturo et al., 2025; Vever, 2012). However, population density also carries tradeoffs. It supports social interaction and access to services (Kopczewska et al., 2024; Martino et al., 2021) but has been linked to lower housing affordability in Vancouver. This may help explain why Montreal reports higher life satisfaction scores (49.6% vs. 41.4%) than Vancouver (Government of Canada, n.d.), despite its lower amenity diversity scores.<br><br>" +
+        "We made several assumptions in the creation of these maps. The census tracts determine scores and do not necessarily represent the actual spatial division of the cities, every amenity was weighted equally, and we recorded only whether an amenity type was present. The 1km buffer tool helps to reduce these limitations. Vitality also depends on the magnitude of human activity and its stability over time (Dogan & Lee, 2024), which our amenity score does not capture. Rather than identifying one city as more vibrant, these maps depict how measuring different variables will give you different results.",
     location: { center: [-112.448677, 55.062662], zoom: 3, pitch: 0, bearing: 0 },
     show: ["cities"],
     exploreAllowed: true,
 },
-
+        
 {
  alignment: "right",
     title: "Sources",
