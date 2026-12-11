@@ -180,7 +180,7 @@ var config = {
 {
     alignment: "left",
     title: "Vancouver Population Density",
-    description: "description.",
+    description: "The census tracts with the highest population densities are located primarily in Vancouver’s downtown core, along False Creek, while lower population densities are located on the outskirts of downtown in South and West Vancouver. The higher population densities present in the downtown core benefit the vitality of the city. Research has positively correlated higher population densities in Vancouver, among other cities in Canada, with increased economic vitality, accessibility and social diversity (Martino et al., 2021). Areas with higher population densities tend to naturally concentrate people, businesses and services into smaller geographical areas, creating increased opportunity for social interaction, accessible gathering points and the purchasing of goods (Kopczewska et al., 2024). This is prevalent in Vancouver's False Creek neighborhood where the close proximity of residents, combined with shared courtyards, pedestrian oriented pathways and accessible gathering spaces, creates opportunities for social encounters. The concentration of residents within the downtown core thus contributes to urban vitality by creating a lively environment full of human activity (Li et al., 2025).",
     location: {center: [-123.195351, 49.259477], zoom: 11, pitch: 0, bearing: 0
     },
     legend: [
