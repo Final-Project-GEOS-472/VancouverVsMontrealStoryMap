@@ -184,11 +184,11 @@ var config = {
     location: {center: [-123.195351, 49.259477], zoom: 11, pitch: 0, bearing: 0
     },
     legend: [
-        { color: "#FEE5D9", label: "Under 2,500" },
-        { color: "#FCBBA1", label: "2,500–4,999" },
-        { color: "#FC9272", label: "5,000–9,999" },
-        { color: "#DE2D26", label: "10,000–19,999" },
-        { color: "#800000", label: "20,000 and above" }
+        { color: "#FEE5D9", label: },
+        { color: "#FCBBA1", label: "2,500–4,999 people/km" },
+        { color: "#FC9272", label: "5,000–9,999 people/km " },
+        { color: "#DE2D26", label: "10,000–19,999 people/km" },
+        { color: "#800000", label: "> 20,000 people/km"  }
     ],
     show: {"vancouver_population_density": 0.6},
     exploreAllowed: true,
@@ -196,7 +196,9 @@ var config = {
 {
     alignment: "right",
     title: "Montreal Population Density",
-    description: "description",
+    description: "The spatial distribution of densely populated areas across Montreal differs from Vancouver in that high density areas extend past the downtown core. Research conducted in Montreal found that areas with adequate accessibility to green spaces, grocery stores and pharmacies had an average population density of 8,200 people/km² compared to those lacking access to those amenities (Chavez et al., 2025, 613). The presence of densely populated residential neighborhoods throughout Montreal creates demand to support businesses, services and recreational spaces outside the downtown core and throughout the whole city. A study conducted on the city of Montreal determined that residents of more densely populated areas were more likely to use public spaces for interaction (Vever, 2012, p. 7) than those living in low density areas. Everyday activities such as walking to the grocery store, getting coffee or going to a restaurant facilitated these interactions between community members fostering vitality. In addition, the pedestrianization of Wellington Street in Montreal's Verdun neighborhood created a livelier environment for residents with the introduction of patios, public seating and recreational spaces into the street. These features compared with the high density of the surrounding neighborhood, support a vibrant community environment full of human interaction and activity (McGill University, 2026). Ultimately, the broader spatial distribution of high density neighborhoods across Montreal allows for the efforts of population density to extend beyond the downtown core, contributing to stronger vitality throughout the city
+
+",
     location: {center: [-73.548115, 45.554977], zoom: 10, pitch: 0, bearing: 0 
     },
     legend: [
