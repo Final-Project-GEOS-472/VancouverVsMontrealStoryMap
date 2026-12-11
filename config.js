@@ -200,11 +200,11 @@ var config = {
     location: {center: [-73.548115, 45.554977], zoom: 10, pitch: 0, bearing: 0 
     },
     legend: [
-        { color: "#FEE5D9", label: "Under 2,500" },
-        { color: "#FCBBA1", label: "2,500–4,999" },
-        { color: "#FC9272", label: "5,000–9,999" },
-        { color: "#DE2D26", label: "10,000–19,999" },
-        { color: "#800000", label: "20,000 and above" }
+        { color: "#FEE5D9", label: "Under 2,500 people/km²" },
+        { color: "#FCBBA1", label: "2,500–4,999 people/km²" },
+        { color: "#FC9272", label: "5,000–9,999 people/km²" },
+        { color: "#DE2D26", label: "10,000–19,999 people/km²" },
+        { color: "#800000", label: "> 20,000 people/km²" }
     ],
     show: {"montreal_population_density": 0.6},
     exploreAllowed: true,
