@@ -184,7 +184,7 @@ var config = {
     location: {center: [-123.195351, 49.259477], zoom: 11, pitch: 0, bearing: 0
     },
     legend: [
-        { color: "#FEE5D9", label: "Under 2,500 people/km²"},
+        { color: "#FEE5D9", label: "Under 2,500 people/km²" },
         { color: "#FCBBA1", label: "2,500–4,999 people/km" },
         { color: "#FC9272", label: "5,000–9,999 people/km " },
         { color: "#DE2D26", label: "10,000–19,999 people/km" },
