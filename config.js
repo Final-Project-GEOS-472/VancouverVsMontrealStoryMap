@@ -128,9 +128,9 @@ var config = {
         },
         { id: "montreal_population_density",
             type: "fill",
-            popup: ["Montreal_Population_Density_Final_CTUID", "Montreal_Population_Density_Final_Density_2021"],
+            popup: ["Density_Label"],
             outline: true,
-            data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/Montreal_Population_Density_Clipped.geojson",
+            data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/Montreal_Popul_FeaturesToJSO.geojson",
             paint: { 'fill-color': ['step',['get', 'Montreal_Population_Density_Final_Density_2021'], '#FEE5D9', 
 
                                       2000, '#FCBBA1',
