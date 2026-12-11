@@ -116,9 +116,9 @@ var config = {
         },
         { id: "vancouver_population_density",
             type: "fill",
-            popup: ["CTUID", "Density_2021"],
+            popup: ["Density_Label"],
             outline: true,
-            data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/Vancouver_Population_Density_Clipped.geojson",
+            data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/Vancouver_Popu_FeaturesToJSO1.geojson",
             paint: { 'fill-color': ['step',['get', 'Density_2021'], '#FEE5D9', 
 
                                       2000, '#FCBBA1',
