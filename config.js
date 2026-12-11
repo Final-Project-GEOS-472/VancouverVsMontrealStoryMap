@@ -326,10 +326,24 @@ var config = {
 },
         
 {
- alignment: "right",
-    title: "Sources",
+    alignment: "center",
+    title: "References",
     image: "",
-    description: " ",
+    description: "Arturo, J., Chavez, J., Boisjoly, G., & Manaugh, K. (2025). Access to green and gray urban nature amenities: exploring equity in Montreal’s built environment (3rd ed., Vol. 48). Routledge. https://doi.org/10.1080/03081060.2024.2399635<br><br>" +
+        "Dogan, O., & Lee, S. (2024). Jane Jacobs’s urban vitality focusing on three-facet criteria and its confluence with urban physical complexity. <em>Cities, 155</em>, 105446. https://doi.org/10.1016/j.cities.2024.105446<br><br>" +
+        "Government of Canada. (2022). <em>Population and dwelling counts: Canada, provinces and territories 1</em>. StatsCan. https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810000101<br><br>" +
+        "Kopczewska, K., Kubara, M., & Kopyt, M. (2024). Population density as the attractor of business to the place. <em>Scientific Reports, 14</em>(22234), 1-20. https://www.nature.com/articles/s41598-024-73341-8<br><br>" +
+        "Li, D., Han, H., Wang, J., & Xiao, X. (2025). Explaining urban vitality through interpretable machine learning: A big data approach using street view images and environmental factors. MDPI. https://www.mdpi.com/2071-1050/17/11/4926<br><br>" +
+        "Liu, Q., Zou, G., & Luo, Y. (2025). How the neighborhood amenity mix shapes urban vitality: An exploratory analysis from a rhythm perspective. <em>Applied Geography, 185</em>, 103807. https://doi.org/10.1016/j.apgeog.2025.103807<br><br>" +
+        "Loewus, S. E. (2008). <em>Downtown living: For families?: The Vancouver, BC urban livability experience and lessons for other cities</em> (Order No. 32492563). Available from ProQuest Dissertations & Theses Global. (3323493603). Retrieved from https://www.proquest.com/dissertations-theses/downtown-living-families-vancouver-bc-urban/docview/3323493603/se-2<br><br>" +
+        "Martino, N., Girling, C., & Lu, Y. (2021). Urban form and livability: Socioeconomic and built environment indicators. <em>Buildings & Cities, 2</em>(1), 220-243. https://reference-global.com/article/10.5334/bc.82<br><br>" +
+        "McGill University. (2026). <em>Bieler School of Environment. Closing streets, opening communities</em>. https://www.mcgill.ca/environment/article/closing-streets-opening-communities<br><br>" +
+        "Mouratidis, K., & Delclòs-Alió, X. (2026). Urban vitality versus urban livability: Does vibrancy matter for neighborhood satisfaction and neighborhood happiness? <em>Cities, 168</em>, 106473. https://doi.org/10.1016/j.cities.2025.106473<br><br>" +
+        "OpenStreetMap contributors. (2026). <em>OpenStreetMap database</em> [Data set]. OpenStreetMap Foundation. openstreetmap.org<br><br>" +
+        "Statistics Canada. (2021). <em>2021 Census boundary files</em>. https://www12.statcan.gc.ca/census-recensement/2021/geo/sip-pis/boundary-limites/index2021-eng.cfm?year=21<br><br>" +
+        "Statistics Canada. (2025). <em>Quality of life indicators by census subdivision</em>. https://gaia.statcan.gc.ca/csge/infc/app/index-qol-en.html<br><br>" +
+        "Taecharungroj, V., & Ntounis, N. (2024). What amenities drive footfall in UK town centres? A machine learning approach using OpenStreetMap data. <em>Environment and Planning B: Urban Analytics and City Science, 52</em>(6), 1291–1309. https://doi.org/10.1177/23998083241290343<br><br>" +
+        "Vever, M. (2012). <em>Comprendre la sociabilité des espaces publics à travers leur potentiel piétonnier: Le cas de quatre voisinages à Montréal</em>. Institut national de la recherche scientifique (INRS). https://espace.inrs.ca/id/eprint/113/1/Vever_Marine_MA_2012.pdf",
     location: { center: [-112.448677, 55.062662], zoom: 3, pitch: 0, bearing: 0 },
     show: ["cities"],
     exploreAllowed: true,
