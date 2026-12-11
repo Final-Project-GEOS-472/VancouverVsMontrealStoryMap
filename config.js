@@ -223,7 +223,6 @@ var config = {
         { color: "#DB7093", label: "Community Center" },
         { color: "#ED7B00", label: "Restaurants" },
         { color: "#4F7942", label: "Parks" },
-        { color: "transparent", label: "Data: OpenStreetMap, via Overpass Turbo" },
     ],
     show: {"vancouver_restaurants": .6, "vancouver_bars": .6, "vancouver_cafes": .6, "vancouver_libraries": .6, "vancouver_community_centers": .6, "vancouver_parks": .6},
     exploreAllowed: true,
@@ -250,8 +249,7 @@ var config = {
        {
     alignment: "right",
     title: "Montreal Amenities",
-    description: "We mapped the same six amenities in Montreal to compare how they are distributed across the city. Amenities like these make a place more attractive and livable for residents, workers and visitors (Taecharungroj & Ntounis, 2025), but how they are distributed significantly affects urban vitality. Cities with amenities concentrated in several central locations, rather than a single core, are often more vibrant.<br><br>" +
-        "Data: <a href='https://www.openstreetmap.org/copyright'>OpenStreetMap</a>, retrieved via <a href='https://overpass-turbo.eu/'>Overpass Turbo</a>",
+    description: "We mapped the same six amenities in Montreal to compare how they are distributed across the city. Amenities like these make a place more attractive and livable for residents, workers and visitors (Taecharungroj & Ntounis, 2025), but how they are distributed significantly affects urban vitality. Cities with amenities concentrated in several central locations, rather than a single core, are often more vibrant.<br><br>", 
     image: "./images/montreal.jpg",
     location: { center: [-73.548115, 45.554977], zoom: 10, pitch: 0, bearing: 0 },
     // The legend: the colours of the landuse layer's paint, with their meaning
