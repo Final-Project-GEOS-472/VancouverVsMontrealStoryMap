@@ -35,7 +35,7 @@ var config = {
             { id: "cities",
             type: "circle",
             data: "https://raw.githubusercontent.com/Final-Project-GEOS-472/VancouverVsMontrealStoryMap/refs/heads/main/van_montreal.geojson",
-            paint: { 'circle-color':'#F28C28','circle-opacity': 0.6},
+            paint: { 'circle-color':'#F28C28','circle-opacity': 0.6, 'circle-radius': 10 },
     
         },
          { id: "vancouver_restaurants",
